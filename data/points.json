@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-01T09:39:35Z",
+  "updatedAt": "2026-12-01T15:33:17Z",
   "points": [
+    {
+      "id": "2026-12-01-18",
+      "label": "Point de 18h",
+      "date": "2026-12-01",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-01T17:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Essais nucléaires : le gouvernement freine l'indemnisation des victimes",
+            "resume": "La proposition de loi améliorant l'indemnisation des victimes des essais nucléaires en Polynésie revient ce mardi 1er décembre à l'Assemblée, mais l'exécutif, ministère des Armées en tête, veut désormais l'amender.",
+            "details": "Le texte, adopté sans opposition par les deux chambres puis à l'unanimité en commission de la Défense, supprime notamment le seuil d'exposition aux rayonnements. Le ministère des Armées a chiffré son coût entre 2 et 3 milliards d'euros et conteste le remboursement des frais de santé et le périmètre géographique. Tout amendement relancerait la navette parlementaire, ce qui, selon le rapporteur, empêcherait très probablement l'adoption avant la fin de la législature.",
+            "src": "La 1ère",
+            "url": "https://la1ere.franceinfo.fr/le-gouvernement-s-oppose-finalement-au-texte-de-loi-visant-a-une-meilleure-indemnisation-des-victimes-des-essais-nucleaires-en-polynesie-1763087.html"
+          }
+        ],
+        "france": [
+          {
+            "une": true,
+            "titre": "Grève du 1er décembre : la mobilisation s'essouffle nettement",
+            "resume": "La journée intersyndicale pour les salaires a peu mobilisé ce mardi : moins de 2 % de grévistes dans la fonction publique d'État à la mi-journée et environ 23 000 manifestants recensés par l'Intérieur à midi.",
+            "details": "Le ministère de l'Intérieur comptait 22 950 manifestants à la mi-journée, contre 73 000 lors de la journée du 17 novembre. Côté enseignants, le gouvernement annonce 2,56 % de grévistes. Les cortèges ont aussi été clairsemés en région : 2 700 personnes à Lyon selon la préfecture, un peu plus d'un millier à Montpellier.",
+            "src": "Ouest-France",
+            "url": "https://ouest-france.fr/economie/greve/direct-greve-du-1er-decembre-les-premieres-manifestations-se-sont-elancees-la-mobilisation-orientee-a-la-baisse-3f613496-d23a-45e2-9e4f-443b6324d348"
+          },
+          {
+            "titre": "Refus de mariage : Robert Ménard condamné à un an d'inéligibilité",
+            "resume": "Le tribunal correctionnel de Montpellier a condamné ce mardi le maire de Béziers à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de marier un Algérien sous OQTF.",
+            "details": "Les faits remontent au 7 juillet 2023 : Robert Ménard avait refusé de célébrer l'union d'une Française et d'un Algérien visé par une obligation de quitter le territoire, alors que le parquet de Béziers ne s'y opposait pas. La peine dépasse les réquisitions, qui se limitaient à 7 500 euros d'amende. Se disant « sidéré », l'élu annonce faire appel.",
+            "src": "Europe 1",
+            "url": "https://www.europe1.fr/police-justice/proces-de-robert-menard-le-maire-de-beziers-condamne-a-un-an-dineligibilite-et-10000-euros-damende-1248638"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Montpellier : l'intersyndicale défile devant des rangs clairsemés",
+            "resume": "Un peu plus d'un millier de personnes seulement ont manifesté à Montpellier ce 1er décembre pour les salaires et le pouvoir d'achat des agents publics.",
+            "details": "Les responsables syndicaux ont dû défendre une stratégie de journées espacées, critiquée par des manifestants qui parlent de journées « saute-moutons ». La faible affluence locale reflète la baisse constatée au niveau national par rapport au 17 novembre.",
+            "src": "Le Poing",
+            "url": "https://lepoing.net/on-se-retrouve-avec-des-journees-saute-moutons-a-montpellier-lintersyndicale-defend-sa-strategie-devant-des-rangs-clairsemes/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "La courbe danoise qui a sauvé une place de Stockholm",
+        "texte": "En 1959, les urbanistes de Stockholm butaient sur un casse-tête géométrique : faire tenir un rond-point dans le rectangle de Sergels torg sans gaspiller d'espace ni bloquer la circulation. Ni le cercle ni l'ellipse ne convenaient : le premier laissait trop de vide, la seconde créait des virages trop serrés aux extrémités. Le poète et mathématicien danois Piet Hein (1905-1996) proposa une « superellipse », la courbe d'équation |x/a|^n + |y/b|^n = 1, avec un exposant n = 2,5 et un rapport de 6 à 5 entre les axes. Ce type de courbe avait été étudié dès 1818 par le Français Gabriel Lamé, mais Piet Hein en fit un objet de design : tables, plats et même un « superœuf » capable de tenir debout. La forme a depuis séduit architectes et designers bien au-delà de la Scandinavie."
+      }
+    },
     {
       "id": "2026-12-01-12",
       "label": "Point de 12h",
@@ -2124,49 +2173,6 @@
       "culture": {
         "sujet": "Domesday Book : l'inventaire d'un royaume en un an",
         "texte": "En 1086, Guillaume le Conquérant fit recenser presque toute l'Angleterre en moins d'un an, une prouesse administrative sans équivalent en Europe à l'époque. L'enquête fut décidée à Noël 1085 à Gloucester, et des commissaires parcoururent le royaume par circuits pour interroger les habitants, sous serment, sur les terres, les bêtes et les revenus de chaque domaine. Le 1er août 1086, les grands propriétaires prêtèrent serment de fidélité au roi à Salisbury. Le résultat, le Domesday Book, décrit environ 13 000 localités ; son nom évoque le Jugement dernier, car ses données ne pouvaient être contestées. Le Great Domesday compte 413 feuillets, et un second volume, le Little Domesday, détaille à part l'Essex, le Norfolk et le Suffolk."
-      }
-    },
-    {
-      "id": "2026-10-19-12",
-      "label": "Point de 12h",
-      "date": "2026-10-19",
-      "hour": 12,
-      "tz": "+2",
-      "publishedAt": "2026-10-19T10:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Pégase 26 : les Rafale bouclent un tour du monde aérien",
-            "resume": "L'armée de l'Air et de l'Espace a mené du 8 au 15 octobre la 7e édition de Pégase, projection longue distance de l'Arctique à l'Indopacifique puis au Moyen-Orient.",
-            "details": "Le ministère des Armées détaille la mission dans de nouveaux contenus publiés ce 19 octobre, dont un Defcast avec son chef, le général Julien Sabéné. Les escales ont inclus le Japon et l'Indonésie, avec des vols communs Rafale et A400M avec les forces locales. L'enjeu : prouver la capacité française à déployer vite et loin des chasseurs soutenus par des ravitailleurs et du fret.",
-            "src": "Ministère des Armées",
-            "url": "https://www.defense.gouv.fr/actualites/defcast-coulisses-mission-pegase-26",
-            "une": false
-          }
-        ],
-        "france": [
-          {
-            "titre": "Violences du 17 octobre : plus de 2 300 gardes à vue",
-            "resume": "Gérald Darmanin a fait état lundi d'un dernier bilan de 2 331 gardes à vue après la journée de mobilisation contre la vie chère.",
-            "details": "Les parquets ont reçu la consigne de requérir la détention provisoire contre les auteurs de violences. Le ministre de l'Intérieur Laurent Nuñez a reconnu un manque d'anticipation du dispositif policier. Le gouvernement pousse une loi « casseurs-payeurs », attendue au Sénat le 27 octobre.",
-            "src": "ICI",
-            "url": "https://www.ici.fr/infos/faits-divers-justice/violences-du-17-octobre-laurent-nunez-admet-un-manque-d-anticipation-sebastien-lecornu-reunit-une-cellule-de-crise-1550904?at_locale=31",
-            "une": true
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Final Fantasy Resonance et Call of Duty MW4 attendus cette semaine",
-            "resume": "Final Fantasy Resonance sort le 22 octobre en HD-2D et Call of Duty: Modern Warfare 4 le 23 octobre sur PC, PS5, Xbox Series et Switch 2.",
-            "details": "La semaine du 19 octobre compte 26 sorties au total, dont Big Dig, Coin Harvest et Eletta dès lundi. Deux gros calibres, un RPG de Square Enix et le shooter d'Activision, se télescopent à quelques heures d'écart.",
-            "src": "ActuGaming",
-            "url": "https://www.actugaming.net/les-sorties-jeux-video-de-la-semaine-du-19-octobre-final-fantasy-resonance-call-of-duty-modern-warfare-4-829843/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "1747 : le premier essai clinique contre le scorbut",
-        "texte": "Le 20 mai 1747, à bord du HMS Salisbury, le chirurgien écossais James Lind lance l'un des premiers essais cliniques comparatifs de l'histoire. Il choisit douze marins atteints de scorbut et les répartit en six paires, chacune recevant un traitement différent : cidre, vinaigre, eau de mer, élixir de vitriol, une pâte épicée, ou deux oranges et un citron par jour. Au bout d'environ six jours, les deux marins aux agrumes étaient presque rétablis, l'un reprenant même du service pour soigner les autres. Lind publie ses résultats dans son Treatise of the Scurvy en 1753, mais la Royal Navy n'impose le jus de citron qu'en 1795, près d'un demi-siècle plus tard."
       }
     }
   ]
