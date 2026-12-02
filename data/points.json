@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-02T09:33:01Z",
+  "updatedAt": "2026-12-02T15:33:50Z",
   "points": [
+    {
+      "id": "2026-12-02-18",
+      "label": "Point de 18h",
+      "date": "2026-12-02",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-02T17:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Mission Volia en Ukraine : Gérard Araud réclame un débat au Parlement",
+            "resume": "Le 2 décembre, l'ancien ambassadeur Gérard Araud a soutenu la mission militaire française en Ukraine tout en demandant qu'elle soit débattue au Parlement.",
+            "details": "La mission « Volia », révélée par RFI le 16 novembre, serait active depuis au moins l'été 2026, dans le prolongement du détachement Gerfaut stationné en Pologne. L'article 35 de la Constitution impose d'informer le Parlement dans les trois jours suivant un engagement à l'étranger, et de lui faire autoriser toute prolongation au-delà de quatre mois. Le 18 novembre, devant le Sénat, Catherine Vautrin avait parlé de « quelques effectifs » chargés de formation et de maintenance de matériels français.",
+            "src": "Armees.com",
+            "url": "https://armees.com/ukraine-mission-militaire-france-debat-parlement-article-35-araud/"
+          },
+          {
+            "titre": "Nouveau commandant pour les forces armées du sud de l'océan Indien",
+            "resume": "Le Conseil des ministres du 2 décembre a nommé Jean Laurentin commandant supérieur des forces armées dans la zone sud de l'océan Indien (FAZSOI) à compter du 1er janvier 2027.",
+            "details": "Basées à La Réunion et à Mayotte, les FAZSOI forment l'un des dispositifs de souveraineté de la France dans l'océan Indien. Le même Conseil a nommé Charles-Antoine Thomas à la tête de la région de gendarmerie d'Île-de-France, avec effet à la même date.",
+            "src": "Élysée",
+            "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/compte-rendu-du-conseil-des-ministres-du-2-decembre-2026"
+          }
+        ],
+        "france": [
+          {
+            "titre": "Budget 2027 : le gouvernement s'autorise le 49.3 et accepte le risque de censure",
+            "une": true,
+            "resume": "Mercredi 2 décembre, le Conseil des ministres a délibéré sur un éventuel recours au 49.3 pour faire adopter le budget 2027, sans trancher définitivement.",
+            "details": "Selon le porte-parole Mathieu Lefèvre, la délibération ne préjuge pas du choix final : « tous les outils sont sur la table » et le gouvernement cherche encore un compromis lors des consultations prévues cette semaine. Sébastien Lecornu se dit prêt à engager sa responsabilité sur les budgets de l'État et de la Sécurité sociale, et garde les ordonnances comme ultime recours. Le PS dit attendre les propositions du gouvernement avant de se prononcer sur une éventuelle censure.",
+            "src": "Franceinfo",
+            "url": "https://www.franceinfo.fr/economie/budget/le-conseil-des-ministres-ouvre-la-porte-a-une-possible-utilisation-de-l-article-49-3-de-la-constitution-pour-faire-adopter-le-budget-2027_8310888.html"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le « fardeau de Maui », calendrier de pierre des Tonga",
+        "texte": "Sur l'île de Tongatapu se dresse une porte de corail de plus de 5 mètres de haut que les Tongiens attribuaient à un demi-dieu. Le Ha'amonga 'a Maui (« le fardeau de Maui ») est un trilithe : deux piliers de calcaire corallien coiffés d'un linteau d'environ 5,8 mètres, chaque bloc étant estimé à plusieurs dizaines de tonnes. Il a été érigé vers le début du XIIIe siècle sur ordre du 11e Tu'i Tonga, Tu'itātui, souverain d'un empire maritime qui rayonnait jusqu'à Samoa et Fidji. En 1967, le roi Taufa'ahau Tupou IV a affirmé que des entailles gravées sur le linteau s'alignaient sur le lever du soleil aux solstices, faisant du monument un possible calendrier saisonnier. Cette lecture reste débattue, mais elle a fait de ce portail l'un des sites les plus célèbres du Pacifique."
+      }
+    },
     {
       "id": "2026-12-02-12",
       "label": "Point de 12h",
@@ -2126,39 +2166,6 @@
       "culture": {
         "sujet": "Onésime, l'esclave qui enseigna la variolation à Boston",
         "texte": "En 1716, le pasteur Cotton Mather écrit à la Royal Society de Londres qu'un homme qu'il possède, Onésime, lui a décrit une pratique de son pays d'origine en Afrique : inoculer du pus de variole pour protéger contre la maladie. Mather avait acquis Onésime en 1706 et l'avait interrogé sur d'éventuelles cicatrices de vaccination. Lors de l'épidémie de 1721 à Boston, le médecin Zabdiel Boylston inocula environ 280 personnes. Environ 2 % d'entre elles moururent, contre près de 14 % des quelque 5 900 malades touchés naturellement. La méthode, vivement contestée par une partie des médecins, fut l'un des premiers essais statistiques de l'histoire médicale américaine."
-      }
-    },
-    {
-      "id": "2026-10-20-12",
-      "label": "Point de 12h",
-      "date": "2026-10-20",
-      "hour": 12,
-      "tz": "+2",
-      "publishedAt": "2026-10-20T10:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "titre": "Nuit calme après les couvre-feux, Lecornu en annonce de nouveaux ce soir",
-            "resume": "Le Premier ministre a salué le calme de la nuit du 19 au 20 octobre et annoncé de nouveaux couvre-feux localisés pour mardi soir.",
-            "details": "Lecornu attribue l'accalmie aux couvre-feux ciblés pris lundi à Lille, Douai, Nice, Lyon, dans la Sarthe et dans plusieurs quartiers parisiens. À Paris, deux arrêtés interdisaient la circulation dans deux zones de 23h à 6h et les rassemblements non déclarés dès 20h. Les villes concernées ce soir, dont Marseille, devaient être précisées dans la journée ; il privilégie ces mesures à l'état d'urgence, jugé possible « si c'est utile ».",
-            "src": "Orange / L'Express",
-            "url": "https://actu.orange.fr/france/sebastien-lecornu-annonce-que-de-nouveaux-couvre-feux-localises-seront-mis-en-place-ce-soir-l-express-via-6medias-CNT000002tdWQx.html",
-            "une": true
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Modern Warfare 4 : l'accès anticipé au mode DMZ s'ouvre aujourd'hui",
-            "resume": "Les joueurs ayant précommandé Call of Duty: Modern Warfare 4 accèdent dès le 20 octobre au mode DMZ, trois jours avant la sortie.",
-            "details": "Le jeu sort le 23 octobre 2026 sur PC, PS5, Xbox Series et Switch 2, développé par Infinity Ward et édité par Activision. L'accès anticipé à la campagne est ouvert depuis le 16 octobre. La saison 1 est annoncée pour le 6 novembre.",
-            "src": "Gameblog",
-            "url": "https://www.gameblog.fr/jeu-video/ed/news/call-of-duty-modern-warfare-4-date-heure-jeu-dmz-724830"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Rossini, le compositeur qui n'a fêté que 19 anniversaires",
-        "texte": "Gioachino Rossini est né un 29 février, en 1792, et n'a donc connu que 19 vrais anniversaires en 76 ans de vie. Il a pourtant composé une trentaine d'opéras en à peine deux décennies. Son dernier, « Guillaume Tell », est créé à l'Opéra de Paris le 3 août 1829, alors qu'il n'a que 37 ans. Il ne signera plus jamais d'opéra, et vivra encore près de 39 ans, jusqu'au 13 novembre 1868. Il se consacrera surtout à la gastronomie, au point de laisser son nom au tournedos Rossini."
       }
     }
   ]
