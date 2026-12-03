@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-03T09:32:41Z",
+  "updatedAt": "2026-12-03T15:33:07Z",
   "points": [
+    {
+      "id": "2026-12-03-18",
+      "label": "Point de 18h",
+      "date": "2026-12-03",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "une": true,
+            "titre": "Rafale F5 : premiers avions attendus à Mont-de-Marsan en 2032",
+            "resume": "En déplacement dans les Landes ce jeudi 3 décembre, la ministre des Armées Catherine Vautrin a annoncé l'arrivée des premiers Rafale F5 sur la base aérienne 118 de Mont-de-Marsan en 2032.",
+            "details": "Le standard F5, rénovation à mi-vie du Rafale, doit apporter le radar RBE2 XG, le futur missile nucléaire hypersonique ASN4G et le pilotage d'un drone de combat furtif dérivé du nEUROn ; la DGA vise un lancement en réalisation fin 2026 et une qualification vers 2033. Mont-de-Marsan, qui abrite le centre d'expertise aérienne militaire, accueillera les premiers exemplaires. La tournée de la ministre passait aussi par l'usine Dassault de Mérignac, le site DGA Essais de missiles de Biscarrosse et le camp de Souge.",
+            "src": "Headtopics (presse régionale)",
+            "url": "https://fr.headtopics.com/news/defense-les-premiers-rafale-f5-arriveront-a-90393308"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Michilimackinac, la partie de crosse qui prit un fort",
+        "texte": "Le 2 juin 1763, une partie de crosse a permis de s'emparer d'un fort britannique sans siège ni assaut préalable. Ce jour-là, des Ojibwés et des Sauks disputent un match devant Fort Michilimackinac, au détroit reliant les lacs Michigan et Huron, officiellement pour fêter l'anniversaire du roi George III. La balle est volontairement lancée par-dessus la palissade ; les joueurs s'engouffrent par la porte ouverte et saisissent les armes que des femmes avaient cachées sous leurs couvertures. Sur une trentaine de soldats de la garnison, une quinzaine sont tués et les autres capturés. L'épisode s'inscrit dans la rébellion de Pontiac contre la domination britannique dans les Grands Lacs, et le récit qu'en laissa le marchand Alexander Henry, rescapé, en a fait l'un des coups de main les plus célèbres de l'histoire nord-américaine."
+      }
+    },
     {
       "id": "2026-12-03-12",
       "label": "Point de 12h",
@@ -2127,55 +2151,6 @@
       "culture": {
         "sujet": "Teff : la plus petite céréale d'Éthiopie",
         "texte": "Le grain de teff mesure environ un millimètre : c'est l'une des plus petites céréales cultivées au monde. Cette graminée (Eragrostis tef) est domestiquée depuis des millénaires dans les hauts plateaux d'Éthiopie et d'Érythrée. Sa farine, naturellement sans gluten, sert à préparer l'injera, la galette spongieuse et légèrement acide qui sert d'assiette et de couvert dans la cuisine éthiopienne. La pâte fermente pendant plusieurs jours, ce qui lui donne ses alvéoles caractéristiques et son goût aigre."
-      }
-    },
-    {
-      "id": "2026-10-21-12",
-      "label": "Point de 12h",
-      "date": "2026-10-21",
-      "hour": 12,
-      "tz": "+2",
-      "publishedAt": "2026-10-21T10:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "titre": "Lecornu reçoit les syndicats à Matignon, sans les lycéens",
-            "resume": "Le Premier ministre a réuni ce mercredi matin les cinq confédérations représentatives, avant la journée de mobilisation de samedi.",
-            "details": "Laurent Nuñez assistait à la réunion, consacrée notamment à la liberté de manifester. La CFDT et la CGT ont déploré l'absence des organisations lycéennes et étudiantes, mobilisées depuis le 18 septembre. Lecornu a chargé le ministre du Travail, Jean-Pierre Farandou, de travailler avec les syndicats sur des mesures, dont le pouvoir d'achat, et une journée syndicale est prévue le 5 novembre.",
-            "src": "LCP",
-            "url": "https://lcp.fr/actualites/apres-le-17-octobre-et-avant-de-nouvelles-manifestations-sebastien-lecornu-recoit-les",
-            "une": true
-          }
-        ],
-        "defense": [
-          {
-            "titre": "Présentation de l'armée de Terre 2026 : la division au combat",
-            "resume": "Les 14 et 15 octobre, l'École militaire a accueilli la présentation annuelle de l'armée de Terre, centrée sur la division engagée en haute intensité.",
-            "details": "Le ministère publie ce 21 octobre un retour sur le volet soutien, où le Commissariat des armées montre son rôle au sein d'une division au combat. L'événement illustre l'effort de préparation à un conflit de grande ampleur.",
-            "src": "defense.gouv.fr",
-            "url": "https://www.defense.gouv.fr/commissariat/actualites/presentation-armee-terre-2026-soutien-commissariat-au-coeur-dune-division-au-combat"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "ID@Xbox Showcase : plus de vingt jeux indépendants dévoilés",
-            "resume": "Microsoft a présenté le 21 octobre sa vitrine d'automne consacrée aux jeux indépendants sur Xbox et PC.",
-            "details": "Parmi les annonces, Mouthwashing sortira le 29 octobre sur PS5, PS4, Switch, Xbox Series, Xbox One et Game Pass. La vitrine confirme l'ouverture croissante de Xbox aux plateformes concurrentes.",
-            "src": "Big-N",
-            "url": "https://big-n.fr/actualites/44808-idxbox-showcase-tous-les-jeux-independants-annonces-microsoft/"
-          },
-          {
-            "titre": "Game Pass : Final Fantasy VII Remake Intergrade en tête des huit ajouts",
-            "resume": "Huit jeux rejoignent le catalogue Xbox Game Pass entre le 21 octobre et le 3 novembre.",
-            "details": "Final Fantasy VII Remake Intergrade est la figure de proue de cette fournée de fin octobre.",
-            "src": "Pure Xbox",
-            "url": "https://www.purexbox.com/news/2026/10/these-eight-games-are-coming-to-xbox-game-pass-october-21-november-3"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Kumara, la patate douce qui relie Polynésie et Andes",
-        "texte": "Un légume cultivé en Nouvelle-Zélande porte un nom proche de celui des Andes : le kumara polynésien rappelle le « cumal » ou « kumar » quechua. La patate douce est d'origine sud-américaine, pourtant elle était déjà cultivée dans le Pacifique central bien avant l'arrivée des Européens. Une étude génétique publiée dans Nature en 2020 a relevé de l'ADN amérindien chez des populations des Marquises et d'autres îles polynésiennes, avec un contact estimé vers 1200 de notre ère. Cette coïncidence nourrit l'hypothèse d'un voyage de navigateurs polynésiens jusqu'aux côtes d'Amérique du Sud, même si d'autres travaux défendent une dispersion naturelle de la plante. Le débat reste ouvert, mais le kumara demeure aujourd'hui un aliment central de la cuisine maorie."
       }
     }
   ]
