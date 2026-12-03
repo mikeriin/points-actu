@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-03T03:33:58Z",
+  "updatedAt": "2026-12-03T09:32:41Z",
   "points": [
+    {
+      "id": "2026-12-03-12",
+      "label": "Point de 12h",
+      "date": "2026-12-03",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-03T11:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Le Drian monte au front pour garder la France dans l'OTAN intégrée",
+            "resume": "Jeudi 3 décembre sur France 2, l'ancien ministre de la Défense Jean-Yves Le Drian s'est opposé à tout retrait français du commandement intégré de l'OTAN.",
+            "details": "Il invoque les exercices conjoints, le renseignement partagé et la coordination entre alliés, et juge que cette intégration garantit la sécurité de la France face à la Russie ; il plaide aussi pour poursuivre l'aide à l'Ukraine. Le sujet s'invite dans la campagne présidentielle : Marine Le Pen et Jean-Luc Mélenchon, désormais rejoints par les écologistes, prônent une sortie du commandement intégré. La France l'avait quitté en 1966 sous de Gaulle avant d'y revenir en 2009.",
+            "src": "franceinfo",
+            "url": "https://www.franceinfo.fr/politique/guerre-en-ukraine-il-faut-conforter-l-otan-pour-dissuader-la-russie-d-agir-affirme-jean-yves-le-drian_8312313.html",
+            "une": true
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Palmarès du Point : le CHU de Toulouse perd sa couronne",
+            "resume": "Le classement annuel des hôpitaux du magazine Le Point, publié ce jeudi 3 décembre, fait reculer le CHU de Toulouse de la première place.",
+            "details": "L'établissement toulousain reste toutefois sur le podium national. Il occupait la tête de ce palmarès depuis plusieurs éditions, devant Bordeaux et Lille en 2024 et 2025. Le classement est très suivi par les patients comme par les hôpitaux, qui s'en servent pour leur attractivité.",
+            "src": "actu.fr / Titres Presse",
+            "url": "https://www.titrespresse.com/31515072603/toulouse-classement-hopitaux"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Mangareva, l'île qui comptait en binaire",
+        "texte": "Bien avant Leibniz, des insulaires du Pacifique manipulaient sans le savoir des puissances de deux. À Mangareva, dans l'archipel des Gambier (Polynésie française), l'ancien système de numération combinait une base dix pour les unités et une série de mots pour des paquets de 10, 20, 40 et 80 : takau, paua, tataua et varu. Chaque palier double le précédent, si bien que les dizaines se notaient comme un nombre binaire : 70 se disait « tataua paua takau », soit 40 + 20 + 10. Les linguistes Andrea Bender et Sieghard Beller ont décrit ce mécanisme dans la revue PNAS en décembre 2013. Ce système hybride facilitait le calcul mental des grandes quantités de biens échangés, comme les poissons, les noix de coco ou le poulpe."
+      }
+    },
     {
       "id": "2026-12-03-06",
       "label": "Point de 6h",
@@ -2143,112 +2176,6 @@
       "culture": {
         "sujet": "Kumara, la patate douce qui relie Polynésie et Andes",
         "texte": "Un légume cultivé en Nouvelle-Zélande porte un nom proche de celui des Andes : le kumara polynésien rappelle le « cumal » ou « kumar » quechua. La patate douce est d'origine sud-américaine, pourtant elle était déjà cultivée dans le Pacifique central bien avant l'arrivée des Européens. Une étude génétique publiée dans Nature en 2020 a relevé de l'ADN amérindien chez des populations des Marquises et d'autres îles polynésiennes, avec un contact estimé vers 1200 de notre ère. Cette coïncidence nourrit l'hypothèse d'un voyage de navigateurs polynésiens jusqu'aux côtes d'Amérique du Sud, même si d'autres travaux défendent une dispersion naturelle de la plante. Le débat reste ouvert, mais le kumara demeure aujourd'hui un aliment central de la cuisine maorie."
-      }
-    },
-    {
-      "id": "2026-10-21-06",
-      "label": "Point de 6h",
-      "date": "2026-10-21",
-      "hour": 6,
-      "tz": "+2",
-      "publishedAt": "2026-10-21T04:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Un bulldozer blindé téléopéré pour ouvrir des brèches dans les champs de mines",
-            "resume": "L'armée de Terre s'apprête à lancer l'évaluation technico-opérationnelle de l'engin de bréchage mécanique de zone (EBMZ), annoncée le 20 octobre.",
-            "details": "L'EBMZ est un tracteur Caterpillar D7 blindé muni d'une charrue qui repousse les mines antichars, pilotable à distance pour ne pas exposer l'opérateur. Il doit redonner au génie une capacité redevenue essentielle face à un adversaire dense en mines. La Section technique de l'armée de Terre juge que les deux principaux défis identifiés, dont le transport de ce véhicule de 45 tonnes, sont réglés. Le marché a été attribué à un groupement Bergerat Monnoyeur et Capelle après un appel d'offres de la DGA lancé en avril 2024.",
-            "src": "Zone Militaire (Opex360)",
-            "url": "https://www.opex360.com/2026/10/20/levaluation-de-lengin-teleopere-de-brechage-mecanique-de-zone-destine-a-larmee-de-terre-est-en-bonne-voie/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Budget 2027 : le vote sur les recettes repoussé au 27 octobre",
-            "resume": "L'Assemblée nationale n'a pas pu voter mardi 20 octobre la première partie du projet de loi de finances, faute d'avoir fini d'examiner les amendements.",
-            "details": "Environ 2 800 des 3 396 amendements déposés restaient à examiner. Les débats reprennent le 27 octobre, date où s'éteint le délai constitutionnel. Le vote sur l'ensemble du budget reste fixé au 17 novembre, avec une adoption jugée très incertaine faute de majorité. Le texte vise un déficit ramené à 5 % du PIB, contre 5,4 % en 2026.",
-            "src": "Renseignement Économique",
-            "url": "https://renseignementeconomique.fr/le-vote-du-volet-recettes-du-budget-2027-a-l-assemblee-nationale-repousse-au-27-octobre"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Toulouse impose un couvre-feu nocturne dans l'hypercentre après les violences",
-            "resume": "La préfecture de Haute-Garonne instaure un couvre-feu dans le centre de Toulouse à partir de jeudi 22 octobre, après les pillages et affrontements du 17 octobre.",
-            "details": "Il s'applique de 23h59 à 5h autour du Capitole et des rues commerçantes les plus touchées, avec dérogations pour habitants, professionnels et services d'urgence ; l'amende est de 750 euros. La préfecture parle de 1 500 à 2 000 individus cagoulés le 17 octobre, une trentaine de commerces touchés dont une dizaine pillés, plus de dix membres des forces de l'ordre blessés. La mairie chiffre provisoirement les dégâts à 675 000 euros, et un « acte 2 » est appelé samedi 24 octobre.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/carte-le-chaos-ne-gagnera-pas-toulouse-apres-les-violences-et-les-menaces-sur-le-capitole-un-couvre-feu-instaure-pour-trois-nuits-et-pour-tout-le-monde-3435852.html",
-            "une": true
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Microsoft recrute pour piloter les jeux physiques de sa prochaine console",
-            "resume": "Microsoft maintient le support physique pour sa future console, selon une information du 20 octobre issue de ses offres d'emploi.",
-            "details": "Alors que le secteur glisse vers le tout-numérique, le groupe cherche un profil chargé de la distribution des futurs jeux sur disque. Le signal est lu comme un engagement à ne pas abandonner les boîtes, même si aucune date ni fiche technique de la console n'est annoncée.",
-            "src": "Génération NT",
-            "url": "https://www.generation-nt.com/actualites/microsoft-jeux-physiques-console-2083036"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Tupaia, le Tahitien qui dessina le Pacifique pour Cook",
-        "texte": "En 1769, un navigateur polynésien a tracé de mémoire une carte que les Européens mirent des années à comprendre. Tupaia, prêtre et navigateur originaire de Raiatea, monte à bord de l'Endeavour de James Cook à Tahiti en juillet 1769. Il dessine alors une carte d'environ 74 îles, étalées sur plus de 4 000 km, des Marquises aux Fidji. Elle ne suit pas la logique européenne : Tupaia place les îles selon les routes et les directions de navigation, avec Tahiti au centre. Il guide ensuite Cook vers la Nouvelle-Zélande, où il sert d'interprète, les langues maori et tahitienne étant proches. Tupaia meurt de maladie à Batavia (Jakarta) en décembre 1770, sans être jamais rentré chez lui."
-      },
-      "lecture": {
-        "en": {
-          "titre": "French Army Tests a Remote-Controlled Mine-Clearing Bulldozer",
-          "texte": "The French Army is about to begin the technical evaluation of a new armoured vehicle designed to open a path through minefields. Called the EBMZ, it is based on a 45-tonne Caterpillar D7 bulldozer fitted with a plough that pushes anti-tank mines out of the way.\nThe vehicle is operated by remote control, so the driver stays out of danger when engineers have to work under small-arms fire. The army says this ability has become essential again, because modern conflicts have shown how dense minefields can slow down an attack.\nThe project faced two main challenges, including how to transport such a heavy machine. According to the army's technical section, both problems have now been solved. The contract was awarded to a group of two companies after a call for tenders launched in April 2024.",
-          "vocab": [
-            {
-              "cible": "minefield",
-              "fr": "champ de mines",
-              "ex": "a new armoured vehicle designed to open a path through minefields"
-            },
-            {
-              "cible": "fitted with",
-              "fr": "équipé de",
-              "ex": "a Caterpillar D7 bulldozer fitted with a plough"
-            },
-            {
-              "cible": "remote control",
-              "fr": "télécommande",
-              "ex": "The vehicle is operated by remote control"
-            },
-            {
-              "cible": "stay out of danger",
-              "fr": "rester à l'abri",
-              "ex": "so the driver stays out of danger"
-            },
-            {
-              "cible": "slow down",
-              "fr": "ralentir",
-              "ex": "how dense minefields can slow down an attack"
-            },
-            {
-              "cible": "challenge",
-              "fr": "défi",
-              "ex": "The project faced two main challenges"
-            },
-            {
-              "cible": "call for tenders",
-              "fr": "appel d'offres",
-              "ex": "after a call for tenders launched in April 2024"
-            }
-          ],
-          "questions": [
-            {
-              "q": "How does the EBMZ protect its operator?",
-              "r": "It is operated by remote control, so the driver is not exposed."
-            },
-            {
-              "q": "What was one of the two main challenges of the project?",
-              "r": "Transporting the heavy 45-tonne machine."
-            }
-          ],
-          "src": "Zone Militaire (Opex360)",
-          "url": "https://www.opex360.com/2026/10/20/levaluation-de-lengin-teleopere-de-brechage-mecanique-de-zone-destine-a-larmee-de-terre-est-en-bonne-voie/"
-        }
       }
     }
   ]
