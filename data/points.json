@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-02T15:33:50Z",
+  "updatedAt": "2026-12-03T03:33:58Z",
   "points": [
+    {
+      "id": "2026-12-03-06",
+      "label": "Point de 6h",
+      "date": "2026-12-03",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-03T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Vautrin chez Dassault, à la DGA et au camp de Souge ce jeudi",
+            "resume": "La ministre des Armées Catherine Vautrin se rend ce jeudi 3 décembre en Gironde et dans les Landes.",
+            "details": "Au programme : les chaînes d'assemblage du Rafale et du Falcon 10X chez Dassault Aviation à Mérignac, le site landais de DGA Essais de missiles à Biscarrosse, puis le camp militaire de Souge. Biscarrosse a accueilli le 4 novembre le tir de la fusée-sonde SyLEx, présenté par la ministre comme une avancée pour la dissuasion. La visite intervient en pleine bataille budgétaire, alors que l'exécutif cherche à préserver les crédits de la LPM actualisée.",
+            "src": "Beloud",
+            "url": "https://www.beloud.com/news/150495273"
+          },
+          {
+            "titre": "68 000 civils de la Défense appelés aux urnes jusqu'au 10 décembre",
+            "resume": "Les élections professionnelles du ministère des Armées et des Anciens combattants s'ouvrent ce 3 décembre et durent une semaine.",
+            "details": "Près de 68 000 agents civils (fonctionnaires, ouvriers de l'État et contractuels) votent pour leurs représentants, de façon entièrement dématérialisée. Le résultat fixera la représentativité syndicale au sein du ministère pour les quatre prochaines années, dans un contexte de forte montée en charge industrielle et RH liée au réarmement.",
+            "src": "defense.gouv.fr",
+            "url": "https://www.defense.gouv.fr/sga/actualites/elections-professionnelles-auront-lieu-du-3-au-10-decembre-2026"
+          }
+        ],
+        "occitanie": [
+          {
+            "une": true,
+            "titre": "Colère viticole : l'A9 bloquée trois heures entre Sète et Agde",
+            "resume": "Mercredi 2 décembre, des viticulteurs ont coupé l'autoroute A9 dans les deux sens pour réclamer la libération de collègues audois entendus par la police à Montpellier.",
+            "details": "Onze vignerons de l'Aude étaient convoqués par la police judiciaire pour des dégradations commises lors de la manifestation de Béziers du 15 novembre 2025, qui avait réuni environ 4 000 personnes. Le syndicat des vignerons de l'Aude dénonce un « acharnement judiciaire » et accuse le parquet de raviver la colère d'une filière déjà en crise.",
+            "src": "France 3 Occitanie",
+            "url": "https://france3-regions.franceinfo.fr/occitanie/herault/sete/c-est-vraiment-degoutant-des-viticulteurs-bloquent-le-trafic-sur-cette-autoroute-pendant-trois-heures-pour-demander-la-liberation-de-leurs-collegues-interpelles-3459797.html"
+          },
+          {
+            "titre": "300 vignerons font le siège du commissariat de Montpellier",
+            "resume": "Le 2 décembre, quelque 300 viticulteurs se sont rassemblés devant le commissariat de Montpellier en soutien aux onze Audois convoqués.",
+            "details": "Les chiffres varient selon les médias, de 200 à 300 manifestants. Le rassemblement, lancé à l'appel du syndicat audois, a précédé le blocage de l'A9 dans l'après-midi. La filière languedocienne reste mobilisée contre la chute des prix et les importations.",
+            "src": "France 3 Occitanie",
+            "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/on-est-la-pour-les-soutenir-300-viticulteurs-mobilises-devant-le-commissariat-de-montpellier-pour-11-vignerons-audois-convoques-par-la-police-apres-des-degradations-3459410.html"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Arkane Lyon aurait trouvé un repreneur pour finir Blade",
+            "resume": "Selon The Verge, repris par PC Gamer le 2 décembre, Xbox a trouvé un acheteur pour son studio lyonnais Arkane Lyon.",
+            "details": "Microsoft, qui veut se séparer du studio de Dishonored, devait chercher un repreneur avant toute fermeture, comme l'impose le droit français ; l'échéance avait été repoussée au 13 décembre. Plusieurs offres circulaient, dont une d'Ubisoft. Environ 217 emplois sont en jeu ; l'identité de l'acheteur n'est pas confirmée officiellement.",
+            "src": "The Verge / PC Gamer",
+            "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
+          },
+          {
+            "titre": "Dan Houser, ex-Rockstar, prépare un monde ouvert comique",
+            "resume": "Le cofondateur de Rockstar a présenté le 2 décembre en vidéo son prochain jeu, un monde ouvert à tonalité comique, dont la vraie révélation est prévue en 2027.",
+            "details": "Le projet est développé par son studio Absurd Ventures et sera édité par le coréen Smilegate. L'ancien scénariste de GTA et Red Dead Redemption mène en parallèle d'autres projets dans son univers maison.",
+            "src": "Gaming Route",
+            "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
+          },
+          {
+            "titre": "Capcom débranchera Exoprimal en septembre 2027",
+            "resume": "Capcom a annoncé le 2 décembre le retrait de la vente de son jeu de tir multijoueur Exoprimal en mars 2027, puis la fermeture de ses serveurs en septembre 2027.",
+            "details": "Sorti en 2023, le jeu de tir à dinosaures n'a jamais trouvé son public. Le jeu deviendra injouable après l'arrêt des serveurs, nouvel exemple de la fragilité des titres « service ».",
+            "src": "Gaming Route",
+            "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
+          },
+          {
+            "titre": "Cyberpunk 2 pas encore en production complète, 320 développeurs fin 2027",
+            "resume": "CD Projekt a indiqué à ses investisseurs que Cyberpunk 2 n'était pas encore entré en pleine production.",
+            "details": "Le studio polonais vise 320 développeurs sur le projet d'ici fin 2027, signe d'une sortie encore lointaine. Ses équipes restent d'abord mobilisées sur le prochain The Witcher.",
+            "src": "Gaming Route",
+            "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Kuk, le jardin de 7 000 ans des Hautes-Terres",
+        "texte": "Bien avant les premiers explorateurs européens, des cultivateurs de Nouvelle-Guinée drainaient déjà des marais pour faire pousser des bananiers. Sur le site de Kuk, à environ 1 550 mètres d'altitude dans les Hautes-Terres occidentales de Papouasie-Nouvelle-Guinée, les archéologues ont mis au jour des buttes de culture et des fossés de drainage dont les plus anciens remontent à environ 7 000 ans. Les grains d'amidon et les phytolithes retrouvés montrent la culture du taro, de l'igname et de la banane, dont la domestication s'est en partie faite dans cette région. Kuk prouve que l'agriculture y a été inventée de façon indépendante, sans influence du Croissant fertile ou de la Chine. Le site a été inscrit au patrimoine mondial de l'Unesco en 2008, le premier de Papouasie-Nouvelle-Guinée."
+      },
+      "lecture": {
+        "en": {
+          "titre": "A French game studio may have found a lifeline",
+          "texte": "Arkane Lyon, the French studio behind the acclaimed Dishonored series, may finally have a future. According to a report by The Verge, Microsoft's Xbox division has found a buyer for the studio, which has been working for years on a game based on the Marvel character Blade.\nMicrosoft decided earlier this year to get rid of the studio as part of wider cost cuts. However, French labour law required the company to look for a potential buyer before it could shut the studio down. The deadline was pushed back to 13 December, and several companies, reportedly including Ubisoft, made offers.\nAbout 217 jobs depend on the outcome. Developers say Blade is close to completion, so a new owner could allow them to finish and release it. The name of the buyer has not been officially confirmed yet.",
+          "vocab": [
+            {
+              "cible": "lifeline",
+              "fr": "bouée de sauvetage",
+              "ex": "A French game studio may have found a lifeline"
+            },
+            {
+              "cible": "acclaimed",
+              "fr": "salué par la critique",
+              "ex": "the French studio behind the acclaimed Dishonored series"
+            },
+            {
+              "cible": "get rid of",
+              "fr": "se débarrasser de",
+              "ex": "Microsoft decided earlier this year to get rid of the studio"
+            },
+            {
+              "cible": "cost cuts",
+              "fr": "réductions de coûts",
+              "ex": "as part of wider cost cuts"
+            },
+            {
+              "cible": "shut down",
+              "fr": "fermer (une entreprise)",
+              "ex": "before it could shut the studio down"
+            },
+            {
+              "cible": "pushed back",
+              "fr": "repoussé",
+              "ex": "The deadline was pushed back to 13 December"
+            },
+            {
+              "cible": "depend on the outcome",
+              "fr": "dépendre de l'issue",
+              "ex": "About 217 jobs depend on the outcome."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why couldn't Microsoft simply close Arkane Lyon?",
+              "r": "Because French labour law required it to look for a buyer first."
+            },
+            {
+              "q": "Why could a new owner be good news for Blade?",
+              "r": "The game is close to completion, so the team could finish and release it."
+            }
+          ],
+          "src": "The Verge / PC Gamer",
+          "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
+        }
+      }
+    },
     {
       "id": "2026-12-02-18",
       "label": "Point de 18h",
@@ -2117,55 +2249,6 @@
           "src": "Zone Militaire (Opex360)",
           "url": "https://www.opex360.com/2026/10/20/levaluation-de-lengin-teleopere-de-brechage-mecanique-de-zone-destine-a-larmee-de-terre-est-en-bonne-voie/"
         }
-      }
-    },
-    {
-      "id": "2026-10-20-18",
-      "label": "Point de 18h",
-      "date": "2026-10-20",
-      "hour": 18,
-      "tz": "+2",
-      "publishedAt": "2026-10-20T16:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Sentinelle appelée en renfort pour la manifestation du 24 octobre",
-            "resume": "Laurent Nuñez a annoncé mardi 20 octobre à l'Assemblée le recours aux militaires de l'opération Sentinelle pour la mobilisation de samedi.",
-            "details": "Les soldats ne feront pas de maintien de l'ordre : ils reprendront des gardes statiques de sites sensibles afin de libérer policiers et gendarmes. Le dispositif inclurait aussi GIGN, RAID et BRI, et plus de 60 000 policiers ont été promis. Cette annonce suit les violences et pillages du 17 octobre.",
-            "src": "Époch Times / Police & Réalités",
-            "url": "https://www.epochtimes.fr/manifestations-du-24-octobre-laurent-nunez-va-deployer-les-militaires-de-sentinelle-pour-liberer-des-policiers-des-gardes-statiques-3374622.html",
-            "une": true
-          }
-        ],
-        "france": [
-          {
-            "titre": "Couvre-feux partiels à Paris, Lyon, Lille, Marseille, Nice et Bordeaux",
-            "resume": "Après les violences des 17 et 18 octobre contre la vie chère, des couvre-feux nocturnes ont été instaurés dans six grandes agglomérations dès le lundi 19 octobre.",
-            "details": "À Lille, la mesure court de 20h à 6h sur un périmètre précis de rues. Sébastien Lecornu a indiqué que de nouveaux couvre-feux pourraient être décidés mardi soir là où la situation l'exige.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/qui-est-concerne-pour-combien-de-temps-cinq-questions-sur-les-couvre-feux-partiels-mis-en-place-a-paris-bordeaux-lyon-lille-nice-et-marseille_8245186.html"
-          },
-          {
-            "titre": "Nuñez ordonne aux préfets d'interdire les manifestations à risque samedi",
-            "resume": "Dans une note du 19 octobre, le ministre de l'Intérieur demande d'interdire les rassemblements susceptibles de troubler l'ordre public le 24 octobre.",
-            "details": "Les préfets doivent d'abord privilégier le dialogue avec les organisateurs et n'interdire que si les conditions de sécurité ne peuvent être réunies. Un « acte II » est appelé notamment par une coordination de Gilets jaunes et des organisations étudiantes.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/laurent-nunez-demande-aux-prefets-d-interdire-les-manifestations-prevues-samedi-lorsque-le-dialogue-avec-les-organisateurs-n-aura-pas-permis-de-creer-les-conditions-de-securite-necessaires_8245669.html"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Crues dans le Gard et l'Hérault : A9 coupée, jusqu'à 50 routes fermées",
-            "resume": "Le Gard et l'Hérault restent en vigilance orange crues ce mardi 20 octobre après les pluies cévenoles commencées lundi.",
-            "details": "L'autoroute A9, coupée dans la nuit, a rouvert dans un sens ; des rues sont sous l'eau et plusieurs secteurs sont paralysés. La vigilance orange pluie-orages a été levée mardi, mais les cours d'eau comme le Gardon, la Cèze, le Vidourle et le Vistre restent surveillés.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/intemperies-autoroute-a9-coupee-30-routes-fermees-rues-sous-l-eau-plusieurs-secteurs-du-gard-et-de-l-herault-paralyses-par-des-inondations-et-des-crues-majeures-3436128.html"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Onésime, l'esclave qui enseigna la variolation à Boston",
-        "texte": "En 1716, le pasteur Cotton Mather écrit à la Royal Society de Londres qu'un homme qu'il possède, Onésime, lui a décrit une pratique de son pays d'origine en Afrique : inoculer du pus de variole pour protéger contre la maladie. Mather avait acquis Onésime en 1706 et l'avait interrogé sur d'éventuelles cicatrices de vaccination. Lors de l'épidémie de 1721 à Boston, le médecin Zabdiel Boylston inocula environ 280 personnes. Environ 2 % d'entre elles moururent, contre près de 14 % des quelque 5 900 malades touchés naturellement. La méthode, vivement contestée par une partie des médecins, fut l'un des premiers essais statistiques de l'histoire médicale américaine."
       }
     }
   ]
