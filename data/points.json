@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-05T09:32:58Z",
+  "updatedAt": "2026-12-05T15:32:56Z",
   "points": [
+    {
+      "id": "2026-12-05-18",
+      "label": "Point de 18h",
+      "date": "2026-12-05",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-05T17:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "une": true,
+            "titre": "Vie chère, acte VIII : Angers bascule dans le chaos près du marché de Noël",
+            "resume": "À Angers, la manifestation non déclarée contre la vie chère de ce samedi 5 décembre a tourné aux affrontements dès son départ, puis à des scènes de chaos dans le centre-ville, jusqu'aux abords du marché de Noël.",
+            "details": "Faute de déclaration, le rassemblement était interdit, comme à Dijon, au Mans ou à Marseille, où les préfectures ont pris des arrêtés pour le week-end. La coordination des Gilets jaunes appelait à converger vers Paris, sans point de rendez-vous ni cortège déclaré. Au Mans, les autorités constatent une fréquentation en net recul d'un samedi à l'autre ; le bilan chiffré national n'est pas encore connu.",
+            "src": "Ouest-France",
+            "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-contre-la-vie-chere-a-angers-du-5-decembre-des-affrontements-au-marche-de-noel-des-scenes-de-chaos-dans-le-centre-cdb6f577-ec01-47e5-b18b-b57bf4cee21c"
+          },
+          {
+            "titre": "Canon français : Retailleau refuse d'interdire les banquets, Vannes sous haute sécurité",
+            "resume": "Invité de franceinfo ce samedi, Bruno Retailleau a jugé qu'il ne faut « surtout pas interdire » les banquets du Canon français, le jour où l'un d'eux se tient à Vannes.",
+            "details": "Pour le candidat LR à la présidentielle, une interdiction reviendrait à donner une prime à la violence. À gauche, Mathilde Panot (LFI) et Arthur Delaporte (PS) réclamaient l'interdiction, accusant le mouvement de proximité avec l'extrême droite après des heurts à Biarritz. À Vannes, la préfecture a interdit toute déambulation et déployé un important dispositif de sécurité.",
+            "src": "franceinfo",
+            "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/il-ne-faut-surtout-pas-interdire-les-banquets-du-canon-francais-selon-bruno-retailleau_8285819.html"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Épinal : urgences filtrées par le 15 dès ce soir 18h30",
+            "resume": "Faute de médecins, l'hôpital Émile-Durkheim d'Épinal impose un appel préalable au SAMU-Centre 15 pour accéder aux urgences dans la nuit du samedi 5 au dimanche 6 décembre, à partir de 18h30.",
+            "details": "Le régulateur oriente ensuite vers un conseil médical, un médecin de ville, une maison médicale ou les urgences. Les urgences pédiatriques et gynéco-obstétricales ne sont pas concernées. Celles de Neufchâteau et de Saint-Dié-des-Vosges restent ouvertes 24h/24 ; la mesure a été décidée avec l'ARS.",
+            "src": "ICI Grand Est",
+            "url": "https://www.ici.fr/grand-est/vosges-88/epinal/une-reorganisation-des-urgences-a-l-hopital-d-epinal-dans-la-nuit-du-5-au-6-decembre-faute-d-effectifs-suffisants-6124239"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Arkane Lyon : Ubisoft écarté, Microsoft aurait trouvé un autre repreneur",
+            "resume": "Selon Tom Warren (The Verge), rapporté ce 5 décembre, Microsoft aurait trouvé un acheteur pour le studio lyonnais Arkane Lyon, et Ubisoft ne serait plus dans la course.",
+            "details": "Rien n'est signé : la consultation des représentants du personnel a été prolongée jusqu'à la mi-décembre. Le studio, auteur de Dishonored et Deathloop, est l'un des plus réputés de France ; l'identité du repreneur n'a pas été dévoilée.",
+            "src": "Clubic",
+            "url": "https://clubic.com/actualite-642469-arkane-lyon-microsoft-aurait-trouve-un-autre-acheteur-qu-ubisoft.html"
+          },
+          {
+            "titre": "Rayman Origins Enhanced ne sera pas vendu seul, confirme Ubisoft",
+            "resume": "Ubisoft a confirmé que le remaster Rayman Origins Enhanced Edition reste réservé aux acheteurs de Rayman Legends Retold et ne sera pas commercialisé séparément.",
+            "details": "Les deux jeux sont sortis le 3 décembre sur PS5, Xbox Series, Switch 2 et PC. Le studio français mise sur ce lot pour la période des fêtes, quelques jours avant les Game Awards du 10 décembre.",
+            "src": "L'Informatique",
+            "url": "https://linformatique.org/rayman-origins-enhanced-edition-ubisoft"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le phare romain qui éclaire encore l'Atlantique",
+        "texte": "Sur un promontoire de La Corogne, en Galice, un phare construit par les Romains guide toujours les navires, près de deux mille ans après sa construction. La tour d'Hercule a été érigée à la fin du Ier ou au début du IIe siècle, sous l'empereur Trajan, à l'entrée d'une route maritime vers la Gaule et la Bretagne. Une inscription au pied de l'édifice livre même le nom de son architecte, Caius Sevius Lupus, originaire d'Aeminium, l'actuelle Coimbra au Portugal. Entre 1788 et 1791, l'ingénieur Eustaquio Giannini l'a enveloppée d'un habillage néoclassique sans détruire le noyau romain, qui reste visible à l'intérieur. Haute d'environ 55 mètres, elle est le seul phare romain encore en service et figure depuis 2009 au patrimoine mondial de l'Unesco."
+      }
+    },
     {
       "id": "2026-12-05-12",
       "label": "Point de 12h",
@@ -2059,48 +2115,6 @@
       "culture": {
         "sujet": "Hōkūleʻa, 4 000 km sans boussole ni carte",
         "texte": "En 1976, une pirogue double hawaïenne a relié Hawaï à Tahiti sans aucun instrument de navigation. La Hōkūleʻa, réplique d'une pirogue polynésienne mise à l'eau en 1975, a quitté Maui le 1er mai 1976 et touché Tahiti environ 34 jours plus tard. Son navigateur, Mau Piailug (né en 1932 sur l'atoll de Satawal, en Micronésie), se repérait aux levers et couchers d'étoiles, à la houle et au vol des oiseaux. Il a ainsi parcouru environ 4 000 km de Pacifique, prouvant que les Polynésiens avaient pu coloniser les îles par la navigation volontaire plutôt que par la dérive."
-      }
-    },
-    {
-      "id": "2026-10-23-12",
-      "label": "Point de 12h",
-      "date": "2026-10-23",
-      "hour": 12,
-      "tz": "+2",
-      "publishedAt": "2026-10-23T10:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "titre": "Tempête Austen : vigilance orange vents violents sur 23 départements",
-            "resume": "Météo-France a étendu ce vendredi 23 octobre la vigilance orange vent à 23 départements, dont toute l'Île-de-France, avec des trains supprimés en série.",
-            "details": "Les rafales peuvent dépasser 110 km/h dans les terres et 130 km/h sur le littoral normand. La SNCF a suspendu tout le trafic en Normandie jusqu'à samedi après-midi. En Hauts-de-France, plusieurs lignes régionales sont coupées, et le Pas-de-Calais est en orange de 12h à 20h.",
-            "src": "Actu.fr / L'Express",
-            "url": "https://actu.orange.fr/france/tempete-austen-quinze-departements-places-en-vigilance-orange-pour-vents-violents-vendredi-l-express-via-6medias-CNT000002tkfMp.html",
-            "une": true
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Austen : aucun TER sur Strasbourg–Paris et Mulhouse–Paris ce vendredi",
-            "resume": "Les circulations sont interrompues du 23 au 24 octobre sur les lignes Paris-Châlons-Strasbourg et Paris-Troyes-Mulhouse à cause de la tempête.",
-            "details": "Le plan de transport TER Grand Est annonce zéro train ce vendredi sur ces deux axes. Une reprise progressive est envisagée samedi 24 vers 12h, sous réserve des conditions météo et des contrôles de sécurité. Des travaux sont aussi signalés à Nancy samedi matin.",
-            "src": "TER Grand Est",
-            "url": "https://www.ter.sncf.com/grand-est/se-deplacer/infos-trafic/perturbations"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Call of Duty: Modern Warfare 4 sort aujourd'hui sur PS5, Xbox, PC et Switch 2",
-            "resume": "Le nouveau Call of Duty est disponible dès ce 23 octobre, sans version PS4 ni Xbox One.",
-            "details": "Le jeu est vendu 79,99 € en édition standard et n'est pas dans le Game Pass au lancement. Le crossplay complet est prévu entre toutes les plateformes. C'est le retour de la série sur une console Nintendo, une des promesses faites lors du rachat d'Activision par Microsoft.",
-            "src": "Gamewave",
-            "url": "https://gamewave.fr/call-of-duty-modern-warfare-4/call-of-duty-modern-warfare-4-heure-de-sortie-en-france-sur-pc-et-consoles/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Tchogha Zanbil, la ziggourat élamite sortie de terre par avion",
-        "texte": "C'est une compagnie pétrolière qui a découvert, en 1935, l'une des plus grandes ziggourats hors de Mésopotamie : lors d'un survol du Khouzestan, des prospecteurs repèrent une colline géométrique dans la plaine. Elle abrite Dur Untash, cité fondée vers 1250 av. J.-C. par le roi élamite Untash-Napirisha. La ziggourat comptait cinq étages pour environ 52 m de haut ; il en reste une vingtaine de mètres. Ses briques cuites portent des inscriptions en élamite, parfois en akkadien, dédiées aux dieux Inshushinak et Napirisha. L'archéologue Roman Ghirshman la fouille de 1951 à 1962, et le site devient en 1979 le premier bien iranien inscrit au patrimoine mondial de l'UNESCO."
       }
     }
   ]
