@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-05T03:33:07Z",
+  "updatedAt": "2026-12-05T09:32:58Z",
   "points": [
+    {
+      "id": "2026-12-05-12",
+      "label": "Point de 12h",
+      "date": "2026-12-05",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-05T11:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "titre": "Vie chère : acte VIII sous haute surveillance dans plusieurs villes",
+            "resume": "Le mouvement contre la vie chère organise ce samedi 5 décembre sa huitième journée de mobilisation, face à une série d'interdictions préfectorales.",
+            "details": "Les préfets ont interdit les rassemblements non déclarés dans les centres de Dijon, Besançon et Le Mans, ainsi que dans tout le département des Bouches-du-Rhône jusqu'à lundi 5h. À Lyon, un vaste périmètre est fermé aux manifestations à partir de midi en raison de la Fête des Lumières. Les autorités invoquent les débordements des précédentes journées ; les revendications portent sur les salaires et le blocage des prix de l'énergie et des produits de base.",
+            "src": "Ouest-France",
+            "url": "https://www.ouest-france.fr/societe/manifestation/mobilisation-du-samedi-5-decembre-au-mans-la-prefecture-interdit-a-nouveau-toute-manifestation-dans-deux-secteurs-de-la-ville-c8b2dbfc-eff5-11f1-92a4-d1a3d49e8576",
+            "une": true
+          },
+          {
+            "titre": "Présidentielle : Mélenchon défie Édouard Philippe sur ses terres du Havre",
+            "resume": "Jean-Luc Mélenchon, candidat LFI pour 2027, tient ce samedi un meeting au Havre, la ville d'Édouard Philippe.",
+            "details": "C'est son troisième grand rendez-vous de l'automne, après Clermont-Ferrand le 11 octobre et la convention du Bourget le 7 novembre. Le choix est symbolique : ancien bastion communiste, Le Havre est dirigé par l'un de ses principaux concurrents pour l'accès au second tour. Mélenchon y avait obtenu 30,17 % au premier tour en 2022 ; Raphaël Glucksmann et Fabien Roussel tiennent leur premier meeting dimanche.",
+            "src": "franceinfo",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Montpellier : centre-ville interdit aux rassemblements jusqu'à 22h",
+            "resume": "Le préfet de l'Hérault interdit tout rassemblement dans une partie du centre de Montpellier ce samedi, de 8h à 22h.",
+            "details": "La mesure vise les appels à manifester relayés sur les réseaux sociaux dans le cadre de l'acte VIII contre la vie chère. La préfecture s'appuie sur les troubles constatés lors des précédentes journées. Un arrêté national interdit par ailleurs la vente et l'usage de feux d'artifice en métropole jusqu'au 12 décembre.",
+            "src": "Tout Montpellier",
+            "url": "https://toutmontpellier.fr/news/montpellier-les-rassemblements-interdits-dans-le-centre-ce-samedi-5-de"
+          },
+          {
+            "titre": "Toulouse : trois cortèges annoncés, aucun déclaré en préfecture",
+            "resume": "Les manifestants contre la vie chère prévoient trois points de départ à Toulouse ce samedi : Esquirol, les Carmes et Jean-Jaurès.",
+            "details": "Aucune de ces manifestations n'a été déclarée auprès de la préfecture de Haute-Garonne. La ville avait déjà connu des perturbations vendredi avec l'Agriparade des agriculteurs. Des perturbations dans le centre sont à prévoir dans l'après-midi.",
+            "src": "Headtopics",
+            "url": "https://fr.headtopics.com/news/manifestation-contre-la-vie-chere-a-toulouse-trois-points-90451519"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Game Awards : Geoff Keighley promet une technologie qui « changera votre avenir »",
+            "resume": "À cinq jours de la cérémonie du 10 décembre, l'organisateur des Game Awards a teasé une première mystérieuse présentée comme une « nouvelle technologie ».",
+            "details": "Le visuel diffusé alimente les hypothèses, plusieurs sites y voyant plutôt un indice vers Judas, le jeu de Ken Levine, sans confirmation. GTA VI mène les nominations avec huit citations, et CD Projekt Red a confirmé une nouvelle présentation de The Witcher 4 lors du show.",
+            "src": "Xboxygen",
+            "url": "https://www.xboxygen.com/News/377057-game-awards-2026-la-mysterieuse-annonce-de-nouvelle-technologie-a-deja-ete-dechiffree"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "La langue des signes née sans professeur",
+        "texte": "Au Nicaragua, une langue entière est apparue sous les yeux des linguistes en moins de dix ans, inventée par des enfants. En 1977, une école spécialisée de Managua accueille une cinquantaine d'enfants sourds, jusque-là isolés dans leurs familles avec de simples gestes domestiques. Après la révolution sandiniste, un centre professionnel ouvre en 1980 et compte plus de 400 élèves en 1983. Les enseignants misent sur la lecture labiale, mais dans la cour et le bus, les élèves fusionnent leurs gestes en un système commun. Invitée en 1986, la linguiste américaine Judy Kegl constate que les plus jeunes, arrivés ensuite, ont doté cette langue d'une grammaire plus riche et régulière que celle de leurs aînés. L'Idioma de Señas de Nicaragua est depuis un cas d'école sur la capacité innée des enfants à créer une langue."
+      }
+    },
     {
       "id": "2026-12-05-06",
       "label": "Point de 6h",
@@ -2045,126 +2101,6 @@
       "culture": {
         "sujet": "Tchogha Zanbil, la ziggourat élamite sortie de terre par avion",
         "texte": "C'est une compagnie pétrolière qui a découvert, en 1935, l'une des plus grandes ziggourats hors de Mésopotamie : lors d'un survol du Khouzestan, des prospecteurs repèrent une colline géométrique dans la plaine. Elle abrite Dur Untash, cité fondée vers 1250 av. J.-C. par le roi élamite Untash-Napirisha. La ziggourat comptait cinq étages pour environ 52 m de haut ; il en reste une vingtaine de mètres. Ses briques cuites portent des inscriptions en élamite, parfois en akkadien, dédiées aux dieux Inshushinak et Napirisha. L'archéologue Roman Ghirshman la fouille de 1951 à 1962, et le site devient en 1979 le premier bien iranien inscrit au patrimoine mondial de l'UNESCO."
-      }
-    },
-    {
-      "id": "2026-10-23-06",
-      "label": "Point de 6h",
-      "date": "2026-10-23",
-      "hour": 6,
-      "tz": "+2",
-      "publishedAt": "2026-10-23T04:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Mirage 2000D de Nancy : les deux aviateurs sont morts",
-            "resume": "Le ministère des Armées a confirmé le 22 octobre la mort du lieutenant-colonel Sarkissian et du lieutenant Klysz, équipage du Mirage 2000D accidenté mardi soir.",
-            "details": "L'appareil de la base aérienne 133 de Nancy-Ochey effectuait une mission d'entraînement de nuit quand il a disparu des radars en approche finale, vers 22h40 le 20 octobre. Aucune tentative d'éjection n'a été observée. Une enquête de sécurité aérienne et une enquête judiciaire sont ouvertes, les causes restent inconnues.",
-            "src": "Ministère des Armées",
-            "url": "https://www.defense.gouv.fr/air/actualites/deces-lequipage-dun-mirage-2000d-larmee-lair-lespace",
-            "une": true
-          },
-          {
-            "titre": "Défense : la France veut un accord militaire avec les Fidji",
-            "resume": "Le Conseil des ministres du 22 octobre a adopté un projet de loi approuvant un accord de coopération de défense et de statut des forces avec les Fidji.",
-            "details": "Le texte couvre l'armement, la formation et l'aide humanitaire. Il consolide la présence française dans le Pacifique Sud, où l'accord doit encore être ratifié par le Parlement.",
-            "src": "Élysée",
-            "url": "https://www.elysee.fr/emmanuel-macron/2026/10/22/compte-rendu-du-conseil-des-ministres-du-22-octobre-2026"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Violences du 17 octobre : les oppositions étrillent la réunion de Matignon",
-            "resume": "Après la réunion des partis convoquée par Lecornu, les oppositions dénoncent une perte de temps et des responsabilités minimisées.",
-            "details": "Manuel Bompard (LFI) reproche au Premier ministre d'avoir fait perdre du temps au pays. Dans la journée, Emmanuel Macron avait présidé un conseil de sécurité avec Sébastien Lecornu et les services de renseignement. L'exécutif prépare un dispositif massif pour la mobilisation de samedi 24 octobre.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/reunion-des-partis-a-matignon-sebastien-lecornu-a-fait-perdre-du-temps-au-pays-denonce-manuel-bompard_8249335.html"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Crash du Mirage 2000D : Nancy-Ochey pleure ses deux aviateurs",
-            "resume": "Le décès de l'équipage du Mirage 2000D de la base aérienne 133 est confirmé, après le crash de mardi soir en Meurthe-et-Moselle.",
-            "details": "L'avion, engagé dans un vol d'entraînement de nuit de l'escadron 2/3 « Champagne », s'est écrasé près de Nancy. Le lieutenant Quentin Klysz, 27 ans, servait à Nancy-Ochey depuis août 2025 ; le lieutenant-colonel Antranig Sarkissian, 44 ans, commandait le polygone de tir de Suippes (Marne).",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/crash-du-mirage-2000-d-de-la-base-aerienne-133-de-nancy-le-deces-des-deux-membres-de-l-equipage-confirme-3437931.html"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Capcom ID : 11,77 millions de comptes touchés par une fuite",
-            "resume": "Capcom a révélé le 22 octobre une intrusion détectée le 19 octobre, exposant les données de 11 774 247 comptes Capcom ID.",
-            "details": "Il s'agit surtout d'adresses e-mail et de métadonnées de connexion, dont la dernière adresse IP. 196 comptes ont vu leur mot de passe modifié par l'attaquant, réinitialisé depuis. Capcom exclut toute fuite de données bancaires, a alerté la police d'Osaka et met en garde contre le phishing.",
-            "src": "Gamereactor",
-            "url": "https://www.gamereactor.fr/la-violation-de-capcom-id-a-expose-les-donnees-de-pres-de-12-millions-de/"
-          },
-          {
-            "titre": "Cyberpunk 2077 2.5 : double arme et cyberwares arrivent",
-            "resume": "CD Projekt RED déploie le 22 octobre sa mise à jour gratuite 2.5, liée à la saison 2 d'Edgerunners, sur PC, PS5 et Xbox Series.",
-            "details": "Elle ajoute un style de jeu à deux armes et de nouvelles options de personnalisation des cyberwares. Les versions Switch 2 et Mac suivront plus tard, sans date annoncée. La série animée Edgerunners 2 est disponible sur Netflix depuis le 20 octobre.",
-            "src": "Gameblog",
-            "url": "https://www.gameblog.fr/jeu-video/ed/news/cyberpunk-2077-maj-2-5-edgerunners-2-725012"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Q'eswachaka, le pont d'herbe retissé chaque année",
-        "texte": "Dans les Andes péruviennes, un pont de plus de 30 mètres de long est entièrement détruit puis reconstruit chaque année, à la main, avec de l'herbe. Le Q'eswachaka franchit la rivière Apurímac et perpétue une technique inca vieille de plusieurs siècles. Chaque mois de juin, quatre communautés quechua tressent des cordelettes d'herbe (qoya) en câbles épais, puis tendent l'ouvrage en trois jours environ. Les hommes bâtissent la structure, les femmes préparent les cordes, et le travail s'accompagne de rituels dédiés à la Pachamama. L'UNESCO a inscrit ce savoir-faire au patrimoine culturel immatériel de l'humanité en 2013."
-      },
-      "lecture": {
-        "en": {
-          "titre": "Capcom admits a breach of nearly 12 million accounts",
-          "texte": "Japanese game publisher Capcom has confirmed that an unauthorised third party gained access to its player account system, called Capcom ID. The company says 11,774,247 accounts were affected worldwide.\nMost of the stolen data consists of email addresses and login details, such as the date an account was created and the IP address used for the last sign-in. For a few dozen accounts, personal information like birth dates was also exposed. Capcom noticed the intrusion on 19 October and reported it to the police in Osaka and to Japan's data protection authority before going public on 22 October.\nThe attacker changed the passwords of 196 accounts, which the company has since reset. Capcom insists that no payment data was leaked, but it warns players to be careful with suspicious emails that pretend to come from the publisher. Experts say phishing attempts often follow this kind of leak, so players should never click on links asking for their password.",
-          "vocab": [
-            {
-              "cible": "unauthorised third party",
-              "fr": "tiers non autorisé",
-              "ex": "Capcom has confirmed that an unauthorised third party gained access to its player account system."
-            },
-            {
-              "cible": "affected",
-              "fr": "touché, concerné",
-              "ex": "The company says 11,774,247 accounts were affected worldwide."
-            },
-            {
-              "cible": "exposed",
-              "fr": "exposé, divulgué",
-              "ex": "For a few dozen accounts, personal information like birth dates was also exposed."
-            },
-            {
-              "cible": "intrusion",
-              "fr": "intrusion",
-              "ex": "Capcom noticed the intrusion on 19 October."
-            },
-            {
-              "cible": "go public",
-              "fr": "rendre public",
-              "ex": "Capcom reported it to the police before going public on 22 October."
-            },
-            {
-              "cible": "insist",
-              "fr": "affirmer avec force",
-              "ex": "Capcom insists that no payment data was leaked."
-            },
-            {
-              "cible": "warn",
-              "fr": "mettre en garde",
-              "ex": "It warns players to be careful with suspicious emails."
-            }
-          ],
-          "questions": [
-            {
-              "q": "When did Capcom notice the intrusion?",
-              "r": "On 19 October."
-            },
-            {
-              "q": "What did the attacker change on 196 accounts?",
-              "r": "The passwords."
-            }
-          ],
-          "src": "Gamereactor",
-          "url": "https://www.gamereactor.fr/la-violation-de-capcom-id-a-expose-les-donnees-de-pres-de-12-millions-de/"
-        }
       }
     }
   ]
