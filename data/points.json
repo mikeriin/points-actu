@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-04T15:32:45Z",
+  "updatedAt": "2026-12-05T03:33:07Z",
   "points": [
+    {
+      "id": "2026-12-05-06",
+      "label": "Point de 6h",
+      "date": "2026-12-05",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-05T05:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "titre": "Budget 2027 : Bercy vise les retraités pour trouver des économies",
+            "resume": "Vendredi 4 décembre sur franceinfo, le ministre des Comptes publics David Amiel a jugé « indispensable » de réformer l'abattement fiscal de 10 % dont bénéficient les retraités.",
+            "details": "L'exécutif chercherait au moins 6 milliards d'euros d'économies supplémentaires pour tenir la trajectoire du budget 2027, selon Les Échos. L'abattement de 10 % sur les pensions, plafonné, profite surtout aux retraités les plus aisés et figure depuis longtemps parmi les niches visées. La mesure promet un débat tendu au Parlement, où le gouvernement Lecornu ne dispose pas de majorité.",
+            "src": "franceinfo",
+            "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html",
+            "une": true
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Nancy : grand défilé de la Saint-Nicolas sous haute sécurité",
+            "resume": "Le défilé de la Saint-Nicolas traverse Nancy ce samedi 5 décembre jusqu'à la place Stanislas, avec un dispositif de sécurité renforcé.",
+            "details": "Le centre-ville est fermé à la circulation pendant le défilé : la ville conseille le train, le tram et les parkings relais. C'est le temps fort des fêtes de Saint-Nicolas, qui courent du 20 novembre au 3 janvier et attirent chaque année des dizaines de milliers de visiteurs en Lorraine.",
+            "src": "Onivapp",
+            "url": "https://onivapp.com/blog/fetes-de-saint-nicolas-nancy-2026"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le « homard des arbres » qui a survécu sur un rocher",
+        "texte": "Pendant 80 ans, on a cru disparu un phasme géant de 15 cm, avant de le retrouver accroché à un seul buisson sur un pic rocheux perdu dans le Pacifique. Le phasme de l'île Lord Howe (Dryococelus australis), surnommé « homard des arbres », pullulait sur cette île au large de l'Australie jusqu'au naufrage du navire Makambo en juin 1918, qui y débarqua des rats. En quelques années, l'insecte fut anéanti et considéré comme éteint. En février 2001, des scientifiques escaladant Ball's Pyramid, un piton volcanique de 562 m situé à une vingtaine de kilomètres de Lord Howe, découvrirent 24 individus sous un unique arbuste. En 2003, quelques spécimens furent prélevés et confiés notamment au zoo de Melbourne, où l'élevage a depuis produit des milliers d'insectes en vue d'une réintroduction sur l'île, débarrassée de ses rats en 2019."
+      },
+      "lecture": {
+        "en": {
+          "titre": "Nancy Celebrates Saint Nicholas with a Giant Parade",
+          "texte": "On Saturday 5 December, the city of Nancy, in north-eastern France, holds its famous Saint Nicholas parade. Floats, music bands and costumed characters move slowly through the streets before reaching Place Stanislas, the elegant square at the heart of the city.\nThe parade is the highlight of a festival that runs from 20 November to 3 January. Saint Nicholas is the patron saint of Lorraine, and the tradition is deeply rooted in the region: children often receive gifts and gingerbread on this day, long before Christmas.\nBecause the event attracts huge crowds, the authorities have stepped up security this year. The city centre is closed to traffic, and residents are encouraged to take the train or the tram, or to leave their cars in park-and-ride car parks on the outskirts.",
+          "vocab": [
+            {
+              "cible": "float",
+              "fr": "char (de défilé)",
+              "ex": "Floats, music bands and costumed characters move slowly through the streets."
+            },
+            {
+              "cible": "highlight",
+              "fr": "temps fort",
+              "ex": "The parade is the highlight of a festival that runs from 20 November to 3 January."
+            },
+            {
+              "cible": "deeply rooted",
+              "fr": "profondément ancré",
+              "ex": "The tradition is deeply rooted in the region."
+            },
+            {
+              "cible": "to attract huge crowds",
+              "fr": "attirer des foules immenses",
+              "ex": "Because the event attracts huge crowds, the authorities have stepped up security this year."
+            },
+            {
+              "cible": "to step up",
+              "fr": "renforcer, intensifier",
+              "ex": "The authorities have stepped up security this year."
+            },
+            {
+              "cible": "to be encouraged to",
+              "fr": "être incité à",
+              "ex": "Residents are encouraged to take the train or the tram."
+            },
+            {
+              "cible": "outskirts",
+              "fr": "périphérie, abords",
+              "ex": "Leave their cars in park-and-ride car parks on the outskirts."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where does the parade end?",
+              "r": "At Place Stanislas, in the heart of Nancy."
+            },
+            {
+              "q": "Why is the city centre closed to traffic?",
+              "r": "Because the parade attracts huge crowds and security has been stepped up."
+            }
+          ],
+          "src": "Onivapp",
+          "url": "https://onivapp.com/blog/fetes-de-saint-nicolas-nancy-2026"
+        }
+      }
+    },
     {
       "id": "2026-12-04-18",
       "label": "Point de 18h",
@@ -2077,87 +2165,6 @@
           "src": "Gamereactor",
           "url": "https://www.gamereactor.fr/la-violation-de-capcom-id-a-expose-les-donnees-de-pres-de-12-millions-de/"
         }
-      }
-    },
-    {
-      "id": "2026-10-22-18",
-      "label": "Point de 18h",
-      "date": "2026-10-22",
-      "hour": 18,
-      "tz": "+2",
-      "publishedAt": "2026-10-22T16:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "La DGA teste le drone transocéanique O-16 d'Exail",
-            "resume": "La Direction générale de l'armement évalue le drone O-16 d'Exail, capable de longues traversées, selon Opex360 le 22 octobre.",
-            "details": "L'essai s'inscrit dans l'ambition de la Marine nationale de « droniser » ses moyens, défendue par son chef d'état-major, l'amiral Christophe Cluzel. Le O-16 est conçu pour des missions de longue durée en autonomie, sur plusieurs semaines.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/10/22/la-direction-generale-de-larmement-evalue-le-drone-sous-marin-transoceanique-oryx-o-16-dexail/"
-          },
-          {
-            "titre": "Pégase 26 : 40 000 km pour les Rafale et ravitailleurs",
-            "resume": "La mission Pégase 26 de la projection aérienne s'est achevée le 15 octobre après plus de 40 000 km parcourus.",
-            "details": "Menée par le CDAOA du 8 septembre au 15 octobre, elle a mobilisé environ 300 aviateurs, quatre Rafale, trois MRTT Phénix et deux A400M Atlas. Ce type de déploiement lointain teste la capacité de l'armée de l'Air et de l'Espace à projeter sa puissance loin de la métropole.",
-            "src": "Défense Sud-Est",
-            "url": "https://www.defense.gouv.fr/defense-sud-est/actualites/pegase-26-cdaoa-au-coeur-projection-puissance-aerienne"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Samedi 24 : GIGN, RAID, blindés et hélicoptères face aux manifestations",
-            "resume": "Le gouvernement prépare un dispositif de sécurité massif pour la mobilisation de samedi 24 octobre, après les violences du 17.",
-            "details": "Laurent Nuñez a demandé aux préfets d'interdire les rassemblements quand la sécurité n'est pas garantie ; des interdictions sont signalées à Lyon, Toulon, Chambéry, Le Mans et Caen. Lecornu juge le dispositif du 17 « trop statique » : les forces seront environ 20 % plus nombreuses, avec des unités d'élite et des militaires Sentinelle pour libérer policiers et gendarmes.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/militaires-de-la-force-sentinelle-gign-helicopteres-quels-sont-les-moyens-supplementaires-annonces-pour-le-dispositif-de-securite-de-la-mobilisation-du-24-octobre_8247091.html",
-            "une": true
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Ardennes : Blagny retrouve l'eau du robinet après les PFAS",
-            "resume": "À Blagny, l'eau potable est de nouveau distribuée via la commune voisine après une contamination aux PFAS, rapporte France 3 le 22 octobre.",
-            "details": "Les habitants, privés d'eau du robinet, sont soulagés par ce raccordement de secours. Les PFAS, polluants dits « éternels », posent un défi croissant aux réseaux d'eau potable.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/"
-          },
-          {
-            "titre": "Strasbourg : les vitriers réparent les devantures brisées le 17",
-            "resume": "Après la manifestation du 17 octobre, les commerçants strasbourgeois gardent des traces de tentatives d'effraction.",
-            "details": "Les vitriers sont débordés pour remplacer les vitrines cassées. La mobilisation du 17 avait aussi dégénéré à Mulhouse.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Toulouse : le couvre-feu inquiète des policiers déjà épuisés",
-            "resume": "Le couvre-feu toulousain, de 23h59 à 5h pendant trois nuits à partir de jeudi, doit rassurer habitants et commerçants.",
-            "details": "La préfecture l'a décidé après les pillages et dégradations du 17 octobre dans l'hypercentre. Des policiers redoutent de devoir l'assurer alors qu'ils sont déjà sur les rotules ; la mairie a évalué les premiers dégâts à au moins 675 000 euros.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/apres-les-pillages-le-couvre-feu-a-toulouse-qui-vise-a-rassurer-habitants-et-commercants-inquiete-des-policiers-deja-epuises-qui-devront-assurer-cette-mission-3437274.html"
-          },
-          {
-            "titre": "Gard : la décrue s'amorce en Petite Camargue après les crues",
-            "resume": "Après plus de 200 mm de pluie en moins de 12 heures dans la nuit du 19 au 20 octobre, l'eau recule dans le Gard.",
-            "details": "La Petite Camargue est la plus touchée, des foyers ont été privés d'électricité et l'A9 a été coupée vers Montpellier. Des éleveurs de Camargue ont déplacé leurs bêtes pour éviter qu'elles se noient.",
-            "src": "ICI",
-            "url": "https://www.ici.fr/occitanie/gard-30/direct-vigilance-orange-pluie-inondation-a-quoi-s-attendre-dans-le-gard-et-en-lozere-1411270"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Xbox : de nouvelles vagues de licenciements prévues d'ici janvier",
-            "resume": "Fortune rapporte que de nouveaux plans de licenciements touchent Xbox en octobre, novembre et janvier.",
-            "details": "Environ 1 868 postes ont déjà été supprimés sur un objectif de 3 200 en un an. La flambée des prix de la mémoire alourdit la facture matérielle : la future console Helix pourrait coûter 1 200 à 1 800 dollars sans subvention. Microsoft n'a pas confirmé ces plans.",
-            "src": "Fortune",
-            "url": "https://fortune.com/2026/10/20/the-non-gamer-ceo-racing-to-save-microsofts-xbox"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le phasme « homard terrestre » revenu d'entre les morts",
-        "texte": "Un insecte de 12 cm, déclaré éteint en 1920, a survécu sur un rocher battu par les vagues. Le phasme de l'île Lord Howe (Dryococelus australis) a disparu de son île d'origine après l'échouement du navire Makambo en 1918, qui a lâché des rats noirs. En 1964, des alpinistes en trouvent un cadavre sur Ball's Pyramid, une aiguille de 562 m à 23 km de là. En 2001, des chercheurs y découvrent environ 24 individus, tous sous un unique buisson. Une poignée est ramenée en Australie en 2003 pour un élevage en captivité, point de départ de la sauvegarde de l'espèce."
       }
     }
   ]
