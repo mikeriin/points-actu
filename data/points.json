@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-06T09:32:49Z",
+  "updatedAt": "2026-12-06T15:32:57Z",
   "points": [
+    {
+      "id": "2026-12-06-18",
+      "label": "Point de 18h",
+      "date": "2026-12-06",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-06T17:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "titre": "Kaliningrad : Barrot dément tout projet de blocus européen",
+            "resume": "En visite à Vilnius ce dimanche 6 décembre, Jean-Noël Barrot a assuré que les Européens n'avaient aucune intention d'isoler l'exclave russe de Kaliningrad.",
+            "details": "Le ministre des Affaires étrangères répondait aux accusations relayées par la presse russe, qu'il a qualifiées de propagande en appelant à « ne pas se laisser intoxiquer ». Cette étape lituanienne clôturait une tournée de trois jours dans les pays baltes. Il a aussi rappelé que l'UE prépare un nouveau paquet de sanctions contre Moscou et déploré le soutien de la Biélorussie aux manœuvres de déstabilisation russes.",
+            "src": "France 24 / AFP",
+            "url": "https://www.france24.com/fr/europe/20261206-europe-pas-intention-r%C3%A9aliser-blocus-kaliningrad-assure-barrot-lituanie-france",
+            "une": true
+          },
+          {
+            "titre": "Marine Le Pen s'affiche à Rome aux côtés de Giorgia Meloni",
+            "resume": "La cheffe de file du RN a pris la parole ce dimanche après-midi à Atreju, la grande fête du parti de Giorgia Meloni, au Circus Maximus de Rome.",
+            "details": "Le déplacement s'accompagne d'un tête-à-tête avec la présidente du Conseil italien, une première depuis une dizaine d'années, rapprochement attribué à l'entremise de Marion Maréchal. Les deux camps restent toutefois divisés, notamment sur le soutien à l'Ukraine, et la Ligue de Matteo Salvini, allié historique du RN, voit l'opération d'un mauvais œil. À quelques mois de la présidentielle, le RN cherche à soigner sa stature européenne.",
+            "src": "CNews",
+            "url": "https://www.cnews.fr/france/2026-12-06/presidentielle-2027-marine-le-pen-prend-la-parole-rome-devant-les-soutiens-de"
+          },
+          {
+            "titre": "Paris honore Malik Oussekine, quarante ans après sa mort",
+            "resume": "Le maire de Paris, Emmanuel Grégoire, a déposé des roses blanches ce dimanche rue Monsieur-le-Prince, où l'étudiant de 22 ans est mort sous les coups de policiers dans la nuit du 5 au 6 décembre 1986.",
+            "details": "La cérémonie réunissait des élus de la Ville et du 6e arrondissement ainsi que Dominique Sopo, président de SOS Racisme. Malik Oussekine avait été frappé par des « voltigeurs » à moto en marge des manifestations contre la réforme universitaire Devaquet. Deux policiers avaient été condamnés en janvier 1990 à cinq et deux ans de prison avec sursis.",
+            "src": "Ville de Paris",
+            "url": "https://www.paris.fr/pages/paris-rend-hommage-a-malik-oussekine-mort-il-y-a-quarante-ans-37029"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le sextant géant enterré de Samarcande",
+        "texte": "Au XVe siècle, le meilleur observatoire du monde ne se trouvait ni en Europe ni en Chine, mais à Samarcande, et son instrument principal était creusé dans une colline. Le prince timouride Ulugh Beg y fit bâtir vers 1420 un observatoire dont le sextant méridien, dit « Fakhri », avait un rayon d'environ 40 mètres. Grâce à lui, ses astronomes établirent un catalogue d'un peu plus de 1 000 étoiles, publié vers 1437 dans le Zij-i Sultani, le premier travail de cette ampleur depuis Ptolémée. Ils mesurèrent aussi la durée de l'année sidérale à 365 jours 6 heures 10 minutes 8 secondes, soit moins d'une minute d'écart avec la valeur moderne. Après l'assassinat d'Ulugh Beg en 1449, l'observatoire fut abandonné puis démoli. Il ne fut retrouvé qu'en 1908 par l'archéologue russe Vassili Viatkine, qui dégagea la partie souterraine du sextant, encore visible aujourd'hui."
+      }
+    },
     {
       "id": "2026-12-06-12",
       "label": "Point de 12h",
@@ -2025,71 +2063,6 @@
       "culture": {
         "sujet": "Ibn al-Haytham, l'optique écrite en résidence surveillée",
         "texte": "Selon la tradition, le savant Ibn al-Haytham aurait feint la folie au Caire pour échapper au calife al-Hakim, après avoir échoué à réguler les crues du Nil. Assigné à résidence de 1011 à 1021, il rédige alors son Kitab al-Manazir, le « Livre d'optique », en sept volumes. Il démontre que la vision naît de la lumière entrant dans l'œil, et non de rayons émis par lui, comme le pensaient Euclide et Ptolémée. Il décrit aussi la chambre noire, ancêtre de l'appareil photo. Traduit en latin vers 1200 sous le titre De aspectibus, l'ouvrage a nourri la théorie de la perspective des peintres de la Renaissance et les travaux de Kepler."
-      }
-    },
-    {
-      "id": "2026-10-24-12",
-      "label": "Point de 12h",
-      "date": "2026-10-24",
-      "hour": 12,
-      "tz": "+2",
-      "publishedAt": "2026-10-24T10:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Sentinelle déployée pour la journée de manifestations",
-            "resume": "Environ 500 militaires de l'opération Sentinelle sont mobilisés ce samedi 24 octobre en appui des forces de sécurité intérieure.",
-            "details": "Leur rôle est de reprendre des gardes statiques de sites sensibles afin de libérer policiers et gendarmes pour le maintien de l'ordre mobile. Le dispositif inclut aussi des blindés Centaure et des hélicoptères, aux côtés du GIGN, du RAID et de la BRI. France 24 souligne que le recours à l'armée dans ce contexte est rarissime en France.",
-            "src": "Le Courrier de l'Atlas",
-            "url": "https://www.lecourrierdelatlas.com/mobilisation-24-octobre-dispositif-renforce/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "70 000 policiers et gendarmes pour la journée de mobilisation",
-            "resume": "Premiers rassemblements calmes samedi matin, alors que 70 000 forces de l'ordre sont déployées après les violences du 17 octobre.",
-            "details": "Laurent Nuñez avait annoncé 70 000 agents, contre 60 000 le 17 octobre. Plusieurs préfectures ont interdit tout ou partie des cortèges (Lyon, Montpellier, Rouen, Toulon). À Pau, la préfecture comptait plus de 2 300 manifestants et environ 600 personnes se rassemblaient à Cherbourg.",
-            "src": "ICI",
-            "url": "https://www.ici.fr/infos/societe/direct-mobilisation-du-24-octobre-des-manifestations-partout-en-france-70-000-policiers-et-gendarmes-deployes-8725021?at_locale=17",
-            "une": true
-          },
-          {
-            "titre": "Paris : bras de fer sur le parcours, l'intersyndicale saisit la justice",
-            "resume": "L'intersyndicale dépose un référé samedi matin contre le changement de parcours imposé par la préfecture de police à Paris.",
-            "details": "La préfecture avait annulé le tracé Bastille-Nation négocié avec les syndicats et proposé un itinéraire entre la Porte d'Italie et la Porte de Vincennes, refusé par l'intersyndicale. La Fage et la CGT Paris confirment le recours devant le tribunal administratif.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-24-octobre-un-refere-depose-samedi-matin-par-l-intersyndicale-contre-le-changement-de-parcours-de-la-manifestation-a-paris_8251420.html"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Strasbourg et Nancy sous interdiction de manifester ce samedi",
-            "resume": "Les préfets du Bas-Rhin et de Meurthe-et-Moselle interdisent les manifestations, avec une seule exception à Strasbourg.",
-            "details": "À Strasbourg, seul le parcours déposé par la CGT et la FSU, de la place de Lattre-de-Tassigny à la République, est autorisé. À Nancy, toute manifestation est interdite et la vente de carburants et d'artifices est proscrite jusqu'à dimanche 22h. La préfecture invoque les violences du 17 octobre.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/alsace/manifestations-du-24-octobre-a-quoi-s-attendre-ce-samedi-a-strasbourg-3438195.html"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Montpellier : manifestation interdite et couvre-feu pour les mineurs",
-            "resume": "La préfecture de l'Hérault interdit la manifestation et instaure un couvre-feu pour les mineurs à Montpellier et Béziers.",
-            "details": "Les rassemblements sont interdits de 8h à 22h dans un large périmètre du centre. Le 17 octobre, 55 commerces avaient été dégradés dont 15 pillés, pour 4 millions d'euros de dégâts selon la CCI. FO-ESR a saisi le tribunal administratif en référé.",
-            "src": "ICI",
-            "url": "https://www.ici.fr/occitanie/herault-34/mobilisation-du-24-octobre-la-prefecture-de-l-herault-interdit-la-manifestation-et-instaure-un-couvre-feu-9867945"
-          },
-          {
-            "titre": "Toulouse : un parcours évitant le centre-ville pour la manifestation",
-            "resume": "Syndicats et préfecture se sont accordés sur un itinéraire contournant l'hypercentre toulousain.",
-            "details": "L'objectif est d'éviter de nouveaux pillages après le 17 octobre. De nombreux commerçants du centre ont tout de même posé des panneaux de bois sur leurs vitrines.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/carte-manifestation-du-24-octobre-a-toulouse-syndicats-et-prefecture-s-accordent-sur-un-nouvel-itineraire-pour-eviter-le-centre-ville-3438099.html"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Rotokas, la langue aux douze lettres",
-        "texte": "Sur l'île de Bougainville, en Papouasie-Nouvelle-Guinée, une langue s'écrit avec seulement douze lettres. Le rotokas, parlé par environ 4 000 personnes, utilise un alphabet latin parmi les plus courts au monde : a, e, g, i, k, o, p, r, s, t, u, v. Il ne compte que six consonnes et cinq voyelles à l'oral, et aucune consonne nasale. L'alphabet a été fixé par des missionnaires au XXe siècle. Pour comparaison, l'alphabet français compte 26 lettres, et le hawaïen, autre langue d'Océanie, en compte treize."
       }
     }
   ]
