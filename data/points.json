@@ -1,6 +1,140 @@
 {
-  "updatedAt": "2026-12-05T15:32:56Z",
+  "updatedAt": "2026-12-06T03:33:20Z",
   "points": [
+    {
+      "id": "2026-12-06-06",
+      "label": "Point de 6h",
+      "date": "2026-12-06",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-06T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Successeur du Leclerc : Arquus et Michelin proposent un châssis français",
+            "resume": "Un rapport sénatorial relayé le 5 décembre par Opex360 révèle qu'Arquus et Michelin travaillent à un châssis pour le futur char CAPINT.",
+            "details": "Le démonstrateur présenté par KNDS à Eurosatory en juin repose sur un châssis dérivé du Leopard 2A8 allemand, surmonté d'une tourelle française Ascalon. L'alternative décrite viserait un char d'environ 45 tonnes avec tourelle KNDS France et canon de 120 mm, sur un châssis Arquus à chenilles en gomme fournies par Michelin. Plus compact, il serait plus facile à transporter par rail. Aucun contrat n'est signé à ce stade.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/05/arquus-et-michelin-ont-lintention-de-developper-un-chassis-pour-le-futur-char-capint-successeur-du-leclerc/",
+            "une": true
+          },
+          {
+            "titre": "Le 43e régiment d'infanterie renaît à Lille pour épauler le 1er Corps",
+            "resume": "L'armée de Terre va réactiver le 43e RI au 1er janvier 2027 pour soutenir l'état-major du 1er Corps d'armée, à la citadelle de Lille.",
+            "details": "Dissous en 2011 lors de la RGPP, le régiment doit compter jusqu'à 500 militaires, avec une montée en puissance étalée sur deux ans. L'annonce a été faite le 3 décembre par le général Benoît Desmeulles. Le 1er Corps d'armée a succédé au Corps de réaction rapide-France le 1er janvier 2026.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/05/larmee-de-terre-va-reactiver-le-43e-regiment-dinfanterie-pour-soutenir-letat-major-du-1er-corps-darmee/"
+          },
+          {
+            "titre": "Le SAMP/T NG franco-italien financé pour l'Ukraine par l'argent européen",
+            "resume": "La neuvième tranche du prêt européen de soutien à l'Ukraine finance pour la première fois des sections de défense sol-air SAMP/T NG, rapporte FOB le 5 décembre.",
+            "details": "Sur les 90 milliards d'euros promis pour 2026-2027 via l'Ukraine Support Loan, environ 20 milliards ont déjà été déboursés. Ce prêt impose d'acheter en priorité auprès d'industriels européens, ukrainiens ou de l'EEE, ce qui profite au consortium Eurosam (MBDA-Thales). Le système termine l'année avec une série de commandes.",
+            "src": "FOB",
+            "url": "https://forcesoperations.com/fin-dannee-sur-les-chapeaux-de-roue-pour-le-samp-t-ng/"
+          }
+        ],
+        "france": [
+          {
+            "titre": "Vie chère : l'acte VIII ne rassemble que quelques centaines de personnes par ville",
+            "resume": "Samedi 5 décembre, le huitième samedi de mobilisation contre la vie chère a réuni de petits cortèges, de 200 à 300 personnes à Angers ou à Tours.",
+            "details": "À Angers, la manifestation a dégénéré en affrontements avec les CRS en plein marché de Noël, avec des interpellations. À Bordeaux, la préfecture avait interdit tout rassemblement dans l'agglomération. Aucun bilan national du ministère de l'Intérieur n'était encore publié dans la nuit, loin des 550 000 manifestants comptés le 17 octobre.",
+            "src": "Ouest-France",
+            "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-contre-la-vie-chere-a-angers-du-5-decembre-des-affrontements-au-marche-de-noel-des-scenes-de-chaos-dans-le-centre-cdb6f577-ec01-47e5-b18b-b57bf4cee21c"
+          },
+          {
+            "titre": "Dimanche à gauche : Glucksmann à Paris, Roussel dans le Pas-de-Calais",
+            "resume": "Raphaël Glucksmann tient un meeting ce dimanche 6 décembre à La Villette, tandis que Fabien Roussel réunit ses soutiens à Avion.",
+            "details": "Ces deux rendez-vous s'inscrivent dans la précampagne présidentielle, alors que la gauche reste divisée. Le même jour, un rassemblement rue Monsieur-le-Prince à Paris marque les 40 ans de la mort de Malik Oussekine, tué en 1986 lors des manifestations étudiantes.",
+            "src": "Fondation Jean-Jaurès",
+            "url": "https://www.jean-jaures.org/publication/le-calendrier-de-la-fin-dannee-2026-2/"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Nancy : le grand défilé de la Saint-Nicolas a ouvert le week-end",
+            "resume": "Le grand défilé de la Saint-Nicolas s'est élancé samedi soir de la place Carnot vers la place Stanislas, où le maire a remis les clés de la ville au saint patron de la Lorraine.",
+            "details": "Plus de 100 000 visiteurs étaient attendus selon ICI Lorraine, avec une projection en vidéo-mapping sur l'Hôtel de Ville après le cortège. Les animations se poursuivent ce dimanche dans le secteur piéton, place de la Carrière et place Stanislas.",
+            "src": "Ville de Nancy",
+            "url": "https://saint-nicolas.nancy.fr/edition-2026/le-grand-defile-de-saint-nicolas"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Tournefeuille revote après une élection perdue à une voix",
+            "resume": "Les électeurs de Tournefeuille (Haute-Garonne) retournent aux urnes ce dimanche 6 décembre pour une municipale partielle.",
+            "details": "En mars, le socialiste Frédéric Parre l'avait emporté avec 6 262 voix contre 6 261 au centriste Laurent Soulié, avant que l'élection ne soit annulée. Les deux mêmes listes s'affrontent, Stéphane Pérez figurant désormais sur la liste de Frédéric Parre. Un éventuel second tour aurait lieu le 13 décembre.",
+            "src": "Le Journal toulousain",
+            "url": "https://www.lejournaltoulousain.fr/occitanie/haute-garonne/tournefeuille/municipales-a-tournefeuille-le-duel-parre-soulie-sera-rejoue-404630/"
+          },
+          {
+            "titre": "Montpellier : la mobilisation contre la vie chère s'effrite",
+            "resume": "Quelques centaines de personnes seulement se sont réunies samedi 5 décembre places Albert-Ier et Jean-Jaurès, malgré l'interdiction de rassemblement dans le centre.",
+            "details": "Les lycéens et étudiants, moteurs des premiers samedis, étaient peu nombreux selon ICI Hérault. Les manifestants présents disent vouloir poursuivre le mouvement malgré la baisse de participation.",
+            "src": "ICI Occitanie",
+            "url": "https://www.ici.fr/occitanie/herault-34/montpellier/on-n-est-pas-nombreux-mais-suffisamment-a-montpellier-les-manifestants-veulent-que-le-mouvement-continue-2621246"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le géant de granit qui n'a jamais tenu debout",
+        "texte": "Le plus grand monolithe que l'Antiquité ait tenté de dresser ne se trouve pas en Égypte, mais à Aksoum, en Éthiopie. La « Grande Stèle », taillée dans un seul bloc de granite d'environ 33 mètres et 520 tonnes, s'est effondrée et brisée, probablement dès son érection vers le IVe siècle. Comme ses voisines, elle était sculptée pour imiter un immeuble à plusieurs étages, avec fausses portes, fenêtres et poutres en bois figurées dans la pierre. Les blocs étaient extraits à Gobedra, à environ 4 kilomètres, puis acheminés sans roue ni animal de trait connus pour une telle charge. Une autre stèle de 24 mètres, emportée à Rome par l'Italie fasciste en 1937, n'est revenue qu'en 2005, découpée en trois morceaux et transportée par un Antonov An-124, avant d'être redressée en 2008."
+      },
+      "lecture": {
+        "en": {
+          "titre": "A French chassis for France's next tank?",
+          "texte": "France is looking for a successor to its Leclerc main battle tank, which should be retired before 2038. Last June, the defence group KNDS presented a demonstrator called CAPINT. It combines a hull derived from the German Leopard 2A8 with a new French turret.\nHowever, a French Senate report reveals that two French companies, Arquus and Michelin, are working on an alternative. Their tank would weigh about 45 tonnes and carry a 120 mm gun in a KNDS turret. Arquus would design a more compact hull, and Michelin would supply rubber tracks instead of heavy steel ones.\nSupporters argue that a smaller vehicle would be easier to move by rail, since the Leopard sometimes struggles to fit through tunnels. Critics doubt that a brand-new chassis could be ready in time. For now, no contract has been signed, and the army has not made a final decision.",
+          "vocab": [
+            {
+              "cible": "successor",
+              "fr": "successeur",
+              "ex": "France is looking for a successor to its Leclerc main battle tank."
+            },
+            {
+              "cible": "to be retired",
+              "fr": "être retiré du service",
+              "ex": "which should be retired before 2038."
+            },
+            {
+              "cible": "derived from",
+              "fr": "dérivé de",
+              "ex": "It combines a hull derived from the German Leopard 2A8 with a new French turret."
+            },
+            {
+              "cible": "to supply",
+              "fr": "fournir",
+              "ex": "Michelin would supply rubber tracks instead of heavy steel ones."
+            },
+            {
+              "cible": "supporters argue that",
+              "fr": "les partisans font valoir que",
+              "ex": "Supporters argue that a smaller vehicle would be easier to move by rail."
+            },
+            {
+              "cible": "to struggle to",
+              "fr": "avoir du mal à",
+              "ex": "since the Leopard sometimes struggles to fit through tunnels."
+            },
+            {
+              "cible": "to make a decision",
+              "fr": "prendre une décision",
+              "ex": "the army has not made a final decision."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which companies are working on an alternative chassis?",
+              "r": "Arquus and Michelin."
+            },
+            {
+              "q": "Why could a smaller tank be an advantage?",
+              "r": "It would be easier to transport by rail, especially through tunnels."
+            }
+          ],
+          "src": "Opex360",
+          "url": "https://www.opex360.com/2026/12/05/arquus-et-michelin-ont-lintention-de-developper-un-chassis-pour-le-futur-char-capint-successeur-du-leclerc/"
+        }
+      }
+    },
     {
       "id": "2026-12-05-18",
       "label": "Point de 18h",
@@ -2050,71 +2184,6 @@
           "src": "Zone Militaire",
           "url": "https://www.opex360.com/2026/10/23/les-forces-aeriennes-francaises-et-britanniques-ont-simule-une-frappe-nucleaire-lors-de-lexercice-inedit-rummy/"
         }
-      }
-    },
-    {
-      "id": "2026-10-23-18",
-      "label": "Point de 18h",
-      "date": "2026-10-23",
-      "hour": 18,
-      "tz": "+2",
-      "publishedAt": "2026-10-23T16:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Mirage 2000D : le jet a disparu des radars sans éjection",
-            "resume": "Le lieutenant-colonel Antranig Sarkissian (44 ans) et le lieutenant Quentin Klysz (27 ans), morts dans le crash du Mirage 2000D de Nancy-Ochey, ont été identifiés.",
-            "details": "L'appareil effectuait un vol d'entraînement de nuit lorsqu'il a disparu des écrans radar, dans la nuit du 20 octobre près de Rogéville. Selon le parquet, ni le pilote ni le navigateur n'ont eu le temps de s'éjecter. Le lieutenant Klysz, arrivé à Nancy-Ochey en août 2025, préparait sa qualification de pilote de chasse opérationnel. Le parquet de Metz et une enquête de sécurité aérienne cherchent les causes.",
-            "src": "CNews",
-            "url": "https://www.cnews.fr/france/2026-10-23/crash-dun-mirage-2000d-qui-etaient-les-deux-militaires-morts-en-meurthe-et"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Lycéens : Macron les reçoit à l'Élysée avant la manifestation de samedi",
-            "resume": "Le chef de l'État reçoit ce vendredi à 15h des lycéens et des représentants d'organisations lycéennes, au lendemain de l'allocution de Sébastien Lecornu.",
-            "details": "Les Lycéens ! disent n'attendre « pas grand-chose » de ce rendez-vous et réclament notamment l'abrogation de Parcoursup. Plusieurs préfectures ont interdit les cortèges de samedi, alors que celui de Paris est autorisé entre Bastille et Nation. Le Premier ministre doit recevoir les organisations lundi.",
-            "src": "franceinfo",
-            "url": "https://franceinfo.fr/societe/education/blocage-des-lycees/organisations-lyceennes-recues-vendredi-a-l-elysee-on-n-attend-pas-grand-chose-de-la-part-d-emmanuel-macron-selon-les-lyceens_8249710.html",
-            "une": true
-          },
-          {
-            "titre": "Austen : près de 290 000 foyers privés d'électricité dans le Nord-Ouest",
-            "resume": "La tempête Austen a coupé le courant à 288 600 clients, dont 148 500 en Bretagne, selon Enedis à 12h45.",
-            "details": "Le bilan a presque doublé depuis le matin (161 000 à 7h). La Normandie compte 88 800 foyers touchés, les Pays de la Loire 49 600. Des rafales de 161 km/h ont été relevées à la Pointe du Raz. Plus de 2 000 agents attendent la fin du vent pour intervenir.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/direct-tempete-austen-161-000-foyers-prives-d-electricite-dans-le-nord-ouest-de-la-france_8250151.html"
-          },
-          {
-            "titre": "Budget de la Sécu 2027 : l'Assemblée rejette les recettes par 115 voix contre 1",
-            "resume": "Les députés ont repoussé en première lecture la partie recettes du projet de loi de financement de la Sécurité sociale.",
-            "details": "Ce rejet écarte le texte sans examen de la partie dépenses, qui est transmis au Sénat. Le budget de l'État reste, lui, en discussion : reprise des débats le 27 octobre, vote solennel sur les recettes le 3 novembre. Le gouvernement vise un déficit de 5 % du PIB en 2027.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/economie/budget/les-deputes-rejettent-a-la-quasi-unanimite-le-volet-recettes-du-projet-de-loi-de-financement-de-la-securite-sociale-le-texte-transmis-au-senat_8250760.html"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Mulhouse : manifestations interdites samedi, couvre-feu pour les mineurs dès ce soir",
-            "resume": "Le préfet du Haut-Rhin interdit les rassemblements dans le centre-ville de Mulhouse le 24 octobre.",
-            "details": "Un couvre-feu pour les mineurs entre en vigueur ce vendredi 23 octobre à 21h. Ces mesures répondent aux débordements qui ont suivi les cortèges lycéens du 17 octobre.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/mulhouse/les-manifestations-interdites-dans-le-centre-ville-de-mulhouse-ce-24-octobre-3437985.html"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Montpellier et Béziers : manifestation interdite, couvre-feu mineurs, trams à l'arrêt",
-            "resume": "La préfète de l'Hérault impose des mesures d'exception pour le week-end du 24 octobre.",
-            "details": "Les rassemblements sont interdits samedi de 8h à 22h dans un périmètre de Montpellier. Un couvre-feu vise les mineurs non accompagnés dans les centres-villes de Montpellier et Béziers, vendredi dès 22h et samedi dès 20h, jusqu'à 6h. La préfecture invoque les pillages commis après la manifestation du 17 octobre.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/24-octobre-manifestation-interdite-couvre-feu-pour-les-mineurs-et-tramways-a-l-arret-la-prefete-de-l-herault-impose-des-mesures-d-exception-a-montpellier-et-beziers-3437922.html"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Hōkūleʻa, 4 000 km sans boussole ni carte",
-        "texte": "En 1976, une pirogue double hawaïenne a relié Hawaï à Tahiti sans aucun instrument de navigation. La Hōkūleʻa, réplique d'une pirogue polynésienne mise à l'eau en 1975, a quitté Maui le 1er mai 1976 et touché Tahiti environ 34 jours plus tard. Son navigateur, Mau Piailug (né en 1932 sur l'atoll de Satawal, en Micronésie), se repérait aux levers et couchers d'étoiles, à la houle et au vol des oiseaux. Il a ainsi parcouru environ 4 000 km de Pacifique, prouvant que les Polynésiens avaient pu coloniser les îles par la navigation volontaire plutôt que par la dérive."
       }
     }
   ]
