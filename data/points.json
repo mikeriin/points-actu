@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-07T09:33:10Z",
+  "updatedAt": "2026-12-07T15:33:12Z",
   "points": [
+    {
+      "id": "2026-12-07-18",
+      "label": "Point de 18h",
+      "date": "2026-12-07",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-07T17:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "une": true,
+            "titre": "Colère des jeunes : Lecornu promet 100 000 boursiers et 60 000 places",
+            "resume": "Le Premier ministre Sébastien Lecornu a présenté ce lundi 7 décembre, en conférence de presse, ses mesures pour répondre à la mobilisation des lycéens et des étudiants.",
+            "details": "Le gouvernement annonce 60 000 places supplémentaires dans l'enseignement supérieur sur deux ans, dont 30 000 dès l'an prochain, ainsi qu'un audit des places restées vacantes. 100 000 boursiers de plus sont prévus dès l'année prochaine, et le contrôle continu de première doit être allégé avec un « droit à l'erreur ». Ces mesures doivent entrer dans le budget 2027, en plein débat au Parlement ; l'Unef les juge déjà insuffisantes.",
+            "src": "franceinfo",
+            "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Resident Evil : Capcom donne rendez-vous aux Game Awards du 10 décembre",
+            "resume": "Capcom prépare une annonce liée à Resident Evil pour la cérémonie des Game Awards, dans la nuit du 10 au 11 décembre (heure française), selon Gameblog le 7 décembre.",
+            "details": "D'après Gameblog, il s'agirait d'un remake baptisé Resident Evil Veronica, du nom de l'épisode sorti en 2000 sur Dreamcast. La cérémonie se tient au Peacock Theater de Los Angeles ; GTA VI y mène avec huit nominations et Resident Evil Requiem concourt pour le titre de jeu de l'année.",
+            "src": "Gameblog",
+            "url": "https://www.gameblog.fr/jeu-video/ed/news/resident-evil-veronica-annonce-game-awards-2026-teasing-728342"
+          },
+          {
+            "titre": "Gran Turismo 7 offre sept voitures avec sa mise à jour du 10 décembre",
+            "resume": "Polyphony Digital a détaillé le 7 décembre la seconde partie de la mise à jour Spec IV de Gran Turismo 7, attendue le 10 décembre sur PS5.",
+            "details": "La mise à jour ajoute sept voitures gratuites et marque, selon Gameblog, le retour d'un contenu absent de la série depuis treize ans. Sorti en mars 2022, le jeu de Kazunori Yamauchi continue d'être enrichi par des mises à jour régulières.",
+            "src": "Gameblog",
+            "url": "https://www.gameblog.fr/jeu-video/ed/news/gran-turismo-7-mise-a-jour-spec-4-2-trailer-728306"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Onesimus, l'esclave qui apprit à Boston à vaincre la variole",
+        "texte": "En 1721, la meilleure arme de Boston contre la variole venait d'Afrique de l'Ouest, par la bouche d'un homme réduit en esclavage. Vers 1706, Onesimus explique à son propriétaire, le pasteur Cotton Mather, qu'on l'a protégé enfant en lui inoculant le pus d'un malade dans une petite incision : la variolisation, pratiquée de longue date dans sa région d'origine. Quand l'épidémie frappe Boston en 1721, Mather convainc le médecin Zabdiel Boylston de tenter l'expérience, malgré l'hostilité violente d'une partie de la ville : une grenade est même lancée chez Mather. Boylston inocule environ 240 personnes, dont seulement 6 meurent, soit 2,5 %, contre près de 14 % chez les malades « naturels » (844 morts sur environ 5 900 cas). Ces chiffres, publiés à Londres, pèseront dans l'adoption de l'inoculation, 75 ans avant le vaccin de Jenner."
+      }
+    },
     {
       "id": "2026-12-07-12",
       "label": "Point de 12h",
@@ -2004,53 +2044,6 @@
       "culture": {
         "sujet": "Les « renifleurs de café » de Frédéric II",
         "texte": "En 1781, le roi de Prusse Frédéric II fit du café un monopole d'État et recruta des anciens soldats invalides pour flairer, dans les rues de Berlin, l'odeur des torréfactions clandestines. Ces agents furent surnommés « Kaffeeriecher », les renifleurs de café. Le souverain jugeait que cette boisson importée vidait les caisses du royaume et préférait que ses sujets boivent de la bière, comme lui-même l'avait fait enfant. Seuls la noblesse, le clergé et certains hauts fonctionnaires obtenaient des dérogations pour torréfier légalement. Le système irrita fortement la population, et il fut abandonné après la mort du roi en 1786."
-      }
-    },
-    {
-      "id": "2026-10-25-12",
-      "label": "Point de 12h",
-      "date": "2026-10-25",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-10-25T11:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Sentinelle en renfort : des militaires libèrent les policiers pour le 24 octobre",
-            "resume": "Laurent Nuñez a mobilisé les soldats de l'opération Sentinelle pour la journée de mobilisation du samedi 24 octobre, à Paris et ailleurs.",
-            "details": "Selon le JDD, environ 1 000 militaires étaient disponibles dans la capitale, dont 500 en patrouille contre 300 en temps normal. Leur mission : la garde statique de lieux sensibles (Arc de Triomphe, ambassades), pour libérer policiers et gendarmes affectés au maintien de l'ordre. France 24 souligne que le recours à l'armée dans un tel contexte reste rarissime sous la Ve République.",
-            "src": "Le JDD",
-            "url": "https://www.lejdd.fr/Societe/info-jdd-24-octobre-arc-de-triomphe-ambassades-500-soldats-le-detail-du-dispositif-militaire-pour-proteger-les-lieux-sensibles-186579"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Attentat de Trappes : la garde à vue du suspect prolongée, sa mère entendue",
-            "resume": "Le suspect de 39 ans, arrêté après la fusillade du vendredi 23 octobre, reste en garde à vue et trois proches sont entendus.",
-            "details": "Le parquet national antiterroriste a ouvert une enquête pour assassinat en relation avec une entreprise terroriste ; la fusillade a fait un mort et plusieurs blessés à Trappes et La Verrière. Un engin composé de trois bouteilles de gaz et d'un minuteur a été trouvé à son domicile. Emmanuel Macron parle d'un attentat terroriste raciste ; le maire affirme que le suspect visait des personnes arabes, noires ou supposées musulmanes.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/",
-            "une": true
-          },
-          {
-            "titre": "Marine Le Pen lance sa campagne présidentielle à Orléans ce dimanche",
-            "resume": "Marine Le Pen tient à 15h à la Co'Met Arena son premier grand meeting de campagne pour 2027, au lendemain de la réélection de Jordan Bardella.",
-            "details": "Jordan Bardella a été reconduit samedi à la présidence du RN avec 98,98 % des voix, sans concurrent. Environ 10 000 sympathisants sont attendus, avec les discours d'Éric Ciotti, de Bardella puis de Le Pen. Le dispositif de sécurité est massif, avec environ 3 000 policiers et gendarmes face à une contre-manifestation.",
-            "src": "CNews",
-            "url": "https://www.cnews.fr/france/2026-10-25/presidentielle-2027-marine-le-pen-lance-officiellement-sa-campagne-ce-dimanche"
-          },
-          {
-            "titre": "Tempête Boelo : plus de 50 départements en vigilance jaune vents violents",
-            "resume": "Météo-France place dimanche 25 octobre une grande partie du pays en vigilance jaune après le passage de la tempête Austen.",
-            "details": "Les rafales peuvent atteindre 70 à 90 km/h près de la Manche et 60 à 70 km/h dans les terres. Le nombre de départements varie selon les sources (49 à 56). Le Pas-de-Calais, brièvement en orange pluie-inondations samedi soir, est repassé en jaune ; la façade atlantique reste en alerte vagues-submersion.",
-            "src": "CNews",
-            "url": "https://www.cnews.fr/france/2026-10-25/vents-violents-voici-les-49-departements-places-en-vigilance-jaune-ce-dimanche"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le sultan de Delhi mort en jouant au polo",
-        "texte": "En 1210, Qutb ud-Din Aibak, premier sultan de Delhi, est mort sur un terrain de polo à Lahore. Ancien esclave turc d'origine, il avait fondé le sultanat en 1206 après avoir été le général de Muhammad de Ghor. Pendant une partie de chaugan, le nom persan du polo, son cheval s'est cabré puis effondré, et le pommeau de la selle lui a perforé la poitrine. Le jeu, né dans le monde iranien et déjà célébré dans le Shahnameh de Ferdowsi achevé vers 1010, était alors un sport de cour et un entraînement à la cavalerie. Aibak repose toujours à Lahore, où son mausolée est visité."
       }
     }
   ]
