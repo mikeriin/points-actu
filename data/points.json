@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-07T03:33:16Z",
+  "updatedAt": "2026-12-07T09:33:10Z",
   "points": [
+    {
+      "id": "2026-12-07-12",
+      "label": "Point de 12h",
+      "date": "2026-12-07",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-07T11:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Robots armés autonomes : l'IA de défense juge leur arrivée inévitable",
+            "resume": "Le responsable de l'Agence ministérielle pour l'IA de défense (AMIAD) estime, dans un entretien relayé le 7 décembre, que l'arrivée de robots armés autonomes sur le champ de bataille est inévitable.",
+            "details": "L'AMIAD met en avant le programme Pendragon, première unité robotique de combat développée avec le Commandement du combat futur de l'armée de Terre et la DGA. Lancé en mars 2025, il vise une unité d'une vingtaine de robots terrestres et aériens, commandée par un capitaine qui assigne ses missions à l'IA. Ces systèmes ne sont pas encore déployés et la France exclut toujours des armes totalement autonomes, sans supervision humaine.",
+            "src": "La Tribune (via Quartz)",
+            "url": "https://fr.qz.com/amiad-anticipe-arrivee-robots-armes-autonomes-120726"
+          }
+        ],
+        "france": [
+          {
+            "titre": "Budget 2027 : le gouvernement prêt à dégainer le 49.3 dès mardi",
+            "resume": "Le gouvernement Lecornu pourrait engager sa responsabilité sur le budget 2027 dès ce mardi 8 décembre, selon Ouest-France ce lundi.",
+            "details": "Il faudrait jusqu'à sept recours au 49.3 pour faire adopter l'ensemble des textes budgétaires. Chaque usage ouvre la voie à une motion de censure, qui doit réunir la majorité absolue des députés pour renverser le gouvernement. L'exécutif maintient son objectif d'un déficit public ramené à 5 % du PIB en 2027.",
+            "src": "Ouest-France",
+            "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-gouvernement-pourrait-recourir-au-49-3-ce-mardi-b8932146-f18f-11f1-bc2f-c3f38f7e51a5",
+            "une": true
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Kushner à Toulouse, mais le Capitole lui ferme ses portes",
+            "resume": "L'ambassadeur des États-Unis Charles Kushner est attendu à Toulouse ce lundi 7 décembre, sans rencontre avec le maire Jean-Luc Moudenc, qui a refusé de le recevoir.",
+            "details": "Sur X, l'élu divers droite a dit refuser de « cautionner » un système où intérêts familiaux et financiers se mêlent au pouvoir, Charles Kushner étant le père du gendre de Donald Trump. Il dénonce aussi une politique étrangère « brutale », une ingérence dans les affaires françaises et le coût de l'escalade militaire en Iran pour les Toulousains. L'objet de la visite n'a pas été rendu public.",
+            "src": "France 3 Occitanie",
+            "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/un-systeme-que-je-refuse-de-cautionner-le-maire-de-toulouse-jean-luc-moudenc-refuse-de-recevoir-l-ambassadeur-des-etats-unis-3461906.html"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "L'étoile invitée du 7 décembre 185",
+        "texte": "Il y a 1 841 ans jour pour jour, le 7 décembre 185, des astronomes chinois notaient l'apparition d'une « étoile invitée » dans le ciel austral : c'est la plus ancienne supernova consignée par écrit. Le Livre des Han postérieurs la situe dans l'astérisme de la « Porte du Sud », près des actuelles Alpha et Bêta du Centaure, et la décrit grosse comme « une demi-natte de bambou », changeant de couleurs. Elle resta visible environ huit mois avant de s'éteindre au cours de l'année 186. Les astronomes l'associent aujourd'hui au rémanent RCW 86, une bulle de gaz chaud située à quelque 8 000 années-lumière. En 2011, les données du télescope spatial WISE ont suggéré qu'il s'agissait d'une naine blanche ayant explosé au centre d'une cavité creusée par les vents stellaires, ce qui explique la taille étonnamment grande du rémanent pour son âge."
+      }
+    },
     {
       "id": "2026-12-07-06",
       "label": "Point de 6h",
@@ -2009,92 +2051,6 @@
       "culture": {
         "sujet": "Le sultan de Delhi mort en jouant au polo",
         "texte": "En 1210, Qutb ud-Din Aibak, premier sultan de Delhi, est mort sur un terrain de polo à Lahore. Ancien esclave turc d'origine, il avait fondé le sultanat en 1206 après avoir été le général de Muhammad de Ghor. Pendant une partie de chaugan, le nom persan du polo, son cheval s'est cabré puis effondré, et le pommeau de la selle lui a perforé la poitrine. Le jeu, né dans le monde iranien et déjà célébré dans le Shahnameh de Ferdowsi achevé vers 1010, était alors un sport de cour et un entraînement à la cavalerie. Aibak repose toujours à Lahore, où son mausolée est visité."
-      }
-    },
-    {
-      "id": "2026-10-25-06",
-      "label": "Point de 6h",
-      "date": "2026-10-25",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-10-25T05:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "titre": "Mobilisation du 24 octobre : près de 1 000 interpellations, cortèges jugés calmes",
-            "resume": "Laurent Nuñez a annoncé samedi soir près de 1 000 interpellations en marge des manifestations, tout en jugeant que les cortèges s'étaient « bien passés ».",
-            "details": "Le ministère de l'Intérieur compte 410 000 manifestants en France dont 110 000 à Paris, la CGT en revendique près de 800 000. Le ministre dénonce la présence de casseurs issus de l'ultragauche et prévient que le bilan des interpellations pourrait encore augmenter. Le dispositif comptait 70 000 policiers et gendarmes, appuyés par des militaires de Sentinelle sur des sites fixes.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/societe/manifestations/manifestations-du-24-octobre-suivez-en-direct-cette-nouvelle-journee-de-mobilisation-sous-tres-haute-securite_8251987.html",
-            "une": true
-          },
-          {
-            "titre": "Marseille : tentatives de pillage de commerces dans le 5e arrondissement",
-            "resume": "Laurent Nuñez a évoqué samedi des tentatives de pillage à Marseille, avec cinq commerces visés dont un supermarché, et affirmé que tous les individus avaient été interpellés.",
-            "details": "L'épisode illustre les incidents localisés qui ont émaillé une journée globalement qualifiée de calme par le gouvernement. Le ministre attribue les affrontements à des éléments d'ultragauche, sans bilan définitif des poursuites à ce stade.",
-            "src": "Europe 1",
-            "url": "https://europe1.fr/societe/en-direct-manifestations-du-24-octobre-le-ministre-de-linterieur-laurent-nunez-annonce-pres-de-1000-interpellations-sur-tout-le-territoire-1177791"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Lonar, le cratère de météorite creusé dans le basalte",
-        "texte": "Au cœur du Maharashtra, en Inde, un lac salé et alcalin occupe un cratère d'impact de 1,2 km de diamètre, creusé dans de la roche volcanique. Lonar est l'un des très rares grands cratères de météorite formés dans du basalte, ici celui des trapps du Deccan, vieux d'environ 66 millions d'années. L'impact, daté par la méthode argon-argon d'environ 576 000 ans (± 47 000 ans), a laissé une cuvette profonde d'une centaine de mètres. Le site a été décrit en 1823 par l'officier britannique C. J. E. Alexander, qui y voyait d'abord un effet volcanique. Son origine météoritique n'a été établie que bien plus tard, grâce aux verres de choc retrouvés dans les roches. En juin 2020, ses eaux ont viré au rose en quelques jours, un phénomène attribué à des micro-organismes halophiles."
-      },
-      "lecture": {
-        "en": {
-          "titre": "France's Day of Protest Ends with Nearly 1,000 Arrests",
-          "texte": "Large protests took place across France on Saturday, and the interior minister said that nearly 1,000 people had been arrested by the evening. Laurent Nuñez added that the number could still rise. According to the government, around 410,000 people took part in the marches, including 110,000 in Paris. The CGT union, however, claimed that almost 800,000 people had joined the demonstrations.\n\nThe minister said that the marches had gone well overall, but he blamed a small group of rioters for the violence. In Marseille, for example, some people tried to loot five shops, including a supermarket. Police arrested all of them.\n\nAbout 70,000 police officers and gendarmes were deployed, and soldiers from the Sentinelle force guarded sensitive sites so that police could focus on keeping order. Unions have already planned more action, so the movement is far from over.",
-          "vocab": [
-            {
-              "cible": "take part in",
-              "fr": "participer à",
-              "ex": "Around 410,000 people took part in the marches."
-            },
-            {
-              "cible": "claim",
-              "fr": "affirmer, revendiquer",
-              "ex": "The CGT union claimed that almost 800,000 people had joined."
-            },
-            {
-              "cible": "blame",
-              "fr": "rejeter la faute sur",
-              "ex": "He blamed a small group of rioters for the violence."
-            },
-            {
-              "cible": "overall",
-              "fr": "dans l'ensemble",
-              "ex": "The marches had gone well overall."
-            },
-            {
-              "cible": "deploy",
-              "fr": "déployer",
-              "ex": "About 70,000 police officers and gendarmes were deployed."
-            },
-            {
-              "cible": "rise",
-              "fr": "augmenter",
-              "ex": "The number could still rise."
-            },
-            {
-              "cible": "far from over",
-              "fr": "loin d'être terminé",
-              "ex": "The movement is far from over."
-            }
-          ],
-          "questions": [
-            {
-              "q": "How many people were arrested according to the interior minister?",
-              "r": "Nearly 1,000."
-            },
-            {
-              "q": "Why were soldiers deployed?",
-              "r": "To guard sensitive sites so that police could focus on keeping order."
-            }
-          ],
-          "src": "franceinfo",
-          "url": "https://www.franceinfo.fr/societe/manifestations/manifestations-du-24-octobre-suivez-en-direct-cette-nouvelle-journee-de-mobilisation-sous-tres-haute-securite_8251987.html"
-        }
       }
     }
   ]
