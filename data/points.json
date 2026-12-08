@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-07T15:33:12Z",
+  "updatedAt": "2026-12-08T03:33:13Z",
   "points": [
+    {
+      "id": "2026-12-08-06",
+      "label": "Point de 6h",
+      "date": "2026-12-08",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-08T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Budget 2027 : Vautrin défend munitions, drones et guerre électronique au Sénat",
+            "resume": "Lundi 7 décembre, la ministre des Armées Catherine Vautrin a plaidé devant les sénateurs pour le renforcement des capacités militaires inscrit au budget 2027.",
+            "details": "Elle a cité comme priorités les munitions, les drones, les frappes dans la profondeur et la guerre électronique, en s'appuyant sur les leçons de l'Ukraine et du Moyen-Orient. Le projet de loi de finances prévoit 63,4 milliards d'euros hors pensions pour la mission Défense, soit environ 6,4 milliards de plus qu'en 2026 à périmètre constant. La ministre avait averti qu'un retard du budget bloquerait les nouvelles commandes.",
+            "src": "Anadolu",
+            "url": "https://www.aa.com.tr/fr/politique/budget-2027-catherine-vautrin-plaide-au-s%C3%A9nat-pour-renforcer-les-capacit%C3%A9s-militaires-francaises/4150460"
+          },
+          {
+            "titre": "Successeur du Leclerc : Arquus propose un char moyen de 45 tonnes",
+            "resume": "Arquus a mis sur la table, selon Meta-Defense le 7 décembre, un châssis national et un char moyen d'environ 45 tonnes pour le programme CAPINT.",
+            "details": "Le CAPINT (capacité intermédiaire) est désormais l'hypothèse privilégiée par l'exécutif pour succéder au Leclerc, d'après les récentes déclarations de la ministre. La filiale de John Cockerill avançait déjà l'idée d'un châssis développé avec Michelin. La proposition bouscule l'approche de la DGA et ouvre la concurrence face aux solutions existantes.",
+            "src": "Meta-Defense",
+            "url": "https://meta-defense.fr/2026/12/07/arquus-chassis-char-intermediaire"
+          }
+        ],
+        "france": [
+          {
+            "une": true,
+            "titre": "Budget de la Sécu : premier 49.3 attendu ce mardi à l'Assemblée",
+            "resume": "Revenu lundi 7 décembre en nouvelle lecture à l'Assemblée, le budget de la Sécurité sociale devrait être adopté par 49.3 dès ce mardi 8 décembre, ouvrant la voie à une motion de censure.",
+            "details": "Faute d'accord en commission mixte paritaire, Sébastien Lecornu veut faire passer ses budgets avant Noël avec un déficit de 5 % en 2027 ; plusieurs 49.3 seraient nécessaires au total pour la Sécu et l'État. LFI a annoncé une motion de censure, examinée au plus tôt vendredi. Le RN dit pouvoir s'abstenir si le budget est « réversible » et le PS attend des gestes du gouvernement avant de trancher.",
+            "src": "LCP",
+            "url": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Francis Heaulme, le « routard du crime », meurt en prison à Ensisheim",
+            "resume": "Le tueur en série Francis Heaulme, 67 ans, a été retrouvé mort lundi 7 décembre dans sa cellule de la maison centrale d'Ensisheim (Haut-Rhin).",
+            "details": "Né à Metz, il avait été condamné pour onze meurtres commis entre 1984 et 1992, dont celui de deux enfants à Montigny-lès-Metz. Les premières constatations ne révèlent pas l'intervention d'un tiers et des examens médico-légaux sont en cours ; il avait été hospitalisé à Nancy en avril. Il devait encore être jugé aux assises pour un douzième meurtre : sa mort éteint l'action publique et prive les familles de procès.",
+            "src": "ICI Alsace",
+            "url": "https://www.ici.fr/grand-est/alsace-cea/ensisheim/mort-de-francis-heaulme-aucun-element-ne-revele-l-intervention-d-un-tiers-des-constatations-medico-legales-en-cours-1215798"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Forges de Tarbes : cinq repreneurs en lice pour la dernière usine d'obus",
+            "resume": "Lors d'une audience au tribunal de commerce de Tarbes le 7 décembre, cinq offres de reprise ont été recensées pour les Forges de Tarbes, en redressement judiciaire depuis fin octobre.",
+            "details": "Deux candidats sont français, le lyonnais CMW et le stéphanois Setforge, les trois autres sont étrangers. L'usine est la seule en France à fabriquer des corps d'obus de 155 mm et KNDS est son unique client ; l'État a commandé en novembre 50 000 obus à KNDS pour soutenir l'activité. La décision sur le repreneur est attendue fin décembre.",
+            "src": "France 3 Occitanie",
+            "url": "https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/cinq-candidats-a-la-reprise-et-une-commande-de-50-000-obus-pour-relancer-les-forges-de-tarbes-3462434.html"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Plus de 200 studios de jeu vidéo fermés depuis 2022",
+            "resume": "Le suivi tenu par Amir Satvat recense 203 fermetures de studios depuis 2022, selon un décompte publié le 8 décembre.",
+            "details": "Près de 89 % des studios fermés étaient implantés en Amérique du Nord ou en Europe. L'année 2026 a été marquée par de lourdes coupes, de la fermeture de BioWare par EA à la faillite de PlayerUnknown Productions début décembre. En France, le sort d'Arkane Lyon (217 emplois) reste suspendu à une vente par Microsoft.",
+            "src": "Power Up Gaming",
+            "url": "https://powerupgaming.co.uk/2026/12/08/game-studio-closures-203-amir-satvat"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le village qui négocie en sifflant",
+        "texte": "Dans la Sierra Mazateca, au nord de l'État d'Oaxaca, au Mexique, des hommes peuvent marchander une cargaison entière sans prononcer un mot, rien qu'en sifflant. Le mazatèque est une langue tonale : la hauteur de la voix y change le sens des mots, si bien qu'un sifflement qui reproduit la mélodie et le rythme des syllabes suffit à transmettre des phrases complètes. Le linguiste américain George M. Cowan a décrit le phénomène en 1948 dans la revue Language, sous le titre « Mazateco Whistled Speech ». Il y rapporte qu'un homme a conclu à distance, entièrement en sifflant, une vente de feuilles de maïs avec un passant sur le sentier. Cette « parole sifflée » sert surtout d'une colline à l'autre, là où la voix porte mal. Le mazatèque compte encore plus de 200 000 locuteurs."
+      },
+      "lecture": {
+        "en": {
+          "titre": "France's last shell factory looks for a new owner",
+          "texte": "In the south-west of France, a small factory has become a big question for the country's defence. The Forges de Tarbes is the only plant in France that makes the steel bodies of 155mm artillery shells, but it went into receivership at the end of October.\nOn 7 December, a commercial court in Tarbes heard that five companies want to take over the site. Two of them are French: CMW, based in Lyon, and Setforge, from Saint-Étienne. The other three bidders come from abroad, which worries some local officials who want to keep this strategic know-how in French hands.\nThe factory has only one customer, the arms maker KNDS. To keep production running, the French state ordered 50,000 shells from KNDS in November. A decision on the new owner is expected at the end of December, at a time when the war in Ukraine has shown how quickly armies can run out of ammunition.",
+          "vocab": [
+            {
+              "cible": "went into receivership",
+              "fr": "a été placée en redressement judiciaire",
+              "ex": "but it went into receivership at the end of October."
+            },
+            {
+              "cible": "take over",
+              "fr": "reprendre (une entreprise)",
+              "ex": "five companies want to take over the site."
+            },
+            {
+              "cible": "bidders",
+              "fr": "candidats à la reprise / enchérisseurs",
+              "ex": "The other three bidders come from abroad"
+            },
+            {
+              "cible": "know-how",
+              "fr": "savoir-faire",
+              "ex": "who want to keep this strategic know-how in French hands."
+            },
+            {
+              "cible": "arms maker",
+              "fr": "fabricant d'armes",
+              "ex": "The factory has only one customer, the arms maker KNDS."
+            },
+            {
+              "cible": "keep production running",
+              "fr": "maintenir la production",
+              "ex": "To keep production running, the French state ordered 50,000 shells"
+            },
+            {
+              "cible": "run out of",
+              "fr": "être à court de",
+              "ex": "how quickly armies can run out of ammunition."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why is the Forges de Tarbes factory important for France?",
+              "r": "It is the only plant in France that makes the bodies of 155mm artillery shells."
+            },
+            {
+              "q": "What did the French state do to support production?",
+              "r": "It ordered 50,000 shells from KNDS, the factory's only customer."
+            }
+          ],
+          "src": "France 3 Occitanie",
+          "url": "https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/cinq-candidats-a-la-reprise-et-une-commande-de-50-000-obus-pour-relancer-les-forges-de-tarbes-3462434.html"
+        }
+      }
+    },
     {
       "id": "2026-12-07-18",
       "label": "Point de 18h",
@@ -1972,78 +2094,6 @@
           "src": "Zone Militaire (Opex360)",
           "url": "https://www.opex360.com/2026/10/25/larmee-de-terre-pourrait-creer-au-moins-dix-regiments-ou-bataillons-supplementaires-apres-2030/"
         }
-      }
-    },
-    {
-      "id": "2026-10-25-18",
-      "label": "Point de 18h",
-      "date": "2026-10-25",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-10-25T17:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "L'armée de Terre pourrait créer dix régiments ou bataillons après 2030",
-            "resume": "Selon Opex360 le 25 octobre, le chef d'état-major de l'armée de Terre n'envisage pas d'augmentation des effectifs avant 2030, mais de nouvelles unités.",
-            "details": "Le général Jacques de Montgros, qui a pris la tête de l'armée de Terre cet été, évoque au moins dix régiments ou bataillons supplémentaires pour atteindre un corps d'armée pleinement opérationnel. De premières créations sont attendues dès 2027, notamment dans l'artillerie et la lutte antidrone.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/10/25/larmee-de-terre-pourrait-creer-au-moins-dix-regiments-ou-bataillons-supplementaires-apres-2030/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Vie chère : 410 000 manifestants et 1 314 interpellations le 24 octobre",
-            "resume": "Le bilan du ministère de l'Intérieur fait état d'une mobilisation en baisse par rapport au 17 octobre, contre 800 000 manifestants selon la CGT.",
-            "details": "À Paris, 110 000 personnes ont défilé selon les autorités, 250 000 selon le syndicat. Il y a eu 53 membres des forces de l'ordre blessés et deux blessés graves, à Clermont-Ferrand et Toulouse. Vingt-quatre commerces ont été pillés, contre 1 522 touchés le 17 octobre ; 70 000 policiers et gendarmes étaient mobilisés.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/societe/manifestations/mobilisation-en-baisse-pres-de-1-000-interpellations-deux-blesses-graves-ce-qu-il-faut-retenir-de-cette-nouvelle-journee-de-manifestation-contre-la-vie-chere-partout-en-france_8252476.html",
-            "une": true
-          },
-          {
-            "titre": "Attaque raciste de Trappes : garde à vue suspendue pour expertise psychiatrique",
-            "resume": "Le parquet antiterroriste a suspendu la garde à vue du suspect le temps d'une observation psychiatrique pouvant durer 48 heures.",
-            "details": "Cette période doit permettre d'évaluer l'état du suspect avant la suite de la procédure. Sur le plan politique, Mathilde Panot, présidente du groupe LFI à l'Assemblée, a affirmé qu'il existait une responsabilité politico-médiatique dans cette attaque.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Moselle : un incendie géant mobilise plus de 100 pompiers à Morville-lès-Vic",
-            "resume": "Le feu, déclaré samedi soir dans une zone de stockage de l'entreprise Réko Énergie Bois, n'était toujours pas éteint dimanche.",
-            "details": "Plus de 50 véhicules et 115 sapeurs-pompiers ont été engagés sur ce site de valorisation du bois, selon France 3 Grand Est.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/un-incendie-en-cours-dans-une-entreprise-de-valorisation-du-bois-en-moselle-plus-de-100-pompiers-mobilises-3438879.html"
-          },
-          {
-            "titre": "Mobilisation du 24 octobre : tensions à Nancy, Metz et Reims, calme en Alsace",
-            "resume": "Gaz lacrymogènes à Nancy, affrontements à Metz et manifestants sur l'A344 à Reims, mais pas de chaos à Strasbourg ni à Mulhouse.",
-            "details": "En Alsace, les violences du 17 octobre ne se sont pas reproduites. À Mulhouse, la préfecture ne signale aucun dégât matériel.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/alsace/mobilisation-du-24-octobre-a-strasbourg-et-mulhouse-le-chaos-redoute-n-a-pas-eu-lieu-3438834.html"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Toulouse : entre 26 500 et 80 000 manifestants contre la vie chère",
-            "resume": "Le défilé du 24 octobre a réuni des dizaines de milliers de personnes selon France 3 Occitanie, avec peu de dégâts mais trois blessés.",
-            "details": "Les chiffres varient fortement selon les sources. Un des blessés l'est gravement : franceinfo évoque un jeune homme de 20 ans touché à la main.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/"
-          },
-          {
-            "titre": "Dons du sang : 1 000 poches perdues en Occitanie après l'annulation de collectes",
-            "resume": "L'Établissement français du sang a dû renoncer à l'équivalent de 1 000 poches cet automne.",
-            "details": "Une dizaine de collectes ont été annulées en deux semaines, ce qui pèse sur les stocks régionaux.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Les « renifleurs de café » de Frédéric II",
-        "texte": "En 1781, le roi de Prusse Frédéric II fit du café un monopole d'État et recruta des anciens soldats invalides pour flairer, dans les rues de Berlin, l'odeur des torréfactions clandestines. Ces agents furent surnommés « Kaffeeriecher », les renifleurs de café. Le souverain jugeait que cette boisson importée vidait les caisses du royaume et préférait que ses sujets boivent de la bière, comme lui-même l'avait fait enfant. Seuls la noblesse, le clergé et certains hauts fonctionnaires obtenaient des dérogations pour torréfier légalement. Le système irrita fortement la population, et il fut abandonné après la mort du roi en 1786."
       }
     }
   ]
