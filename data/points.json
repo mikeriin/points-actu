@@ -1,6 +1,87 @@
 {
- "updatedAt": "2026-12-09T09:33:24Z",
+ "updatedAt": "2026-12-09T15:33:08Z",
  "points": [
+  {
+   "id": "2026-12-09-18",
+   "label": "Point de 18h",
+   "date": "2026-12-09",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2026-12-09T17:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "une": true,
+      "titre": "Missile balistique terrestre : la DGA confie l'étude à ArianeGroup",
+      "resume": "Le ministère des Armées a annoncé mercredi 9 décembre que la DGA a notifié à ArianeGroup une étude de levée de risques pour le futur missile balistique sol-sol conventionnel à très longue portée.",
+      "details": "L'étude doit durer deux ans et couvrir l'ensemble des travaux technologiques et industriels, avec des pistes pour accélérer le calendrier. La phase de réalisation est visée pour 2028 : une première version d'environ 1 000 km de portée, puis une version capable d'atteindre 2 500 km vers 2035. Le système devrait être mis en œuvre par l'armée de Terre, et ArianeGroup étudie des sites pour une nouvelle usine en France.",
+      "src": "Opex360",
+      "url": "https://www.opex360.com/2026/12/09/la-direction-generale-des-armees-confie-a-arianegroup-une-etude-sur-le-futur-missile-balistique-sol-sol-a-tres-longue-portee/"
+     },
+     {
+      "titre": "Drone français « abattu » au Mali : le ministère dément une intox",
+      "resume": "Le ministère des Armées a qualifié de fausses, mercredi 9 décembre, les informations diffusées en ligne selon lesquelles un drone français aurait été abattu dans l'espace aérien malien.",
+      "details": "Ce type de rumeur revient régulièrement depuis le départ des forces françaises du Mali, souvent avec des images d'autres conflits. Les précédentes publications du même genre avaient été démontées par des vérificateurs, les photos provenant du Soudan ou d'Inde.",
+      "src": "France 24",
+      "url": "https://www.france24.com/fr/afrique/20261209-non-drone-fran%C3%A7ais-n-a-pas-%C3%A9t%C3%A9-abattu-dans-espace-a%C3%A9rien-mali-intox"
+     },
+     {
+      "titre": "Défense 2040 : les Armées lancent un exercice de prospective à quinze ans",
+      "resume": "Le ministère des Armées a lancé le programme prospectif « Défense 2040 », destiné à préparer les forces aux ruptures des quinze prochaines années.",
+      "details": "L'exercice doit croiser évolutions démographiques, révolutions technologiques et formes possibles des conflits futurs. Meta-Defense s'interroge sur la pertinence d'un horizon aussi lointain alors que les ruptures, des drones à l'IA, s'enchaînent en quelques années.",
+      "src": "Meta-Defense",
+      "url": "https://meta-defense.fr/2026/12/09/defense-2040-prospective-francaise/"
+     }
+    ],
+    "france": [
+     {
+      "titre": "Budget de l'État : le Sénat adopte sa version, place au 49.3",
+      "resume": "Le Sénat a voté mercredi 9 décembre sa copie du projet de loi de finances pour 2027, modifiée pour tenter de peser sur la version finale du gouvernement.",
+      "details": "Les sénateurs avaient déjà adopté la partie recettes le 29 novembre, par 194 voix contre 119. Le gouvernement de Sébastien Lecornu, sans majorité absolue, devrait recourir à un nouveau 49.3 à l'Assemblée, possiblement dès vendredi. Les motions de censure déposées par le PS et LFI après le 49.3 de mardi sur le budget de la Sécu pourraient être examinées le même jour.",
+      "src": "AFP / Imaz Press",
+      "url": "https://imazpress.com/france-monde/budget-de-l-etat-le-senat-vote-sa-copie-en-attendant-un-nouveau-49-3"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Sortie de l'Alsace du Grand Est : seize parlementaires dénoncent un rapport « à charge »",
+      "resume": "Au lendemain de la publication du rapport des inspections de l'État défavorable à une sortie de l'Alsace du Grand Est, seize parlementaires alsaciens contestent ses conclusions.",
+      "details": "Le rapport estime le coût de la séparation à 200 millions d'euros, voire plus, tout en reconnaissant un bilan positif à la Collectivité européenne d'Alsace. Brigitte Klinkert lui reproche de s'appuyer sur les seules données de la Région ; le président du Grand Est, Franck Leroy, salue au contraire le document. La proposition de loi, adoptée en avril par l'Assemblée (131 voix contre 100), attend son examen au Sénat.",
+      "src": "ICI Grand Est",
+      "url": "https://www.ici.fr/grand-est/sortie-de-l-alsace-du-grand-est-16-parlementaires-denoncent-un-rapport-a-charge-2844725"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Haute-Garonne : 8,8 millions d'euros pour rafraîchir les collèges",
+      "resume": "Le conseil départemental de la Haute-Garonne a voté mercredi 9 décembre une enveloppe de 8,8 millions d'euros pour protéger les collèges des fortes chaleurs.",
+      "details": "Le Département a aussi validé 2,5 millions d'euros sur cinq ans pour adapter des logements sociaux. Ces investissements répondent à la multiplication des épisodes caniculaires, qui rendent certaines salles de classe difficiles à occuper en fin d'année scolaire.",
+      "src": "Le Journal toulousain",
+      "url": "https://www.lejournaltoulousain.fr/occitanie/actualites-occitanie/88-millions-proteger-colleges-chaleur-406509/"
+     }
+    ],
+    "jeuvideo": [
+     {
+      "titre": "Riot débarque sur Roblox avec deux jeux League of Legends et TFT",
+      "resume": "Riot Games a lancé mercredi 9 décembre sur Roblox deux titres conçus avec le studio Twin Atlas : League of Legends: Wreck the Nexus et Teamfight Tactics: Spatula Smackdown.",
+      "details": "C'est la première incursion de l'éditeur de League of Legends sur la plateforme, qui revendique une audience massive chez les plus jeunes. L'opération vise à recruter de nouveaux joueurs vers ses licences phares plutôt qu'à générer des revenus directs.",
+      "src": "Insider Gaming",
+      "url": "https://insider-gaming.com/xbox-game-pass-december-2026-wave-1-games/"
+     },
+     {
+      "titre": "Riders Republic d'Ubisoft arrive sur Switch 2",
+      "resume": "Le jeu de sports extrêmes en monde ouvert d'Ubisoft est sorti mercredi 9 décembre sur Switch 2, avec le jeu de base et plusieurs packs.",
+      "details": "Développé par Ubisoft Annecy, le titre était sorti en 2021 sur les autres plateformes. Ce portage s'inscrit dans un calendrier allégé pour l'éditeur français, qui a repoussé ses grandes licences (Assassin's Creed, Far Cry, Ghost Recon) à l'exercice 2028-29.",
+      "src": "Gameblog",
+      "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-decembre-2026-dawn-of-war-poe-2-727859"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Nan Madol, la Venise de basalte du Pacifique",
+    "texte": "Au large de l'île de Pohnpei, en Micronésie, une ville entière a été bâtie sur près d'une centaine d'îlots artificiels en empilant des colonnes de basalte comme des rondins. Nan Madol fut le siège de la dynastie des Saudeleur, qui unifia Pohnpei à partir du XIIe siècle environ. Les archéologues estiment à quelque 750 000 tonnes la masse de basalte déplacée, sans métal, sans poulie et sans animal de trait ; certains murs dépassent 7 mètres de haut. Selon la tradition orale, la dynastie s'effondra vers 1628, renversée par le guerrier Isokelekel, et le site fut progressivement abandonné. Inscrit au patrimoine mondial de l'Unesco en 2016, il figure aussi sur la liste du patrimoine en péril, menacé par l'envasement des canaux et la mangrove."
+   }
+  },
   {
    "id": "2026-12-09-12",
    "label": "Point de 12h",
@@ -1942,39 +2023,6 @@
    "culture": {
     "sujet": "Sachertorte : sept ans de procès pour un gâteau",
     "texte": "Entre 1954 et 1963, deux établissements viennois se sont affrontés en justice pour avoir le droit d'appeler leur gâteau « Original Sachertorte ». La recette est née en 1832, quand Franz Sacher, apprenti de 16 ans, la crée pour le prince Metternich. Son fils ouvre ensuite l'hôtel Sacher, tandis que la pâtisserie Demel affirme avoir racheté les droits de la recette. Le litige s'est conclu en 1963 : l'hôtel garde le label « Original », et Demel vend la sienne sous le nom « Eduard-Sacher-Torte »."
-   }
-  },
-  {
-   "id": "2026-10-27-12",
-   "label": "Point de 12h",
-   "date": "2026-10-27",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-10-27T11:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "titre": "Attentat de Trappes : le suspect conteste tout motif raciste",
-      "resume": "La garde à vue du principal suspect de la fusillade du 23 octobre à Trappes a repris lundi 26 octobre, après une période d'observation psychiatrique.",
-      "details": "Kévin T., 39 ans, reconnaît les faits mais nie leur caractère raciste, a indiqué le procureur antiterroriste Olivier Christen. Les enquêteurs ont retrouvé chez lui, à Plaisir, un exemplaire de Mein Kampf et un logement piégé avec des bouteilles de gaz ; des traces de cannabis et de cocaïne ont été relevées dans son sang. Un homme de 26 ans est mort, trois blessés restent hospitalisés. Le PNAT dément par ailleurs que des tracts politiques aient été trouvés dans le véhicule du suspect.",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/direct-attentat-raciste-dans-les-yvelines-olivier-christen-procureur-du-parquet-national-antiterroriste-s-exprimera-en-fin-de-journee-lundi_8254480.html",
-      "une": true
-     }
-    ],
-    "defense": [
-     {
-      "titre": "L'armée de Terre prépare une compagnie de guerre électronique en plus",
-      "resume": "Le chef d'état-major de l'armée de Terre a détaillé devant les députés les unités qui seront créées dès 2027, selon Opex360 le 25 octobre.",
-      "details": "Le général Jacques de Montgros annonce pour 2027 une section de lutte anti-drones, une batterie de munitions télé-opérées dans les régiments d'artillerie et une compagnie de guerre électronique supplémentaire au sein du 54e régiment de transmissions. Dix régiments ou bataillons de plus pourraient suivre après 2030, sans hausse des effectifs d'ici là. L'objectif reste un corps d'armée pleinement opérationnel en 2030, capable de conduire des opérations de plusieurs divisions au sein de l'OTAN.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/10/25/larmee-de-terre-pourrait-creer-au-moins-dix-regiments-ou-bataillons-supplementaires-apres-2030/"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Oresme et la série qui n'en finit pas",
-    "texte": "Vers 1350, un clerc normand prouve qu'additionner des fractions de plus en plus petites peut donner un total infini. Nicole Oresme, futur évêque de Lisieux (1377) mort en 1382, étudie la série harmonique 1 + 1/2 + 1/3 + 1/4 + … Il regroupe les termes : 1/3 + 1/4 dépasse 1/2, les quatre termes suivants (de 1/5 à 1/8) dépassent aussi 1/2, puis les huit suivants, et ainsi de suite. On ajoute donc indéfiniment des paquets supérieurs à 1/2, et la somme dépasse toute limite. Cette démonstration, dans ses commentaires sur la géométrie d'Euclide, sera oubliée puis redécouverte au XVIIe siècle par Pietro Mengoli (1650), puis par Jacques Bernoulli."
    }
   }
  ]
