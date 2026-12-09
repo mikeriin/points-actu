@@ -1,6 +1,110 @@
 {
-  "updatedAt": "2026-12-08T15:33:00Z",
+  "updatedAt": "2026-12-09T03:33:13Z",
   "points": [
+    {
+      "id": "2026-12-09-06",
+      "label": "Point de 6h",
+      "date": "2026-12-09",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-09T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "GUEPE : le Mirage 2000D décrypte les signaux radar en plein vol",
+            "resume": "Le 8 décembre, Opex360 a détaillé GUEPE, un système qui permet à l'équipage d'un Mirage 2000D d'analyser en vol les émissions électromagnétiques captées par la nacelle ASTAC.",
+            "details": "Jusqu'ici, les données de l'ASTAC (Analyseur de signaux tactiques) n'étaient exploitées qu'après l'atterrissage. Selon le Centre d'expertise aérienne militaire (CEAM), l'analyse en temps réel permet de mieux apprécier la situation tactique, d'adapter la trajectoire et d'accélérer l'exploitation du renseignement. Une version précurseure du logiciel a déjà servi lors de missions de l'OTAN au-dessus de la mer Noire.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/08/avec-guepe-un-mirage-2000d-dote-de-la-nacelle-astac-peut-analyser-les-signaux-electromagnetiques-en-temps-reel/"
+          },
+          {
+            "titre": "La DGA commande plusieurs milliers de mini-PC à une PME française",
+            "resume": "Le 8 décembre, Logic Instrument a annoncé que sa filiale ELEXO avait été retenue par la DGA pour fournir plusieurs milliers de mini-PC dans le cadre de l'appel d'offres ACEMO 2027.",
+            "details": "Le même communiqué fait état d'un second contrat attribué par l'OTAN. Ces équipements informatiques sont destinés aux postes de travail des armées. L'annonce émane de l'industriel : le ministère n'a pas communiqué de montant.",
+            "src": "Logic Instrument",
+            "url": "https://www.webdisclosure.com/press-release/logic-instrument-epa-allog-la-dga-et-lotan-confient-deux-nouveaux-contrats-a-logic-instrument-G38V7CE2BlQ"
+          }
+        ],
+        "france": [
+          {
+            "une": true,
+            "titre": "Budget de la Sécu : Lecornu dégaine le 49.3, deux motions de censure déposées",
+            "resume": "Le Premier ministre Sébastien Lecornu a engagé mardi 8 décembre la responsabilité du gouvernement sur la première partie du budget 2027 de la Sécurité sociale.",
+            "details": "La gauche réplique avec deux motions de censure : l'une commune aux Insoumis, écologistes et communistes, l'autre des socialistes ; le dépôt est possible jusqu'à ce mercredi 16h45 et le débat est attendu vendredi. Sans le soutien du RN, elles n'ont pas de chance d'aboutir. Ce n'est que le premier de sept votes budgétaires susceptibles de passer par le 49.3, avec une adoption définitive visée avant Noël.",
+            "src": "LCP",
+            "url": "https://lcp.fr/actualites/apres-le-493-sur-le-budget-de-la-secu-le-gouvernement-devra-affronter-deux-motions-de"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Pluies verglaçantes : la vigilance orange étendue à quatre départements",
+            "resume": "Météo-France place la Haute-Marne, la Meurthe-et-Moselle, les Vosges et la Haute-Saône en vigilance orange neige-verglas à partir de 7h ce mercredi 9 décembre.",
+            "details": "Le principal danger vient des pluies verglaçantes du matin, plus marquées et durables des Vosges au plateau de Langres. Il est attendu 1 à 3 cm de neige en plaine, jusqu'à 5 cm dans les Vosges. L'Alsace fait partie des 21 départements en vigilance jaune.",
+            "src": "ICI",
+            "url": "https://www.ici.fr/infos/meteo/meteo-quatre-departements-places-en-vigilance-orange-la-neige-arrive-en-plaine-dans-le-quart-nord-est-ce-mercredi-5540472"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le foie qui empoisonnait les explorateurs polaires",
+        "texte": "Dans l'Arctique, le mets le plus dangereux n'est pas un poison mais un foie d'ours blanc. Lors de l'hivernage forcé de l'expédition de Willem Barentsz en Nouvelle-Zemble, en 1596-1597, le chroniqueur Gerrit de Veer raconte que des marins tombèrent gravement malades après en avoir mangé, leur peau se détachant ensuite par lambeaux. Les Inuits, eux, évitaient ce morceau depuis des générations et le donnaient rarement même à leurs chiens. Il fallut attendre 1943 pour que le Norvégien Kaare Rodahl et le Britannique Thomas Moore publient l'explication dans le Biochemical Journal : une concentration extrême de vitamine A. L'ours, au sommet d'une chaîne alimentaire marine riche en rétinol, en stocke dans son foie des quantités qui dépassent largement ce que l'organisme humain peut éliminer. L'hypervitaminose A aiguë provoque maux de tête, vomissements et desquamation, exactement les symptômes décrits trois siècles et demi plus tôt."
+      },
+      "lecture": {
+        "en": {
+          "titre": "French jets learn to read enemy signals in real time",
+          "texte": "France's Mirage 2000D jets carry a special pod called ASTAC, which listens to radar and radio signals coming from the ground. Until now, the crews could not use this data during the flight: the recordings were analysed only after the aircraft had landed.\nA new system called GUEPE changes that. According to the French Air Force's test centre, it allows the crew to process the signals while still in the air. As a result, they can get a clearer picture of the threats around them, adjust their route if a radar is tracking them, and pass on intelligence much faster.\nAn early version of the software has already been tested during NATO missions over the Black Sea, close to Russian forces. Electronic warfare is becoming a key skill in modern conflicts, where detecting the enemy first can make the difference between success and loss.",
+          "vocab": [
+            {
+              "cible": "pod",
+              "fr": "nacelle",
+              "ex": "France's Mirage 2000D jets carry a special pod called ASTAC"
+            },
+            {
+              "cible": "until now",
+              "fr": "jusqu'à présent",
+              "ex": "Until now, the crews could not use this data during the flight"
+            },
+            {
+              "cible": "to process",
+              "fr": "traiter",
+              "ex": "it allows the crew to process the signals while still in the air"
+            },
+            {
+              "cible": "to adjust",
+              "fr": "ajuster, modifier",
+              "ex": "adjust their route if a radar is tracking them"
+            },
+            {
+              "cible": "to track",
+              "fr": "suivre, pister",
+              "ex": "if a radar is tracking them"
+            },
+            {
+              "cible": "to pass on",
+              "fr": "transmettre",
+              "ex": "pass on intelligence much faster"
+            },
+            {
+              "cible": "key skill",
+              "fr": "compétence essentielle",
+              "ex": "Electronic warfare is becoming a key skill in modern conflicts"
+            }
+          ],
+          "questions": [
+            {
+              "q": "When was the ASTAC data analysed before GUEPE?",
+              "r": "Only after the aircraft had landed."
+            },
+            {
+              "q": "Where was an early version of the software tested?",
+              "r": "During NATO missions over the Black Sea."
+            }
+          ],
+          "src": "Opex360",
+          "url": "https://www.opex360.com/2026/12/08/avec-guepe-un-mirage-2000d-dote-de-la-nacelle-astac-peut-analyser-les-signaux-electromagnetiques-en-temps-reel/"
+        }
+      }
+    },
     {
       "id": "2026-12-08-18",
       "label": "Point de 18h",
@@ -1942,73 +2046,6 @@
           "src": "Meta-Defense",
           "url": "https://meta-defense.fr/2026/10/22/sampt-ng-commandes-france/"
         }
-      }
-    },
-    {
-      "id": "2026-10-26-18",
-      "label": "Point de 18h",
-      "date": "2026-10-26",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-10-26T17:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Falcon ARCHANGE : le standard 2 déjà en développement",
-            "resume": "Selon Opex360 le 25 octobre, le futur avion français de renseignement électronique voit déjà son standard 2 en cours de développement.",
-            "details": "L'ARCHANGE, un Falcon 8X équipé par Thales et Dassault, doit combler le vide laissé par le retrait anticipé des deux Transall C-160G Gabriel. Le premier vol de l'appareil a eu lieu le 25 juillet 2025 et la LPM 2024-2030 prévoit trois appareils d'ici 2030. Les évolutions déjà lancées visent à faire monter en gamme la capacité d'écoute et de guerre électronique dès la mise en service.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/10/25/le-standard-2-du-futur-avion-de-renseignement-electronique-falcon-archange-est-deja-en-cours-de-developpement/",
-            "une": true
-          }
-        ],
-        "france": [
-          {
-            "titre": "Les quatre syndicats de la SNCF appellent à la grève le 5 novembre",
-            "resume": "Les quatre organisations syndicales du rail ont lancé un appel commun à une grève nationale le jeudi 5 novembre 2026.",
-            "details": "Elles dénoncent la stagnation des salaires, la perte de pouvoir d'achat et la dégradation des conditions de travail. TGV INOUI, Intercités, TER et trains franciliens pourraient être fortement perturbés. La date coïncide avec la journée intersyndicale de mobilisation déjà annoncée contre les orientations budgétaires du gouvernement.",
-            "src": "Dijon Actualités",
-            "url": "https://dijon-actualites.fr/2026/10/22/sncf-les-quatre-syndicats-appellent-a-une-greve-nationale-le-jeudi-5-novembre-2026/"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "A31 : le viaduc de Frouard fermé de nuit jusqu'au 30 octobre",
-            "resume": "Des fermetures nocturnes de l'A31 entre Metz et Nancy débutent ce lundi 26 octobre pour des travaux sur le viaduc de Frouard.",
-            "details": "Le chantier est découpé en deux phases de quatre nuits, la première courant du lundi 26 au vendredi 30 octobre. À Metz, l'inspection d'ouvrages ferroviaires restreint en outre la circulation de nuit dans certaines rues du 26 au 28 octobre.",
-            "src": "Tout-Metz",
-            "url": "https://tout-metz.com/viaduc-frouard-8-nuits-fermetures-prevision-a31-2026-845259"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Périphérique de Toulouse : fermetures nocturnes dès ce lundi 26 octobre",
-            "resume": "Vinci Autoroutes lance des travaux de maintenance qui ferment partiellement le périphérique toulousain quatre nuits d'affilée.",
-            "details": "Les fermetures débutent à 21h ce lundi. Il s'agit de travaux d'entretien habituels, mais ils compliqueront les trajets de nuit dans l'agglomération.",
-            "src": "ICI Occitanie",
-            "url": "https://www.titrespresse.com/26514782603/toulouse-vinci-autoroutes"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "EA ferme BioWare et annule le prochain Mass Effect",
-            "resume": "Electronic Arts a annoncé le 21 octobre la fermeture de BioWare, le studio de Mass Effect et Dragon Age, et l'arrêt du prochain Mass Effect.",
-            "details": "Selon Bloomberg, EA supprime environ 400 postes, soit près de 3 % de ses effectifs, dont une cinquantaine chez BioWare. Fondé en 1995 et racheté par EA en 2007, le studio fermait aussi son site d'Edmonton. La décision intervient quelques mois après le rachat d'EA pour 55 milliards de dollars par un groupe d'investisseurs mené notamment par le fonds saoudien PIF.",
-            "src": "Game Developer",
-            "url": "https://www.gamedeveloper.com/business/ea-closes-mass-effect-dragon-age-creator-bioware-after-30-years-of-game-development"
-          },
-          {
-            "titre": "Phantom Blade Zero sort cette semaine, Minecraft arrive sur Switch 2",
-            "resume": "Phantom Blade Zero est annoncé pour le 28 octobre sur Steam, au cœur d'une semaine de sorties chargée à partir du 26.",
-            "details": "The Wolf Among Us Remastered est attendu le 29 octobre et Scramble Knights Online arrive en Game Preview le 26 sur Xbox et PC. Les dates varient légèrement selon les calendriers : à confirmer auprès des éditeurs.",
-            "src": "Actugaming",
-            "url": "https://actugaming.net/les-sorties-jeux-video-de-la-semaine-du-26-octobre-phantom-blade-zero-the-wolf-among-us-830860"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Les daimyōs, otages à Edo par décret",
-        "texte": "Au Japon, pendant plus de deux siècles, les seigneurs régionaux ont eu l'obligation légale de vivre une année sur deux loin de chez eux. Ce système, le sankin-kōtai, est fixé en 1635 par le shogun Tokugawa Iemitsu : chaque daimyō alterne entre son fief et la capitale Edo, et sa femme et ses héritiers y résident en permanence, en otages de fait. Les cortèges, parfois composés de plusieurs centaines de personnes voire davantage pour les plus grands domaines, ont financé auberges, routes et relais sur tout l'archipel, comme le Tōkaidō. Le coût ruinait les finances des seigneurs, ce qui les empêchait de financer une rébellion. Le dispositif est assoupli en 1862, quand les séjours à Edo sont réduits et que les familles sont autorisées à rentrer."
       }
     }
   ]
