@@ -1,6 +1,57 @@
 {
-  "updatedAt": "2026-12-10T09:32:50Z",
+  "updatedAt": "2026-12-10T15:33:15Z",
   "points": [
+    {
+      "id": "2026-12-10-18",
+      "label": "Point de 18h",
+      "date": "2026-12-10",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Macron : l'IA ouvre le « cinquième âge de la guerre »",
+            "resume": "Devant l'École de guerre, qui fête ses 150 ans, Emmanuel Macron a appelé jeudi 10 décembre à un « effort existentiel de transformation des armées » face à l'IA et aux drones.",
+            "details": "Après le fer, le feu, la motorisation et l'atome, le chef de l'État estime que l'intelligence artificielle ouvre un nouvel âge stratégique. Il juge que le doublement du budget des armées, qu'il revendique, n'est « pas suffisant » pour suivre la course à l'IA menée par les États-Unis et la Chine. Il fixe une ligne rouge, un « contrôle humain approprié » des systèmes, et plaide pour une coopération européenne sur l'IA militaire.",
+            "src": "Franceinfo",
+            "url": "https://www.franceinfo.fr/societe/armee-securite-defense/emmanuel-macron-estime-que-l-ia-ouvre-un-nouvel-age-de-la-guerre-et-appelle-a-un-effort-existentiel-de-transformation-des-armees_8323404.html",
+            "une": true
+          }
+        ],
+        "france": [
+          {
+            "titre": "Budget de l'État : échec en CMP, retour à l'Assemblée vendredi",
+            "resume": "Adopté mercredi par le Sénat (188 voix contre 123), le projet de budget 2027 n'a pas trouvé de version commune en commission mixte paritaire et repart en seconde lecture devant les députés.",
+            "details": "Le texte revient à l'Assemblée dès vendredi 11 décembre, avec un probable nouveau recours au 49.3 par Sébastien Lecornu. Si le RN a écarté la censure sur le budget de la Sécu, Marine Le Pen laisse planer le doute sur celui de l'État tant que le gouvernement maintient le plafonnement de l'abattement fiscal des retraités.",
+            "src": "Franceinfo",
+            "url": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Toulouse : tirs de mortiers devant des lycées, un agent blessé",
+            "resume": "Jeudi 10 décembre au matin, de nouvelles tentatives de blocus ont dégénéré devant plusieurs lycées de Toulouse et de l'agglomération.",
+            "details": "Au lycée Déodat-de-Séverac, un membre du personnel a été blessé par un tir de mortier d'artifice ; le proviseur dénonce une « mutation » violente du mouvement, imputée à des éléments extérieurs. Des feux ont été signalés devant d'autres établissements, le lycée de Tournefeuille a été évacué et le tramway a été temporairement interrompu. La contestation lycéenne se durcit malgré les annonces du gouvernement.",
+            "src": "France 3 Occitanie",
+            "url": "https://fr.headtopics.com/news/reportage-tensions-devant-le-lycee-deodat-de-severac-a-90619762"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Game Awards : Call of Duty MW4 et Resident Evil Veronica confirmés",
+            "resume": "La cérémonie des Game Awards, diffusée cette nuit à 1h30 heure française, accueillera la première mondiale de Call of Duty: Modern Warfare 4 et la présentation du remake de Resident Evil Veronica.",
+            "details": "Les organisateurs ont confirmé ces deux révélations en amont du show, où GTA VI part favori pour le titre de jeu de l'année. Le même jour sortent Professeur Layton et le Nouveau Monde à vapeur (PS5, PC, Switch, Switch 2) et Attack on Titan 3, qui clôturent un mois de décembre dominé par GTA VI.",
+            "src": "DLGaming",
+            "url": "https://dlgaming.fr/the-game-awards-2026-date-heure-francaise-diffusion-et-liste-des-jeux-confirmes-idA6127.html"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "La tour qu'on gravit à cheval",
+        "texte": "En 1716, le tsar Pierre le Grand serait monté à cheval jusqu'au sommet d'une tour de Copenhague, suivi de son épouse Catherine en carrosse. La Rundetaarn (« Tour ronde »), construite de 1637 à 1642 sur ordre du roi Christian IV, ne possède en effet presque aucune marche : on y monte par une rampe en spirale qui fait sept tours et demi autour d'un noyau central. Ce choix devait permettre de hisser en voiture les lourds instruments de l'observatoire astronomique installé au sommet, à près de 35 mètres de hauteur. Cet observatoire, toujours ouvert au public, est considéré comme le plus ancien d'Europe encore en fonctionnement. La tour servait aussi d'escalier d'accès à la bibliothèque de l'université, logée au-dessus de l'église de la Trinité qui lui est accolée."
+      }
+    },
     {
       "id": "2026-12-10-12",
       "label": "Point de 12h",
@@ -1914,71 +1965,6 @@
       "culture": {
         "sujet": "Les plus vieilles recettes du monde, gravées vers 1750 av. J.-C.",
         "texte": "Le plus ancien livre de cuisine connu tient en trois tablettes d'argile babyloniennes. Datées d'environ 1750 av. J.-C., elles sont conservées à l'université Yale (collection YBC) et regroupent environ 35 recettes en akkadien. Elles décrivent surtout des bouillons et des ragoûts d'agneau, de gibier ou d'oiseaux, parfumés avec des alliacées comme le poireau, l'ail et l'oignon. Le texte, très elliptique, ne donne ni quantités ni temps de cuisson : il s'adressait à des cuisiniers de palais déjà expérimentés. L'assyriologue Jean Bottéro l'a traduit et commenté dans « Textes culinaires mésopotamiens » (1995)."
-      }
-    },
-    {
-      "id": "2026-10-28-12",
-      "label": "Point de 12h",
-      "date": "2026-10-28",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-10-28T11:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Forges de Tarbes, seule usine française de corps d'obus de 155 mm, en redressement judiciaire",
-            "resume": "Le tribunal de commerce de Tarbes a placé dans la nuit du 26 octobre les Forges de Tarbes, filiale d'Europlasma, en redressement judiciaire.",
-            "details": "Le site emploie une soixantaine de personnes et fabrique les corps d'obus de 155 mm utilisés notamment par les canons Caesar livrés à l'Ukraine. Il avait déjà frôlé la liquidation en 2019. Salariés et élus s'inquiètent d'un possible manque d'acier, KNDS reprenant ses stocks, et d'une mise en conformité exigée par la préfecture d'ici la fin de l'année. Un maillon industriel jugé stratégique pour la montée en cadence des munitions.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/canons-caesar-et-guerre-en-ukraine-la-derniere-usine-francaise-d-obus-placee-en-redressement-judiciaire-3439719.html"
-          },
-          {
-            "titre": "La DGA change de rythme pour répondre à l'urgence militaire",
-            "resume": "Selon Meta-Defense (26 octobre), la DGA doit accélérer ses livraisons tout en menant M51.4, Rafale F5 et futurs sous-marins.",
-            "details": "L'article évoque quatre campagnes d'essais consacrées à la lutte anti-drones menées en deux mois. Il cite aussi les programmes SMOKERS et spatiaux parmi les priorités d'une agence sous pression, avec un budget qui monte vers 63,4 Md€ pour la mission Défense en 2027 selon le PLF.",
-            "src": "Meta-Defense",
-            "url": "https://meta-defense.fr/2026/10/26/dga-accelere-smokers-rafale-ladac-pang/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Colère sociale : Macron et Lecornu lâchent du lest sans convaincre",
-            "resume": "Les concessions annoncées par l'exécutif, jugées insuffisantes (« des miettes »), n'ont pas calmé la contestation, rapporte La Libre le 27 octobre.",
-            "details": "De nouvelles mobilisations se profilent les 31 octobre et 5 novembre. Emmanuel Macron a reporté son déplacement au Nigeria et au Sénégal. Côté éducation, le gouvernement prévoit le remplacement de Parcoursup en 2028, un plafond de 28 élèves en seconde et 15 000 places supplémentaires dans le supérieur. Le ministre de l'Intérieur Laurent Nuñez promet un dispositif de sécurité conséquent pour le 31 octobre.",
-            "src": "La Libre",
-            "url": "https://www.lalibre.be/international/2026/10/27/face-a-la-colere-sociale-macron-et-lecornu-lachent-du-lest-sans-convaincre-ca-reste-des-miettes-5S23U53CLVEVBIRZERATVSGLT4/",
-            "une": true
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Strasbourg : feu vert à l'expulsion du campement Krimmeri-Meinau",
-            "resume": "Le tribunal administratif de Strasbourg a autorisé l'expulsion du campement installé au Krimmeri-Meinau, selon France 3 Grand Est (27 octobre).",
-            "details": "Par ailleurs, le parquet a ouvert une enquête sur les interpellations violentes survenues lors de la manifestation du 24 octobre dans la ville.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/"
-          },
-          {
-            "titre": "Strasbourg : un tilleul de 1929 sera abattu les 29 et 30 octobre",
-            "resume": "La Ville va abattre un tilleul de la place Saint-Étienne, attaqué aux racines par un champignon pathogène.",
-            "details": "Planté en 1929, l'arbre est jugé irrécupérable par la municipalité, pour qui l'abattage est « la seule décision possible » face à un arbre fortement agressé.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/un-tilleul-datant-de-1929-bientot-abattu-a-strasbourg-c-est-la-seule-decision-possible-quand-un-arbre-est-fortement-agresse-3439422.html"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Nintendo organise un Indie World ce 28 octobre à 15h",
-            "resume": "Nintendo a annoncé pour aujourd'hui une présentation d'environ 15 minutes consacrée aux jeux indépendants Switch 2 et Switch.",
-            "details": "Aucun détail sur les titres présentés, et pas de gros titre maison attendu comme le prochain Mario. Les sources divergent sur l'horaire (15h ou 16h, heure de Paris) : le plus sûr est la chaîne YouTube officielle de Nintendo, où un replay sera disponible.",
-            "src": "Switch-Actu",
-            "url": "https://www.switch-actu.fr/actualites/divers/un-nouveau-indie-world-annonce-pour-le-28-octobre-2026-a-15h00/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Tassili n'Ajjer, galerie d'art du Sahara vert",
-        "texte": "Au cœur du Sahara algérien, un plateau de grès abrite l'une des plus vastes galeries d'art préhistorique du monde. Le Tassili n'Ajjer compte plus de 15 000 peintures et gravures, réalisées à une époque où le Sahara était une savane peuplée de girafes, de bovidés et d'hippopotames. L'ethnologue Henri Lhote en a fait connaître les fresques au grand public lors d'une expédition en 1956-1957, en faisant copier des centaines de scènes. Le site est inscrit au patrimoine mondial de l'UNESCO depuis 1982. Les œuvres s'étalent sur des milliers d'années, des plus anciennes, estimées à environ 12 000 ans, jusqu'aux premiers siècles de notre ère."
       }
     }
   ]
