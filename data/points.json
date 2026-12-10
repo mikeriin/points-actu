@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-10T03:33:20Z",
+  "updatedAt": "2026-12-10T09:32:50Z",
   "points": [
+    {
+      "id": "2026-12-10-12",
+      "label": "Point de 12h",
+      "date": "2026-12-10",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-10T11:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "une": true,
+            "titre": "Budget de la Sécu : le RN épargne Lecornu, censure vendredi vouée à l'échec",
+            "resume": "Le Rassemblement national a annoncé mercredi soir qu'il ne voterait pas les motions de censure de la gauche contre le 49.3 sur le budget de la Sécurité sociale 2027, examinées vendredi 11 décembre.",
+            "details": "Sans les voix du RN, ni la motion de LFI, des écologistes et du groupe GDR (118 signataires) ni celle du PS ne peuvent atteindre la majorité absolue. Le RN dit avoir obtenu le maintien de l'indexation des pensions et vouloir éviter une crise financière et une nouvelle loi spéciale. Il garde toutefois la menace d'une censure sur le budget de l'État, adopté mardi par le Sénat (188 voix contre 123). Le texte vise un déficit de la Sécu de 14 milliards d'euros en 2027, contre 21,8 milliards en 2026.",
+            "src": "Ouest-France",
+            "url": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-le-texte-adopte-au-senat-le-rn-ne-votera-pas-les-motions-de-censure-de-la-gauche-vendredi-ab67296e-e951-4f0a-8963-faa0d69e44d0"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Toulouse Métropole vote son budget 2027 ce jeudi matin",
+            "resume": "Le conseil de Toulouse Métropole se réunit ce jeudi 10 décembre à 9h aux Espaces Vanel pour adopter son budget primitif 2027.",
+            "details": "L'ordre du jour prévoit aussi la création d'un conseil économique métropolitain, une nouvelle instance consultative associant les acteurs économiques du territoire. La séance intervient au lendemain de la hausse des tarifs Tisséo, qui porte le ticket à 2 euros.",
+            "src": "Toulouse Métropole",
+            "url": "https://metropole.toulouse.fr/actualites/conseil-metropolitain-du-10-decembre-2026"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Game Awards cette nuit : GTA VI favori avec huit nominations",
+            "resume": "La cérémonie des Game Awards 2026 se tient ce jeudi 10 décembre au Peacock Theater de Los Angeles, soit dans la nuit de jeudi à vendredi en France.",
+            "details": "Grand Theft Auto VI arrive en tête avec huit nominations, dont celle de jeu de l'année, devant Control Resonant et Resident Evil Requiem (six chacun) et Phantom Blade Zero (cinq). Comme chaque année, la soirée animée par Geoff Keighley doit servir de vitrine à de nombreuses annonces de nouveaux jeux.",
+            "src": "VGC",
+            "url": "https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "L'Islande, 74 ans sans bière",
+        "texte": "Jusqu'au 1er mars 1989, il était illégal de vendre de la bière forte en Islande, alors que le whisky et le vin y coulaient librement depuis des décennies. Le pays avait voté la prohibition totale par référendum en 1908, appliquée à partir de 1915. En 1922, l'Espagne menaça de cesser d'acheter le poisson islandais si Reykjavik ne laissait pas entrer ses vins : le vin fut donc autorisé. Un référendum de 1933 rouvrit la porte aux spiritueux, légaux dès 1935, mais la bière de plus de 2,25 % d'alcool resta interdite, jugée trop bon marché et trop tentante pour la jeunesse ouvrière. Il fallut un vote du Parlement en mai 1988 pour lever l'interdit ; chaque 1er mars, les Islandais fêtent depuis le « Bjórdagurinn », le jour de la bière."
+      }
+    },
     {
       "id": "2026-12-10-06",
       "label": "Point de 6h",
@@ -1937,110 +1979,6 @@
       "culture": {
         "sujet": "Tassili n'Ajjer, galerie d'art du Sahara vert",
         "texte": "Au cœur du Sahara algérien, un plateau de grès abrite l'une des plus vastes galeries d'art préhistorique du monde. Le Tassili n'Ajjer compte plus de 15 000 peintures et gravures, réalisées à une époque où le Sahara était une savane peuplée de girafes, de bovidés et d'hippopotames. L'ethnologue Henri Lhote en a fait connaître les fresques au grand public lors d'une expédition en 1956-1957, en faisant copier des centaines de scènes. Le site est inscrit au patrimoine mondial de l'UNESCO depuis 1982. Les œuvres s'étalent sur des milliers d'années, des plus anciennes, estimées à environ 12 000 ans, jusqu'aux premiers siècles de notre ère."
-      }
-    },
-    {
-      "id": "2026-10-28-06",
-      "label": "Point de 6h",
-      "date": "2026-10-28",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-10-28T05:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Ukraine : Berlin enverra deux A400M à l'exercice de la coalition",
-            "une": true,
-            "resume": "L'Allemagne engagera jusqu'à deux A400M dans le premier exercice de la coalition de volontaires pour l'Ukraine, pilotée par Paris et Londres.",
-            "details": "Berlin fournira aussi une dizaine d'officiers d'état-major et un soutien logistique, avec des avions partant de bases allemandes. L'exercice, baptisé Koalicja 2026 et prévu en novembre, se tiendra en Pologne, dans l'espace aérien roumain et dans l'ouest de la mer Noire. Il doit servir de premier test à la force multinationale d'une trentaine de pays imaginée à Berlin en décembre 2025.",
-            "src": "Armees.com",
-            "url": "https://armees.com/allemagne-a400m-exercice-koalicja-2026-coalition-volontaires-ukraine/"
-          },
-          {
-            "titre": "E5 : les cinq grandes armées européennes veulent harmoniser leurs capacités",
-            "resume": "Réunis à Paris le 26 octobre, les ministres du groupe E5 ont publié une déclaration commune sur la préparation opérationnelle et la coopération industrielle.",
-            "details": "Le texte met l'accent sur la standardisation des besoins militaires et l'articulation avec l'OTAN. Le format E5 réunit l'Allemagne, la France, l'Italie, la Pologne et le Royaume-Uni.",
-            "src": "Armees.com",
-            "url": "https://armees.com/e5-defense-europeenne-harmonisation-capacites-otan-26-octobre-2026/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Budget 2027 : l'Assemblée reprend un examen des recettes très en retard",
-            "resume": "Les débats sur le projet de loi de finances ont repris à l'Assemblée le 27 octobre, avec un vote sur les recettes reporté au 3 novembre.",
-            "details": "Seuls 15 des 58 articles de la première partie avaient été examinés, laissant plus de 2 600 amendements en attente. Le gouvernement vise un déficit de 5 % du PIB avec un effort de 54 milliards d'euros. Le vote sur l'ensemble reste fixé au 17 novembre ; au-delà du 17 décembre, le budget pourrait passer par ordonnance.",
-            "src": "NosParlementaires",
-            "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Mass Effect : les fans se cotisent pour sauver la franchise",
-            "resume": "Une mobilisation de fans, relayée le 27 octobre, cherche à financer la survie de Mass Effect après la fermeture de BioWare par EA.",
-            "details": "EA a annoncé le 21 octobre la fermeture du studio, l'annulation de Mass Effect 5 et environ 400 suppressions de postes dans le groupe. Le sort futur de la licence et de Dragon Age n'a pas été précisé par l'éditeur.",
-            "src": "Journal du Geek",
-            "url": "https://www.journaldugeek.com/2026/10/27/les-fans-de-mass-effect-mettent-le-paquet-dargent-pour-sauver-la-franchise"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Les mémoires d'une princesse coréenne face à un drame d'État",
-        "texte": "En 1762, le prince héritier coréen Sado fut enfermé par son propre père, le roi Yeongjo, dans un coffre à riz où il mourut après huit jours. Sa veuve, Dame Hyegyeong, a raconté ce drame dans les Hanjungnok (« Mémoires écrits en silence »), rédigés en hangeul entre 1795 et 1805. Ces textes comptent parmi les grands écrits de femmes de la littérature coréenne. Elle y plaide aussi pour sa propre famille, éprouvée par l'affaire. Son fils devint le roi Jeongjo, qui régna de 1776 à 1800."
-      },
-      "lecture": {
-        "en": {
-          "titre": "Germany to send tankers to Ukraine coalition drill",
-          "texte": "Germany will take part in the first military exercise of the so-called Coalition of the Willing, a group of about 35 countries led by France and the United Kingdom. The aim is to prepare a multinational force that could support Ukraine once the fighting stops.\nAccording to the German defence ministry, Berlin will provide up to two A400M aircraft for aerial refuelling, around ten staff officers and logistical support. The planes will take off from German bases, and Germany will also help move troops across its territory.\nThe drill, called Koalicja 2026, is planned for November. It will take place in Poland, in Romanian airspace and over the western Black Sea. Officials have not confirmed how many soldiers will be involved, but some reports mention at least 1,500 troops. For the coalition, it is a first test of how well the allies can work together.",
-          "vocab": [
-            {
-              "cible": "take part in",
-              "fr": "participer à",
-              "ex": "Germany will take part in the first military exercise of the so-called Coalition of the Willing."
-            },
-            {
-              "cible": "aim",
-              "fr": "objectif",
-              "ex": "The aim is to prepare a multinational force that could support Ukraine once the fighting stops."
-            },
-            {
-              "cible": "provide",
-              "fr": "fournir",
-              "ex": "Berlin will provide up to two A400M aircraft for aerial refuelling."
-            },
-            {
-              "cible": "staff officers",
-              "fr": "officiers d'état-major",
-              "ex": "Berlin will provide up to two A400M aircraft for aerial refuelling, around ten staff officers and logistical support."
-            },
-            {
-              "cible": "troops",
-              "fr": "troupes, soldats",
-              "ex": "Germany will also help move troops across its territory."
-            },
-            {
-              "cible": "confirm",
-              "fr": "confirmer",
-              "ex": "Officials have not confirmed how many soldiers will be involved."
-            },
-            {
-              "cible": "work together",
-              "fr": "travailler ensemble",
-              "ex": "For the coalition, it is a first test of how well the allies can work together."
-            }
-          ],
-          "questions": [
-            {
-              "q": "How many countries belong to the Coalition of the Willing?",
-              "r": "About 35."
-            },
-            {
-              "q": "What will the German A400M aircraft be used for?",
-              "r": "For aerial refuelling."
-            }
-          ],
-          "src": "Armees.com",
-          "url": "https://armees.com/allemagne-a400m-exercice-koalicja-2026-coalition-volontaires-ukraine/"
-        }
       }
     }
   ]
