@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-11T09:32:46Z",
+  "updatedAt": "2026-12-11T15:32:51Z",
   "points": [
+    {
+      "id": "2026-12-11-18",
+      "label": "Point de 18h",
+      "date": "2026-12-11",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-11T17:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Ministère des Armées : 60 % de participation aux élections professionnelles",
+            "resume": "Le secrétariat général pour l'administration a publié vendredi 11 décembre les résultats du scrutin des personnels civils du ministère, organisé du 3 au 10 décembre.",
+            "details": "Le taux de participation global atteint 60 %, ouvrant une nouvelle mandature de quatre ans pour les représentants élus du personnel. L'UNSA Défense revendique une progression. Le scrutin s'inscrit dans les élections de toute la fonction publique, sur fond de tensions salariales avec le gouvernement.",
+            "src": "defense.gouv.fr",
+            "url": "https://www.defense.gouv.fr/sga/actualites/elections-professionnelles-2026-resultats-sont-disponibles"
+          }
+        ],
+        "france": [
+          {
+            "une": true,
+            "titre": "Budget de la Sécu : Lecornu survit et dégaine aussitôt un deuxième 49.3",
+            "resume": "Vendredi 11 décembre vers midi, l'Assemblée a rejeté les deux motions de censure déposées par la gauche contre le gouvernement Lecornu.",
+            "details": "La motion LFI n'a recueilli que 125 voix et celle du PS 172, loin des 288 requises, le RN ayant refusé de les voter. Dans la foulée, le Premier ministre a engagé à nouveau la responsabilité du gouvernement, cette fois sur la partie recettes du PLFSS 2027. D'autres 49.3 sont attendus d'ici le 31 décembre pour faire adopter l'ensemble des textes budgétaires.",
+            "src": "Boursorama / AFP",
+            "url": "https://www.boursorama.com/impots/actualites/echec-des-motions-de-censure-contre-le-gouvernement-lecornu-696fe1f28401ef3466d076653bd72053"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Aube : le BTP descend dans la rue face à l'effondrement des trésoreries",
+            "resume": "La CAPEB et la CNATP de l'Aube ont mobilisé vendredi 11 décembre dès 7 h chefs d'entreprise et salariés du bâtiment et des travaux publics.",
+            "details": "Selon un sondage mené en novembre auprès des entreprises auboises, près d'une sur deux signe moins de devis qu'à l'habitude. Les organisations dénoncent des sociétés qui travaillent et paient leurs charges mais voient leur trésorerie fondre, avec des liquidations jugées trop rapides. Une action similaire avait déjà eu lieu devant la préfecture le 17 décembre 2025.",
+            "src": "CAPEB",
+            "url": "https://www.capeb.fr/actualites/btp-en-danger-mobilisation-le-11-decembre-dans-laube"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Treize tours pour lire le Soleil",
+        "texte": "Sur une colline désertique du nord du Pérou, treize tours de pierre alignées forment le plus ancien calendrier solaire connu des Amériques. Construit à Chankillo vers le IVe siècle avant notre ère, l'ensemble s'étire sur environ 300 mètres le long d'une crête orientée nord-sud. Vu depuis deux points d'observation situés de part et d'autre, le Soleil se lève et se couche entre des tours différentes au fil de l'année, ce qui permettait de dater les jours à deux ou trois jours près. Les tours extrêmes correspondent aux solstices de juin et de décembre. Leur fonction astronomique n'a été démontrée qu'en 2007, dans la revue Science, par les archéologues Iván Ghezzi et Clive Ruggles. Le site est inscrit au patrimoine mondial de l'Unesco depuis 2021."
+      }
+    },
     {
       "id": "2026-12-11-12",
       "label": "Point de 12h",
@@ -1935,55 +1977,6 @@
           "src": "The Verge via Gamereactor",
           "url": "https://www.gamereactor.eu/xbox-arkane-lyon-sale-deal-blade-2028/"
         }
-      }
-    },
-    {
-      "id": "2026-12-01-18",
-      "label": "Point de 18h",
-      "date": "2026-12-01",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-12-01T17:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Essais nucléaires : le gouvernement freine l'indemnisation des victimes",
-            "resume": "La proposition de loi améliorant l'indemnisation des victimes des essais nucléaires en Polynésie revient ce mardi 1er décembre à l'Assemblée, mais l'exécutif, ministère des Armées en tête, veut désormais l'amender.",
-            "details": "Le texte, adopté sans opposition par les deux chambres puis à l'unanimité en commission de la Défense, supprime notamment le seuil d'exposition aux rayonnements. Le ministère des Armées a chiffré son coût entre 2 et 3 milliards d'euros et conteste le remboursement des frais de santé et le périmètre géographique. Tout amendement relancerait la navette parlementaire, ce qui, selon le rapporteur, empêcherait très probablement l'adoption avant la fin de la législature.",
-            "src": "La 1ère",
-            "url": "https://la1ere.franceinfo.fr/le-gouvernement-s-oppose-finalement-au-texte-de-loi-visant-a-une-meilleure-indemnisation-des-victimes-des-essais-nucleaires-en-polynesie-1763087.html"
-          }
-        ],
-        "france": [
-          {
-            "une": true,
-            "titre": "Grève du 1er décembre : la mobilisation s'essouffle nettement",
-            "resume": "La journée intersyndicale pour les salaires a peu mobilisé ce mardi : moins de 2 % de grévistes dans la fonction publique d'État à la mi-journée et environ 23 000 manifestants recensés par l'Intérieur à midi.",
-            "details": "Le ministère de l'Intérieur comptait 22 950 manifestants à la mi-journée, contre 73 000 lors de la journée du 17 novembre. Côté enseignants, le gouvernement annonce 2,56 % de grévistes. Les cortèges ont aussi été clairsemés en région : 2 700 personnes à Lyon selon la préfecture, un peu plus d'un millier à Montpellier.",
-            "src": "Ouest-France",
-            "url": "https://ouest-france.fr/economie/greve/direct-greve-du-1er-decembre-les-premieres-manifestations-se-sont-elancees-la-mobilisation-orientee-a-la-baisse-3f613496-d23a-45e2-9e4f-443b6324d348"
-          },
-          {
-            "titre": "Refus de mariage : Robert Ménard condamné à un an d'inéligibilité",
-            "resume": "Le tribunal correctionnel de Montpellier a condamné ce mardi le maire de Béziers à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de marier un Algérien sous OQTF.",
-            "details": "Les faits remontent au 7 juillet 2023 : Robert Ménard avait refusé de célébrer l'union d'une Française et d'un Algérien visé par une obligation de quitter le territoire, alors que le parquet de Béziers ne s'y opposait pas. La peine dépasse les réquisitions, qui se limitaient à 7 500 euros d'amende. Se disant « sidéré », l'élu annonce faire appel.",
-            "src": "Europe 1",
-            "url": "https://www.europe1.fr/police-justice/proces-de-robert-menard-le-maire-de-beziers-condamne-a-un-an-dineligibilite-et-10000-euros-damende-1248638"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Montpellier : l'intersyndicale défile devant des rangs clairsemés",
-            "resume": "Un peu plus d'un millier de personnes seulement ont manifesté à Montpellier ce 1er décembre pour les salaires et le pouvoir d'achat des agents publics.",
-            "details": "Les responsables syndicaux ont dû défendre une stratégie de journées espacées, critiquée par des manifestants qui parlent de journées « saute-moutons ». La faible affluence locale reflète la baisse constatée au niveau national par rapport au 17 novembre.",
-            "src": "Le Poing",
-            "url": "https://lepoing.net/on-se-retrouve-avec-des-journees-saute-moutons-a-montpellier-lintersyndicale-defend-sa-strategie-devant-des-rangs-clairsemes/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "La courbe danoise qui a sauvé une place de Stockholm",
-        "texte": "En 1959, les urbanistes de Stockholm butaient sur un casse-tête géométrique : faire tenir un rond-point dans le rectangle de Sergels torg sans gaspiller d'espace ni bloquer la circulation. Ni le cercle ni l'ellipse ne convenaient : le premier laissait trop de vide, la seconde créait des virages trop serrés aux extrémités. Le poète et mathématicien danois Piet Hein (1905-1996) proposa une « superellipse », la courbe d'équation |x/a|^n + |y/b|^n = 1, avec un exposant n = 2,5 et un rapport de 6 à 5 entre les axes. Ce type de courbe avait été étudié dès 1818 par le Français Gabriel Lamé, mais Piet Hein en fit un objet de design : tables, plats et même un « superœuf » capable de tenir debout. La forme a depuis séduit architectes et designers bien au-delà de la Scandinavie."
       }
     }
   ]
