@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-10T15:33:15Z",
+  "updatedAt": "2026-12-11T03:33:16Z",
   "points": [
+    {
+      "id": "2026-12-11-06",
+      "label": "Point de 6h",
+      "date": "2026-12-11",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-11T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "La Marine arme ses derniers chasseurs de mines contre les drones",
+            "resume": "La Marine nationale renforce la défense antiaérienne de ses chasseurs de mines Tripartite restants, selon Opex360 le 10 décembre.",
+            "details": "La solution retenue est DESIR, une version du missile Mistral adaptée par MBDA à la menace des drones ; le Capricorne, basé à Toulon, a réussi un premier tir. Jusqu'ici, ces navires dépendaient de l'escorte d'une frégate La Fayette. La flotte fond : l'Andromède a été retiré du service le 19 novembre, et le relais doit venir des drones du programme SLAM-F, dont la première capacité est attendue au printemps 2027.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/10/la-marine-nationale-renforce-la-protection-de-ses-derniers-chasseurs-de-mines-tripartite-contre-les-drones/"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "une": true,
+            "titre": "Game Awards 2026 : GTA VI rafle les prix, Phantom Blade Zero s'impose en action",
+            "resume": "La cérémonie des Game Awards s'est tenue dans la nuit du 10 au 11 décembre au Peacock Theater de Los Angeles.",
+            "details": "Grand Theft Auto VI, sorti le 19 novembre et nommé dans huit catégories, a notamment remporté la meilleure narration et la meilleure performance (Manni L. Perez). Phantom Blade Zero décroche le meilleur jeu d'action, The Blood of Dawnwalker le meilleur RPG et Mina the Hollower le prix du jeu indépendant. Les comptes rendus en direct divergeaient encore sur le jeu de l'année au moment de la rédaction.",
+            "src": "Engadget",
+            "url": "https://www.engadget.com/2341735/the-game-awards-2026-live-blog/"
+          },
+          {
+            "titre": "Final Fantasy VII Revelation dévoile enfin son monde ouvert",
+            "resume": "Square Enix a diffusé aux Game Awards une bande-annonce du dernier volet de la trilogie remake de Final Fantasy VII.",
+            "details": "La vidéo met en avant le monde ouvert, avec des passages à Rocket Town et à Midgar. Kingdom Hearts IV a aussi montré un nouveau trailer confirmant le Manoir hanté de Disney comme prochain monde visité par Sora.",
+            "src": "GameSpot",
+            "url": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/"
+          },
+          {
+            "titre": "The Duskbloods de FromSoftware daté au 18 mars 2027 sur Switch 2",
+            "resume": "FromSoftware a annoncé aux Game Awards la date de sortie de The Duskbloods, exclusivité Switch 2.",
+            "details": "Le jeu arrivera le 18 mars 2027. Autres dates posées pendant la soirée : Clutch, jeu de course en monde ouvert sur la Côte d'Azur, le 8 mars 2027 sur PS5, Xbox Series et PC ; Santa Monica Studio a aussi montré God of War Laufey, toujours prévu le 20 mai 2027.",
+            "src": "Kotaku",
+            "url": "https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le skieur de Rødøy, 4 000 ans d'avance",
+        "texte": "Le plus ancien « logo » des Jeux olympiques d'hiver a été gravé il y a environ 4 000 à 5 000 ans sur une île norvégienne juste au nord du cercle polaire. Sur l'île de Rødøy, dans le Nordland, une gravure rupestre découverte en 1933 montre une silhouette humaine montée sur de longs skis, un bâton à la main. C'est l'une des plus anciennes représentations connues d'un skieur. Elle a inspiré les pictogrammes des Jeux olympiques de Lillehammer en 1994, déclinés pour chaque discipline. Le ski n'était alors pas un sport mais un outil de chasse et de déplacement : en Suède, le ski de Kalvträsk, retrouvé en 1924 dans une tourbière du Västerbotten, est daté d'environ 3200 avant notre ère."
+      },
+      "lecture": {
+        "en": {
+          "titre": "France's last minehunters get anti-drone missiles",
+          "texte": "The French Navy is upgrading the air defence of its last Tripartite minehunters. These small ships were designed in the 1980s to find and destroy sea mines, not to fight. Today, however, cheap drones can easily reach them, and until now they had to rely on a La Fayette frigate to protect them.\nThe solution is called DESIR, a version of the Mistral missile adapted by MBDA to shoot down drones. The minehunter Capricorne, based in Toulon, has already carried out a successful first firing.\nThe fleet is shrinking fast: the Andromède was withdrawn from service on 19 November after more than forty years. In the long term, the Navy plans to replace these crewed ships with underwater and surface drones under the SLAM-F programme, with a first operational capability expected in spring 2027.",
+          "vocab": [
+            {
+              "cible": "to upgrade",
+              "fr": "moderniser, améliorer",
+              "ex": "The French Navy is upgrading the air defence of its last Tripartite minehunters."
+            },
+            {
+              "cible": "to rely on",
+              "fr": "dépendre de, compter sur",
+              "ex": "they had to rely on a La Fayette frigate to protect them."
+            },
+            {
+              "cible": "to shoot down",
+              "fr": "abattre",
+              "ex": "a version of the Mistral missile adapted by MBDA to shoot down drones."
+            },
+            {
+              "cible": "to carry out",
+              "fr": "effectuer, réaliser",
+              "ex": "has already carried out a successful first firing."
+            },
+            {
+              "cible": "to shrink",
+              "fr": "rétrécir, diminuer",
+              "ex": "The fleet is shrinking fast."
+            },
+            {
+              "cible": "withdrawn from service",
+              "fr": "retiré du service",
+              "ex": "the Andromède was withdrawn from service on 19 November"
+            },
+            {
+              "cible": "in the long term",
+              "fr": "à long terme",
+              "ex": "In the long term, the Navy plans to replace these crewed ships"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Who protected the minehunters before the new missile?",
+              "r": "A La Fayette frigate."
+            },
+            {
+              "q": "What will replace the minehunters in the future?",
+              "r": "Underwater and surface drones under the SLAM-F programme."
+            }
+          ],
+          "src": "Opex360",
+          "url": "https://www.opex360.com/2026/12/10/la-marine-nationale-renforce-la-protection-de-ses-derniers-chasseurs-de-mines-tripartite-contre-les-drones/"
+        }
+      }
+    },
     {
       "id": "2026-12-10-18",
       "label": "Point de 18h",
@@ -1916,55 +2018,6 @@
       "culture": {
         "sujet": "La ville bâtie en vingt jours au bout du monde",
         "texte": "Au bord du Syr-Daria, au Tadjikistan, la ville de Khodjent a été fondée par Alexandre le Grand qui n'aurait mis que vingt jours à en élever les remparts. En 329 av. J.-C., le conquérant macédonien atteint l'Iaxarte, nom antique du fleuve, qu'il considère comme la limite nord de l'empire perse. Il y fonde Alexandrie Eschatè, « Alexandrie-la-plus-lointaine », pour verrouiller la frontière face aux nomades scythes. L'historien Arrien rapporte que l'enceinte fut achevée en vingt jours et peuplée de mercenaires grecs, de vétérans et d'habitants des environs. La cité, devenue Khodjent, porta le nom de Léninabad de 1936 à 1991 et reste l'une des plus anciennes villes d'Asie centrale."
-      }
-    },
-    {
-      "id": "2026-10-28-18",
-      "label": "Point de 18h",
-      "date": "2026-10-28",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-10-28T17:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Le drone de combat du Rafale F5 pourrait ne pas être français",
-            "resume": "Selon Zone Militaire, le drone furtif censé accompagner le Rafale F5 pourrait finalement venir de l'étranger (article du 27 octobre).",
-            "details": "Ce programme avait été lancé en octobre 2024 au titre de la LPM 2024-2030. L'hypothèse d'une solution non française interroge sur la souveraineté industrielle et le calendrier du futur standard F5 du Rafale.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/10/27/le-drone-de-combat-qui-accompagnera-le-rafale-f5-ne-sera-peut-etre-pas-de-conception-francaise/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Commerces saccagés : jusqu'à 10 000 € d'aide directe annoncés",
-            "resume": "Le gouvernement a annoncé ce mercredi 28 octobre une aide directe pouvant atteindre 10 000 € pour les commerces endommagés par les violences.",
-            "details": "Selon Boursorama, le ministre du Commerce Serge Papin vise les entreprises de moins de 50 salariés et de moins de 10 millions d'euros de chiffre d'affaires. Un décret publié au Journal officiel crée le dispositif. Environ 3 000 commerces ont été touchés, d'après les premières estimations du gouvernement.",
-            "src": "Boursorama",
-            "url": "https://www.boursorama.com/actualite-economique/actualites/commerces-endommages-par-les-violences-le-gouvernement-annonce-une-aide-directe-pouvant-aller-jusqu-a-10-000-euros-ded54c7884abbd618b6215da2c1c71cc",
-            "une": true
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Strasbourg : fuite de gaz importante, des passants évacués",
-            "resume": "Une fuite de gaz rue de la Vignette a mobilisé les pompiers ce mercredi 28 octobre vers 10h45.",
-            "details": "Un périmètre de sécurité a été installé dans ce secteur du centre-ville et les passants ont été évacués par précaution.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/fuite-de-gaz-au-centre-ville-de-strasbourg-les-pompiers-evacuent-des-riverains-3440427.html"
-          },
-          {
-            "titre": "Incendie de Gandrange : l'État écarte tout risque de contamination",
-            "resume": "La préfecture de la Moselle a jugé le 27 octobre que le risque de contamination est écarté, trois mois après l'incendie du site de traitement de déchets.",
-            "details": "L'incendie, spectaculaire, avait touché un site de retraitement de déchets à Gandrange. Le communiqué de la préfecture clôt la question sanitaire et environnementale à ce stade.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/les-risques-de-contamination-ecartes-par-l-etat-trois-mois-apres-le-spectaculaire-incendie-de-ce-site-de-retraitements-des-dechets-3440247.html"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Les plus vieilles recettes du monde, gravées vers 1750 av. J.-C.",
-        "texte": "Le plus ancien livre de cuisine connu tient en trois tablettes d'argile babyloniennes. Datées d'environ 1750 av. J.-C., elles sont conservées à l'université Yale (collection YBC) et regroupent environ 35 recettes en akkadien. Elles décrivent surtout des bouillons et des ragoûts d'agneau, de gibier ou d'oiseaux, parfumés avec des alliacées comme le poireau, l'ail et l'oignon. Le texte, très elliptique, ne donne ni quantités ni temps de cuisson : il s'adressait à des cuisiniers de palais déjà expérimentés. L'assyriologue Jean Bottéro l'a traduit et commenté dans « Textes culinaires mésopotamiens » (1995)."
       }
     }
   ]
