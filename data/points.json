@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-11T03:33:16Z",
+  "updatedAt": "2026-12-11T09:32:46Z",
   "points": [
+    {
+      "id": "2026-12-11-12",
+      "label": "Point de 12h",
+      "date": "2026-12-11",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-11T11:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "titre": "Budget 2027 : Lecornu s'apprête à dégainer un nouveau 49.3",
+            "resume": "Après l'échec de la commission mixte paritaire mercredi, le budget de l'État revient ce vendredi 11 décembre à l'Assemblée, où le Premier ministre doit engager sa responsabilité dans l'après-midi.",
+            "details": "Faute de majorité, Sébastien Lecornu ne laissera pas les députés débattre du texte en nouvelle lecture. Les motions de censure déposées en réponse devraient être examinées lundi. Le gouvernement vise une adoption définitive les 18 ou 19 décembre, encore par 49.3, après un dernier passage au Sénat.",
+            "src": "LCP",
+            "url": "https://lcp.fr/actualites/budget-2027-vers-un-nouveau-493-apres-l-echec-des-negociations-entre-deputes-et",
+            "une": true
+          },
+          {
+            "titre": "Fonction publique : rendez-vous salarial décisif avec les syndicats",
+            "resume": "Le gouvernement reçoit ce vendredi 11 décembre les huit organisations syndicales de la fonction publique pour une nouvelle réunion sur les rémunérations.",
+            "details": "Les syndicats réclament le dégel et la revalorisation du point d'indice ainsi qu'une refonte des grilles, après la journée de grève du 1er décembre. Ils reprochent à l'exécutif de ne pas avoir fourni les chiffres promis lors de la réunion du 13 novembre. Le rendez-vous intervient au lendemain de la clôture des élections professionnelles, et à quelques jours de l'adoption du budget 2027 qui doit financer d'éventuelles mesures.",
+            "src": "Le Mag Finances",
+            "url": "https://www.lemagfinances.fr/greve-1er-decembre-2026-salaires-agents-publics/"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Game Awards : BioShock 4, The Witcher 4 et Ace Attorney volent la vedette",
+            "resume": "Au-delà du sacre de GTA VI, la cérémonie des Game Awards, achevée dans la nuit, a enchaîné les révélations de grosses licences.",
+            "details": "GTA VI repart avec huit trophées dont celui de jeu de l'année. Côté annonces, BioShock 4, un jeu Le Seigneur des anneaux centré sur Legolas et une nouvelle bande-annonce de The Witcher 4 ont été montrés, avant un « one more thing » final de Capcom : Ace Attorney: Next Chapter, retour de sa série d'avocats. Big Walk, du studio House House, a été sacré meilleur jeu multijoueur.",
+            "src": "Tom's Guide",
+            "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "La fillette de six ans envoyée apprendre l'Occident",
+        "texte": "En décembre 1871, le Japon envoie une fillette de six ans, Tsuda Umeko, de l'autre côté du Pacifique pour y grandir à l'américaine. Elle fait partie de la mission Iwakura, une ambassade de près de cinquante dignitaires et d'une soixantaine d'étudiants partie de Yokohama le 23 décembre 1871 pour étudier les États-Unis et l'Europe. Parmi eux, cinq filles seulement, choisies pour devenir les futures éducatrices d'un Japon en pleine ère Meiji. Hébergée à Washington, Umeko n'en revient qu'en 1882, ayant presque oublié le japonais. Elle repart étudier la biologie au Bryn Mawr College, puis fonde en 1900 à Tokyo une école d'anglais pour femmes, devenue l'université Tsuda. Depuis juillet 2024, son portrait orne le nouveau billet de 5 000 yens."
+      }
+    },
     {
       "id": "2026-12-11-06",
       "label": "Point de 6h",
@@ -1944,80 +1984,6 @@
       "culture": {
         "sujet": "La courbe danoise qui a sauvé une place de Stockholm",
         "texte": "En 1959, les urbanistes de Stockholm butaient sur un casse-tête géométrique : faire tenir un rond-point dans le rectangle de Sergels torg sans gaspiller d'espace ni bloquer la circulation. Ni le cercle ni l'ellipse ne convenaient : le premier laissait trop de vide, la seconde créait des virages trop serrés aux extrémités. Le poète et mathématicien danois Piet Hein (1905-1996) proposa une « superellipse », la courbe d'équation |x/a|^n + |y/b|^n = 1, avec un exposant n = 2,5 et un rapport de 6 à 5 entre les axes. Ce type de courbe avait été étudié dès 1818 par le Français Gabriel Lamé, mais Piet Hein en fit un objet de design : tables, plats et même un « superœuf » capable de tenir debout. La forme a depuis séduit architectes et designers bien au-delà de la Scandinavie."
-      }
-    },
-    {
-      "id": "2026-12-01-12",
-      "label": "Point de 12h",
-      "date": "2026-12-01",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-12-01T11:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "La Cour des comptes alerte sur la « surchauffe » du budget des armées",
-            "resume": "Dans un rapport relayé par l'AFP ce 1er décembre, la Cour des comptes juge que les dépenses de défense, en hausse depuis dix ans, montrent des signes de surchauffe.",
-            "details": "Les factures reportées d'une année sur l'autre (report de charges) atteignaient 8,1 milliards d'euros fin 2025, soit 22 % des crédits hors masse salariale. Les engagements restant à payer s'élèvent à 117,4 milliards, et plus de 70 % des crédits ouverts en 2026 servent à honorer des commandes passées. Le ministre s'est engagé à ramener le report à 13 % d'ici la fin de la LPM.",
-            "src": "AFP / Marine & Océans",
-            "url": "https://marine-oceans.com/actualites/la-cour-des-comptes-sinquiete-dune-surchauffe-des-depenses-de-defense/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Fonctionnaires en grève, le privé invité à rejoindre les cortèges",
-            "resume": "Les huit syndicats de la fonction publique appellent ce mardi 1er décembre à une journée nationale de grève et de manifestations sur les salaires et le point d'indice.",
-            "details": "CGT, FO, CFDT, Unsa, FSU, Solidaires, CFE-CGC et FA-FP veulent arracher des engagements financiers à Matignon avant la fin du débat budgétaire ; CGT, CFDT et Unsa invitent aussi les salariés du privé. Écoles, cantines et crèches peuvent être perturbées, mais aucun préavis national n'a été déposé à la SNCF, à la RATP ou dans l'aérien. Les syndicats doivent être reçus le 11 décembre, alors que les élections professionnelles se tiennent du 3 au 10 décembre.",
-            "src": "Ouest-France",
-            "url": "https://www.ouest-france.fr/economie/greve/greve-du-1er-decembre-fonctionnaires-rassemblements-etudiants-transports-a-quoi-faut-il-sattendre-ce-mardi-845cda00-eca0-11f1-8e4e-f44a9b15a834",
-            "une": true
-          },
-          {
-            "titre": "Le Smic gagne 1,6 % dès aujourd'hui, un mois avant l'heure",
-            "resume": "La revalorisation du salaire minimum fixée par décret du 25 novembre entre en vigueur ce 1er décembre.",
-            "details": "Le Smic horaire brut passe de 12,31 à 12,51 euros, soit 1 897,35 euros bruts mensuels pour 35 heures et environ 1 502 euros nets, 24 euros de plus qu'avant. Annoncée lors de la conférence sociale du 9 novembre, la hausse avance la revalorisation prévue au 1er janvier 2027 ; aucune autre augmentation n'est annoncée à cette date.",
-            "src": "Code du travail numérique",
-            "url": "https://code.travail.gouv.fr/actualite/smic-une-augmentation-au-1er-decembre-2026-quelles-consequences-sur-les-salaires"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Deux légionnaires noyés en 2017 : le loueur de canoës enfin jugé",
-            "resume": "Le tribunal correctionnel de Reims juge ce mardi l'exploitant de la base de canoës impliquée dans la mort de deux légionnaires du 2e REI près d'Épernay.",
-            "details": "Le 19 mai 2017, une vingtaine de militaires du régiment nîmois descendaient la Marne entre Damery et Cumières lors d'une activité de cohésion ; deux d'entre eux ont été emportés par les rouleaux du barrage de Cumières. Un premier procès avait été annulé fin 2017 et renvoyé à l'instruction. Le prévenu, 40 ans, est seul à répondre des faits ; des panneaux signalaient l'interdiction de naviguer en aval du barrage.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/marne/noyade-mortelle-de-deux-legionnaires-dans-la-marne-plus-de-neuf-ans-apres-le-drame-le-loueur-de-canoes-enfin-juge-3458345.html"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Salagou : l'Hérault simule la rupture de son barrage ce matin",
-            "resume": "La préfecture de l'Hérault et le Département mènent ce 1er décembre, de 7h à 13h, un exercice simulant la rupture du barrage du Salagou.",
-            "details": "Le scénario fictif imagine un épisode méditerranéen exceptionnel puis le blocage des vannes : la vague atteindrait 18 mètres au pied de l'ouvrage et environ 5 mètres sur le littoral, vers Agde, en trois heures. Sirènes et messages FR-Alert sont testés, sans aucune évacuation. Les autorités rappellent que le risque réel est « extrêmement faible ».",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/un-risque-extremement-faible-mais-pas-inexistant-les-autorites-vont-tester-un-scenario-catastrophe-sur-ce-barrage-3458306.html"
-          },
-          {
-            "titre": "Saint-Alban : la maison d'une adjointe au maire visée par des tirs",
-            "resume": "Le domicile d'une adjointe de Saint-Alban, au nord de Toulouse, a été touché par plusieurs tirs dans la nuit du 28 au 29 novembre.",
-            "details": "Des impacts ont été relevés sur les murs et le portail ; l'élue n'est pas blessée. Le maire, Yoan Cabanne, juge « prématuré » de lier les faits à son mandat municipal. La gendarmerie enquête, sans suspect ni mobile identifiés à ce stade.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/tirs-contre-le-domicile-d-une-elue-pres-de-toulouse-il-serait-premature-de-tirer-des-conclusions-previent-le-maire-3458762.html"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Quantic Dream taille dans les équipes de Star Wars Eclipse",
-            "resume": "Le studio parisien a remercié plusieurs développeurs de Star Wars Eclipse, dont son superviseur des effets visuels, parti ce 1er décembre.",
-            "details": "Testeurs QA et profils visuels seniors sont touchés ; Quantic Dream parle de « réorganisation interne » et assure que le développement se poursuit. Le syndicat STJV évoquait jusqu'à 115 suppressions de postes après l'arrêt de Spellcasters Chronicles, qui avait déclenché une grève ; le nombre exact de départs n'est pas confirmé.",
-            "src": "JVFrance",
-            "url": "https://www.jvfrance.com/quantic-dream-restructure-ses-equipes-lavenir-de-star-wars-eclipse-toujours-questionne-286455/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "La ville bâtie en vingt jours au bout du monde",
-        "texte": "Au bord du Syr-Daria, au Tadjikistan, la ville de Khodjent a été fondée par Alexandre le Grand qui n'aurait mis que vingt jours à en élever les remparts. En 329 av. J.-C., le conquérant macédonien atteint l'Iaxarte, nom antique du fleuve, qu'il considère comme la limite nord de l'empire perse. Il y fonde Alexandrie Eschatè, « Alexandrie-la-plus-lointaine », pour verrouiller la frontière face aux nomades scythes. L'historien Arrien rapporte que l'enceinte fut achevée en vingt jours et peuplée de mercenaires grecs, de vétérans et d'habitants des environs. La cité, devenue Khodjent, porta le nom de Léninabad de 1936 à 1991 et reste l'une des plus anciennes villes d'Asie centrale."
       }
     }
   ]
