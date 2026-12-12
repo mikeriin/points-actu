@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-12T09:32:53Z",
+  "updatedAt": "2026-12-12T15:32:49Z",
   "points": [
+    {
+      "id": "2026-12-12-18",
+      "label": "Point de 18h",
+      "date": "2026-12-12",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-12T17:00:00Z",
+      "sections": {
+        "occitanie": [
+          {
+            "une": true,
+            "titre": "Mort de Valentin à Nîmes : la préfecture interdit le rassemblement de dimanche",
+            "resume": "La préfecture du Gard a interdit un rassemblement non déclaré prévu dimanche 13 décembre à 15h sur l'esplanade Charles-de-Gaulle, à Nîmes, en mémoire de Valentin Rey.",
+            "details": "Cet employé municipal de 22 ans a été tué de plusieurs coups de couteau dans la nuit du 5 au 6 décembre en centre-ville. Les appels à manifester, relayés sur les réseaux sociaux notamment par des comptes d'extrême droite, n'avaient fait l'objet d'aucune déclaration. La préfète invoque aussi le risque de troubles à l'ordre public près du marché de Noël, très fréquenté. Un hommage officiel avec une marche avait déjà eu lieu vendredi à Langlade, son village.",
+            "src": "ICI Gard",
+            "url": "https://www.ici.fr/occitanie/gard-30/nimes/mort-de-valentin-un-rassemblement-prevu-mais-non-declare-est-interdit-par-la-prefecture-du-gard-8859317"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Nüshu, l'écriture que seules les femmes savaient lire",
+        "texte": "Dans le comté de Jiangyong, au sud du Hunan, des paysannes chinoises ont utilisé pendant des siècles une écriture secrète que les hommes ne savaient pas lire : le nüshu, littéralement « écriture des femmes ». Tenues à l'écart de l'apprentissage des caractères chinois, elles notaient le dialecte local avec des signes phonétiques fins et penchés, en forme de losanges, brodés sur des éventails ou des mouchoirs. On s'en servait notamment pour les « livres du troisième jour », des cahiers de chants offerts à une amie trois jours après son mariage, quand elle quittait son village. Le monde universitaire ne s'y intéresse qu'au début des années 1980, alors que les dernières lectrices vieillissent. Yang Huanyi, considérée comme la dernière à l'avoir apprise de manière traditionnelle, meurt en septembre 2004. En juin 2017, la version 10.0 d'Unicode intègre 396 caractères nüshu, ce qui permet désormais de l'écrire sur n'importe quel ordinateur."
+      }
+    },
     {
       "id": "2026-12-12-12",
       "label": "Point de 12h",
@@ -1928,46 +1952,6 @@
           "src": "The Verge / PC Gamer",
           "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
         }
-      }
-    },
-    {
-      "id": "2026-12-02-18",
-      "label": "Point de 18h",
-      "date": "2026-12-02",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-12-02T17:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Mission Volia en Ukraine : Gérard Araud réclame un débat au Parlement",
-            "resume": "Le 2 décembre, l'ancien ambassadeur Gérard Araud a soutenu la mission militaire française en Ukraine tout en demandant qu'elle soit débattue au Parlement.",
-            "details": "La mission « Volia », révélée par RFI le 16 novembre, serait active depuis au moins l'été 2026, dans le prolongement du détachement Gerfaut stationné en Pologne. L'article 35 de la Constitution impose d'informer le Parlement dans les trois jours suivant un engagement à l'étranger, et de lui faire autoriser toute prolongation au-delà de quatre mois. Le 18 novembre, devant le Sénat, Catherine Vautrin avait parlé de « quelques effectifs » chargés de formation et de maintenance de matériels français.",
-            "src": "Armees.com",
-            "url": "https://armees.com/ukraine-mission-militaire-france-debat-parlement-article-35-araud/"
-          },
-          {
-            "titre": "Nouveau commandant pour les forces armées du sud de l'océan Indien",
-            "resume": "Le Conseil des ministres du 2 décembre a nommé Jean Laurentin commandant supérieur des forces armées dans la zone sud de l'océan Indien (FAZSOI) à compter du 1er janvier 2027.",
-            "details": "Basées à La Réunion et à Mayotte, les FAZSOI forment l'un des dispositifs de souveraineté de la France dans l'océan Indien. Le même Conseil a nommé Charles-Antoine Thomas à la tête de la région de gendarmerie d'Île-de-France, avec effet à la même date.",
-            "src": "Élysée",
-            "url": "https://www.elysee.fr/emmanuel-macron/2026/12/02/compte-rendu-du-conseil-des-ministres-du-2-decembre-2026"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Budget 2027 : le gouvernement s'autorise le 49.3 et accepte le risque de censure",
-            "une": true,
-            "resume": "Mercredi 2 décembre, le Conseil des ministres a délibéré sur un éventuel recours au 49.3 pour faire adopter le budget 2027, sans trancher définitivement.",
-            "details": "Selon le porte-parole Mathieu Lefèvre, la délibération ne préjuge pas du choix final : « tous les outils sont sur la table » et le gouvernement cherche encore un compromis lors des consultations prévues cette semaine. Sébastien Lecornu se dit prêt à engager sa responsabilité sur les budgets de l'État et de la Sécurité sociale, et garde les ordonnances comme ultime recours. Le PS dit attendre les propositions du gouvernement avant de se prononcer sur une éventuelle censure.",
-            "src": "Franceinfo",
-            "url": "https://www.franceinfo.fr/economie/budget/le-conseil-des-ministres-ouvre-la-porte-a-une-possible-utilisation-de-l-article-49-3-de-la-constitution-pour-faire-adopter-le-budget-2027_8310888.html"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le « fardeau de Maui », calendrier de pierre des Tonga",
-        "texte": "Sur l'île de Tongatapu se dresse une porte de corail de plus de 5 mètres de haut que les Tongiens attribuaient à un demi-dieu. Le Ha'amonga 'a Maui (« le fardeau de Maui ») est un trilithe : deux piliers de calcaire corallien coiffés d'un linteau d'environ 5,8 mètres, chaque bloc étant estimé à plusieurs dizaines de tonnes. Il a été érigé vers le début du XIIIe siècle sur ordre du 11e Tu'i Tonga, Tu'itātui, souverain d'un empire maritime qui rayonnait jusqu'à Samoa et Fidji. En 1967, le roi Taufa'ahau Tupou IV a affirmé que des entailles gravées sur le linteau s'alignaient sur le lever du soleil aux solstices, faisant du monument un possible calendrier saisonnier. Cette lecture reste débattue, mais elle a fait de ce portail l'un des sites les plus célèbres du Pacifique."
       }
     }
   ]
