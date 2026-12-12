@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-12T03:33:21Z",
+  "updatedAt": "2026-12-12T09:32:53Z",
   "points": [
+    {
+      "id": "2026-12-12-12",
+      "label": "Point de 12h",
+      "date": "2026-12-12",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-12T11:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Paris et Kinshasa dépoussièrent leur accord militaire de 1974",
+            "resume": "La ministre des Armées Catherine Vautrin et son homologue congolais Guy Kabombo Muadiamvita ont signé à l'hôtel de Brienne un accord de coopération et sur le statut des forces, annonce la presse congolaise ce samedi 12 décembre.",
+            "details": "Le texte remplace l'accord technique de 1974, socle historique de la coopération militaire franco-congolaise. Les deux ministres en avaient engagé la modernisation lors d'une rencontre à Paris en avril 2026, Kinshasa réclamant un partenariat axé sur la professionnalisation de ses forces armées. Un accord sur le statut des forces fixe le cadre juridique des militaires déployés ou en formation dans l'autre pays.",
+            "src": "actualite.cd",
+            "url": "https://actualite.cd/2026/12/12/rdc-france-kinshasa-et-paris-actualisent-leur-accord-de-cooperation-militaire-de-1974",
+            "une": true
+          }
+        ],
+        "france": [
+          {
+            "titre": "Budget de l'État : la censure se jouera lundi à l'Assemblée",
+            "resume": "Après le 49.3 de Sébastien Lecornu sur la partie recettes du budget de l'État, les motions de censure doivent être déposées avant ce samedi 16h30 et seront examinées lundi 14 décembre.",
+            "details": "Une motion doit réunir 288 voix pour faire tomber le gouvernement ; vendredi, celles de la gauche sur le budget de la Sécu n'en ont obtenu que 125 et 172. Le RN, arbitre du scrutin, souffle le chaud et le froid : Jean-Philippe Tanguy ne voit « pas de raison de censurer » tout en gardant l'option « sur la table ». L'exécutif vise une adoption définitive des textes budgétaires les 18 ou 19 décembre.",
+            "src": "France Info",
+            "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-partie-recettes-du-projet-de-loi-de-finances-la-gauche-depose-deux-motions-de-censure-en-reaction_8325534.html"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le foie de chien qui empoisonna l'Antarctique",
+        "texte": "En janvier 1913, l'explorateur suisse Xavier Mertz est peut-être mort en Antarctique pour avoir trop bien mangé : le foie de ses chiens de traîneau. Le 14 décembre 1912, son compagnon Belgrave Ninnis avait disparu dans une crevasse avec l'attelage qui portait l'essentiel des vivres de l'expédition australasienne de Douglas Mawson. Pour survivre sur les quelque 500 km du retour, Mawson et Mertz abattirent un à un les chiens restants, sans rien gaspiller, foies compris. Or le foie de husky est si riche en vitamine A qu'une petite portion suffit à provoquer une intoxication : perte de peau, chute des cheveux, délire. Mertz mourut le 8 janvier 1913 ; l'hypothèse de l'hypervitaminose A fut avancée en 1969 dans le Medical Journal of Australia. Mawson, rescapé, atteignit seul sa base de Cap Denison le 8 février, quelques heures après le départ du navire Aurora, et dut y passer un deuxième hiver."
+      }
+    },
     {
       "id": "2026-12-12-06",
       "label": "Point de 6h",
@@ -1935,39 +1968,6 @@
       "culture": {
         "sujet": "Le « fardeau de Maui », calendrier de pierre des Tonga",
         "texte": "Sur l'île de Tongatapu se dresse une porte de corail de plus de 5 mètres de haut que les Tongiens attribuaient à un demi-dieu. Le Ha'amonga 'a Maui (« le fardeau de Maui ») est un trilithe : deux piliers de calcaire corallien coiffés d'un linteau d'environ 5,8 mètres, chaque bloc étant estimé à plusieurs dizaines de tonnes. Il a été érigé vers le début du XIIIe siècle sur ordre du 11e Tu'i Tonga, Tu'itātui, souverain d'un empire maritime qui rayonnait jusqu'à Samoa et Fidji. En 1967, le roi Taufa'ahau Tupou IV a affirmé que des entailles gravées sur le linteau s'alignaient sur le lever du soleil aux solstices, faisant du monument un possible calendrier saisonnier. Cette lecture reste débattue, mais elle a fait de ce portail l'un des sites les plus célèbres du Pacifique."
-      }
-    },
-    {
-      "id": "2026-12-02-12",
-      "label": "Point de 12h",
-      "date": "2026-12-02",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-12-02T11:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "une": true,
-            "titre": "Budget 2027 : le 49.3 posé sur la table du Conseil des ministres",
-            "resume": "Sébastien Lecornu a annoncé qu'il évoquerait ce mercredi matin, en Conseil des ministres, l'engagement de la responsabilité du gouvernement sur les budgets de l'État et de la Sécurité sociale.",
-            "details": "Le Premier ministre veut des textes adoptés « avant Noël », avec un déficit visé à 5 % du PIB en 2027. Il prévient que la croissance n'atteindra pas 1 % l'an prochain, ce qui pourrait imposer plus que les 43 milliards d'économies prévus. Le Conseil d'État a été saisi d'une loi spéciale en solution de secours ; un 49.3 suivi d'une censure ferait tomber le gouvernement.",
-            "src": "CNews",
-            "url": "https://www.cnews.fr/france/2026-12-02/jevoquerai-ce-mercredi-matin-la-perspective-dengager-la-responsabilite-du"
-          }
-        ],
-        "defense": [
-          {
-            "titre": "Scorpion : 245 blindés livrés en 2026, cadence en baisse en 2027",
-            "resume": "Selon les documents budgétaires, le ministère des Armées prévoit de livrer 245 véhicules du programme Scorpion à l'armée de Terre en 2026, puis 215 en 2027.",
-            "details": "Le bassin de Roanne, qui assemble une partie de ces blindés, vit au rythme des commandes de l'État. Le Parlement a porté les crédits de paiement de la mission Défense à 63,3 milliards d'euros en 2027, contre 57,1 milliards en 2026. La baisse des livraisons reflète l'arbitrage entre véhicules, munitions et nouveaux programmes.",
-            "src": "L'Essentiel de l'Éco",
-            "url": "https://lessentieldeleco.fr/9616-roanne-la-ville-des-blindes-suspendue-au-rythme-des-commandes-de-letat"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le joik qui a chanté contre un barrage",
-        "texte": "En 1980, la Norvège a envoyé à l'Eurovision un chant traditionnel sami, le joik, en pleine bataille politique autour d'un barrage. La chanson « Sámiid ædnan » (« La terre des Samis »), interprétée par Sverre Kjelsberg et le joikeur Mattis Hætta, faisait écho aux protestations contre le projet hydroélectrique d'Alta, en Laponie norvégienne. Quelques mois plus tôt, à l'automne 1979, des militants samis avaient mené une grève de la faim devant le Parlement d'Oslo. À La Haye, la chanson n'a fini que 16e, mais elle a fait entendre pour la première fois le joik à des millions de téléspectateurs européens. Longtemps décrié par les missionnaires luthériens comme une pratique païenne, ce chant improvisé « joike » une personne ou un lieu plutôt qu'il ne parle d'eux. Le barrage d'Alta a finalement été construit et mis en service en 1987, mais l'affaire a conduit à la création du Parlement sami de Norvège en 1989."
       }
     }
   ]
