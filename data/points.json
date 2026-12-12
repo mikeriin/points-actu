@@ -1,6 +1,101 @@
 {
-  "updatedAt": "2026-12-11T15:32:51Z",
+  "updatedAt": "2026-12-12T03:33:21Z",
   "points": [
+    {
+      "id": "2026-12-12-06",
+      "label": "Point de 6h",
+      "date": "2026-12-12",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-12T05:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "titre": "Budget de l'État : troisième 49.3 en une journée pour Lecornu",
+            "resume": "Vendredi 11 décembre après-midi, Sébastien Lecornu a engagé la responsabilité du gouvernement sur la partie recettes du budget de l'État 2027, après deux 49.3 sur le budget de la Sécurité sociale.",
+            "details": "Le texte revenait à l'Assemblée en nouvelle lecture après l'échec de la commission mixte paritaire. Le PS annonce une motion de censure, s'ajoutant à celles de LFI et des Écologistes, examinées en début de semaine prochaine. Sans les voix du RN, qui a refusé de censurer le matin même, elles ont peu de chances d'aboutir ; le Premier ministre juge que le risque de « crise financière » s'éloigne.",
+            "src": "France 24",
+            "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression",
+            "une": true
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Sortie de l'Alsace du Grand Est : Bierry dézingue le rapport de l'État",
+            "resume": "Le président de la Collectivité européenne d'Alsace, Frédéric Bierry, a répliqué vendredi 11 décembre au rapport des inspections générales défavorable à une sortie de l'Alsace de la région Grand Est.",
+            "details": "Il juge la méthode « pas sérieuse » et promet : « nous n'allons pas nous taire ». Le rapport chiffre le surcoût à au moins 200 millions d'euros et estime qu'un Grand Est sans l'Alsace perdrait près de 35 % de sa population et 39 % de sa richesse produite. Des élus alsaciens dénoncent un document « à charge », bâti sur les seules données de la Région ; l'Assemblée avait adopté la proposition de loi en première lecture en avril (131 voix contre 100).",
+            "src": "ICI Alsace",
+            "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-alsace/l-etat-n-a-t-il-pas-honte-frederic-bierry-repond-a-l-etude-d-impact-d-une-sortie-de-l-alsace-du-grand-est-4101085"
+          },
+          {
+            "titre": "Strasbourg se souvient de l'attentat du marché de Noël, huit ans après",
+            "resume": "Plusieurs cérémonies ont eu lieu vendredi 11 décembre à Strasbourg pour le huitième anniversaire de l'attaque du 11 décembre 2018.",
+            "details": "L'attentat, perpétré près du marché de Noël, avait fait cinq morts. Huit ans plus tard, de nombreuses victimes sont toujours engagées dans des procédures pour obtenir reconnaissance et indemnisation.",
+            "src": "France 3 Grand Est",
+            "url": "https://france3-regions.franceinfo.fr/grand-est/alsace"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le roman en vers qui prédit l'avenir",
+        "texte": "Au Vietnam, on ouvre encore un poème de 3 254 vers au hasard pour savoir si l'on doit se marier ou partir en voyage. Ce poème, c'est Truyện Kiều (« Le Conte de Kiều »), écrit au début du XIXe siècle par le mandarin Nguyễn Du (1766-1820). Il est composé en lục bát, un mètre populaire qui alterne vers de six et de huit syllabes, et rédigé en chữ Nôm, l'écriture démotique vietnamienne dérivée des caractères chinois. L'intrigue reprend un roman chinois du XVIIe siècle : une jeune femme se vend pour sauver son père et traverse quinze ans de malheurs. Cette pratique divinatoire, le « bói Kiều », consiste à interpréter le vers sur lequel tombe le doigt, comme on le faisait en Europe avec Virgile."
+      },
+      "lecture": {
+        "en": {
+          "titre": "France's prime minister survives by skipping the vote",
+          "texte": "On Friday, French Prime Minister Sébastien Lecornu used a special constitutional tool, known as Article 49.3, three times in a single day. This article allows the government to pass a budget text without a vote in the National Assembly, unless MPs bring down the government with a motion of censure.\nIn the morning, two left-wing motions against the social security budget failed. They needed 288 votes but received only 125 and 172, because the far-right National Rally refused to support them. Lecornu then immediately triggered a new 49.3 on the social security budget, and later on the revenue part of the state budget for 2027.\nThe Socialists say they will file another motion, which MPs should debate early next week. However, without the National Rally, it is unlikely to succeed. The prime minister now believes that the risk of a financial crisis is fading, but the final budget still has to be adopted before the end of December.",
+          "vocab": [
+            {
+              "cible": "to bring down",
+              "fr": "faire tomber, renverser",
+              "ex": "unless MPs bring down the government with a motion of censure"
+            },
+            {
+              "cible": "to trigger",
+              "fr": "déclencher",
+              "ex": "Lecornu then immediately triggered a new 49.3"
+            },
+            {
+              "cible": "revenue",
+              "fr": "recettes",
+              "ex": "later on the revenue part of the state budget for 2027"
+            },
+            {
+              "cible": "to file",
+              "fr": "déposer (un texte officiel)",
+              "ex": "The Socialists say they will file another motion"
+            },
+            {
+              "cible": "to succeed",
+              "fr": "réussir, aboutir",
+              "ex": "it is unlikely to succeed"
+            },
+            {
+              "cible": "to fade",
+              "fr": "s'estomper, s'éloigner",
+              "ex": "the risk of a financial crisis is fading"
+            },
+            {
+              "cible": "to be adopted",
+              "fr": "être adopté",
+              "ex": "the final budget still has to be adopted before the end of December"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why did the two left-wing motions fail on Friday morning?",
+              "r": "Because the National Rally refused to vote for them, so they got far fewer than 288 votes."
+            },
+            {
+              "q": "What does Article 49.3 allow the government to do?",
+              "r": "Pass a budget text without a vote, unless a motion of censure brings it down."
+            }
+          ],
+          "src": "France 24",
+          "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression"
+        }
+      }
+    },
     {
       "id": "2026-12-11-18",
       "label": "Point de 18h",
@@ -1873,110 +1968,6 @@
       "culture": {
         "sujet": "Le joik qui a chanté contre un barrage",
         "texte": "En 1980, la Norvège a envoyé à l'Eurovision un chant traditionnel sami, le joik, en pleine bataille politique autour d'un barrage. La chanson « Sámiid ædnan » (« La terre des Samis »), interprétée par Sverre Kjelsberg et le joikeur Mattis Hætta, faisait écho aux protestations contre le projet hydroélectrique d'Alta, en Laponie norvégienne. Quelques mois plus tôt, à l'automne 1979, des militants samis avaient mené une grève de la faim devant le Parlement d'Oslo. À La Haye, la chanson n'a fini que 16e, mais elle a fait entendre pour la première fois le joik à des millions de téléspectateurs européens. Longtemps décrié par les missionnaires luthériens comme une pratique païenne, ce chant improvisé « joike » une personne ou un lieu plutôt qu'il ne parle d'eux. Le barrage d'Alta a finalement été construit et mis en service en 1987, mais l'affaire a conduit à la création du Parlement sami de Norvège en 1989."
-      }
-    },
-    {
-      "id": "2026-12-02-06",
-      "label": "Point de 6h",
-      "date": "2026-12-02",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-12-02T05:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Guépard : le troisième prototype de l'hélicoptère interarmées prend forme",
-            "resume": "Le 1er décembre, FOB a fait le point sur le programme d'hélicoptère interarmées léger (HIL), dont le troisième prototype H160M Guépard est en cours d'assemblage chez Airbus à Marignane.",
-            "details": "Ce dernier prototype doit servir aux besoins de la Marine, après les campagnes d'essais des deux premiers. Le calendrier a glissé : la première livraison à l'armée de Terre est désormais attendue d'ici environ deux ans. Le programme prévoit 169 appareils pour remplacer cinq types d'hélicoptères des trois armées.",
-            "src": "FOB",
-            "url": "https://forcesoperations.com/des-nouvelles-du-hil/"
-          },
-          {
-            "titre": "950 légionnaires du 2e REI manœuvrent dans le Gard jusqu'au 8 décembre",
-            "resume": "Le 2e régiment étranger d'infanterie de Nîmes lance ce mercredi 2 décembre un exercice en terrain libre dans le Gard rhodanien et ponctuellement le Vaucluse.",
-            "details": "Près de 950 militaires et leurs véhicules vont circuler sur plusieurs communes pendant une semaine. L'objectif affiché est la préparation à un engagement de haute intensité, priorité de l'armée de Terre. Les habitants doivent s'attendre à des convois et à une présence militaire visible.",
-            "src": "TV Sud Magazine",
-            "url": "https://tvsudmagazine.fr/2026/12/pres-de-950-militaires-deployes-dans-le-gard-rhodanien-pour-un-exercice-militaire-de-grande-ampleur-du-2-au-8-decembre/"
-          }
-        ],
-        "france": [
-          {
-            "une": true,
-            "titre": "Budget 2027 : Lecornu prêt à dégainer le 49.3 avant Noël",
-            "resume": "Dans un entretien au Figaro publié mardi soir, Sébastien Lecornu se dit prêt à engager sa responsabilité pour faire adopter les budgets de l'État et de la Sécurité sociale avant Noël.",
-            "details": "Le Premier ministre réclame 54 milliards d'euros d'économies et reconnaît que la France, entrée en récession, n'atteindra pas 1 % de croissance en 2027. Il a saisi le Conseil d'État pour préparer une loi spéciale en cas d'échec. Les négociations avec le PS, reçu lundi, doivent reprendre d'ici le début de la semaine prochaine.",
-            "src": "AFP / Boursorama",
-            "url": "https://www.boursorama.com/actualite-economique/actualites/lecornu-pret-a-engager-sa-responsabilite-pour-faire-passer-le-budget-b6e64227cc31cc7a0d10d8272ffa1172"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Microsoft proche de céder Arkane Lyon, le studio de Dishonored",
-            "resume": "Selon The Verge, le 1er décembre, Xbox est sur le point de vendre le studio lyonnais Arkane Lyon à un repreneur non nommé, qui ne serait pas Ubisoft.",
-            "details": "La vente permettrait d'achever Marvel's Blade, qui aurait dépassé son budget et glisserait à 2028, avec une sortie day one sur Game Pass. Rien n'est signé : une consultation obligatoire des représentants du personnel court jusqu'à mi-décembre. Les salariés reprochent à Microsoft 19 mois de gel des embauches, à l'origine selon eux des retards.",
-            "src": "The Verge via Gamereactor",
-            "url": "https://www.gamereactor.eu/xbox-arkane-lyon-sale-deal-blade-2028/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le teff, la céréale éthiopienne brevetée aux Pays-Bas",
-        "texte": "Pendant plus d'une décennie, la farine de la céréale nationale éthiopienne a été protégée par un brevet néerlandais. Le teff, dont le grain mesure à peine un millimètre, est cultivé dans la Corne de l'Afrique depuis des millénaires et sert à préparer l'injera, la galette fermentée qui accompagne presque tous les repas éthiopiens. Au début des années 2000, une société néerlandaise, HPFI, obtient un brevet européen sur la transformation de sa farine, ce qui bloque de fait les exportations éthiopiennes vers plusieurs pays d'Europe. L'Éthiopie, qui interdit par ailleurs l'export de teff brut depuis 2006 pour protéger ses prix intérieurs, ne peut rien faire faute de moyens juridiques. En 2018, un tribunal de La Haye annule le brevet aux Pays-Bas, jugeant le procédé dépourvu d'inventivité, puisqu'il reproduisait des savoir-faire anciens."
-      },
-      "lecture": {
-        "en": {
-          "titre": "Microsoft could sell the French studio behind Dishonored",
-          "texte": "Microsoft is reportedly close to selling Arkane Lyon, the French studio famous for the Dishonored games. According to The Verge, the buyer has not been named, but it is apparently not Ubisoft. Nothing has been signed yet.\nThe studio is currently working on Marvel's Blade, an action game based on the vampire hunter from the comics. The project has reportedly gone over budget and its release has slipped to 2028. If the deal goes through, the new owner would let the team finish the game, which could still launch on Xbox Game Pass on day one.\nUnder French law, the company must first consult the staff representatives, a process that runs until mid-December. Employees are angry: they say Microsoft froze hiring for 19 months, and that the delays caused by this decision are now being used to justify getting rid of the studio.",
-          "vocab": [
-            {
-              "cible": "reportedly",
-              "fr": "selon certaines informations",
-              "ex": "Microsoft is reportedly close to selling Arkane Lyon."
-            },
-            {
-              "cible": "to go over budget",
-              "fr": "dépasser le budget",
-              "ex": "The project has reportedly gone over budget."
-            },
-            {
-              "cible": "to slip",
-              "fr": "glisser, être repoussé",
-              "ex": "its release has slipped to 2028"
-            },
-            {
-              "cible": "to go through",
-              "fr": "aboutir, se concrétiser",
-              "ex": "If the deal goes through, the new owner would let the team finish the game."
-            },
-            {
-              "cible": "staff representatives",
-              "fr": "représentants du personnel",
-              "ex": "the company must first consult the staff representatives"
-            },
-            {
-              "cible": "to freeze hiring",
-              "fr": "geler les embauches",
-              "ex": "they say Microsoft froze hiring for 19 months"
-            },
-            {
-              "cible": "to get rid of",
-              "fr": "se débarrasser de",
-              "ex": "being used to justify getting rid of the studio"
-            }
-          ],
-          "questions": [
-            {
-              "q": "Why would the sale be good news for Marvel's Blade?",
-              "r": "The new owner would let the team finish the game."
-            },
-            {
-              "q": "What must happen before the sale can be completed?",
-              "r": "A consultation with the staff representatives, until mid-December."
-            }
-          ],
-          "src": "The Verge via Gamereactor",
-          "url": "https://www.gamereactor.eu/xbox-arkane-lyon-sale-deal-blade-2028/"
-        }
       }
     }
   ]
