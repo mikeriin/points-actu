@@ -1,6 +1,121 @@
 {
-  "updatedAt": "2026-12-12T15:32:49Z",
+  "updatedAt": "2026-12-13T03:33:12Z",
   "points": [
+    {
+      "id": "2026-12-13-06",
+      "label": "Point de 6h",
+      "date": "2026-12-13",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-13T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Tigre Mk III : premier vol réussi, mais pas en service avant 2034",
+            "resume": "Le premier prototype de l'hélicoptère d'attaque Tigre rénové a volé à Marignane, mais l'ALAT n'en disposera pas en capacité opérationnelle avant 2034, rapporte Opex360 le 12 décembre.",
+            "details": "Le vol inaugural, annoncé par Airbus Helicopters, intervient avec environ un an de retard sur le calendrier initial qui visait 2025. Trois prototypes doivent mener la campagne d'essais, notamment dans les centres de la DGA. Le standard Mk III refond le cockpit, l'avionique et l'armement (dont le futur missile de MBDA) sans toucher à la cellule ni aux moteurs, et doit permettre de travailler avec des drones.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/12/venant-deffectuer-son-premier-vol-lhelicoptere-tigre-renove-ne-sera-pas-operationnel-au-sein-de-lalat-avant-2034/"
+          }
+        ],
+        "france": [
+          {
+            "une": true,
+            "titre": "Ligne L : grève illimitée le jour du changement d'exploitant",
+            "resume": "Les cheminots de la ligne L du Transilien (Paris-Saint-Lazare) entament ce dimanche 13 décembre une grève sans date de fin, le jour où la ligne passe sous l'exploitation d'une filiale de SNCF Voyageurs.",
+            "details": "Île-de-France Mobilités a confié la ligne à SNCF Voyageurs Cœur Ouest Île-de-France, une société de droit privé créée pour l'ouverture à la concurrence ; les syndicats dénoncent des journées plus longues et des roulements dégradés. Un seul train par heure est garanti en moyenne dimanche sur la L, un sur deux sur la J. Le mouvement doit se poursuivre lundi 14 décembre et pourrait toucher aussi le RER A.",
+            "src": "CNews",
+            "url": "https://www.cnews.fr/france/2026-12-12/transilien-de-grosses-perturbations-attendues-des-ce-dimanche-premier-jour-dun"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Crypto-rapt : jusqu'à 14 ans de prison pour trois ravisseurs à Nancy",
+            "resume": "La juridiction interrégionale spécialisée de Nancy a condamné vendredi trois hommes de 22 à 27 ans à 10 et 14 ans de prison pour l'enlèvement de proches d'un influenceur.",
+            "details": "En janvier 2024, ils avaient enlevé une femme et son enfant de 11 ans à Chalon-sur-Saône, les avaient séquestrés à Dijon et réclamé un million d'euros en cryptomonnaies au beau-fils de la victime, créateur de contenus. La peine la plus lourde vise un récidiviste. Les trois condamnés ont annoncé leur intention de faire appel.",
+            "src": "ICI Lorraine",
+            "url": "https://www.ici.fr/grand-est/meurthe-et-moselle-54/nancy/nancy-condamnes-pour-enlevement-et-sequestration-trois-hommes-ciblaient-des-influenceurs-dans-toute-la-france-9259035"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Nîmes : la justice confirme l'interdiction du rassemblement pour Valentin",
+            "resume": "Le tribunal administratif a rejeté le recours contre l'interdiction, par la préfecture du Gard, du rassemblement non déclaré prévu ce dimanche à 15h à Nîmes en hommage à Valentin Rey.",
+            "details": "L'appel, relayé par des comptes d'ultradroite, visait l'esplanade Charles-de-Gaulle, près du marché de Noël ; la préfecture invoque un risque de troubles à l'ordre public. La procureure a indiqué qu'à ce stade rien ne permet d'attribuer un caractère raciste au meurtre de l'employé municipal de 22 ans, et a ouvert une enquête pour violation du secret de l'enquête après la fuite de procès-verbaux.",
+            "src": "ICI Occitanie",
+            "url": "https://www.ici.fr/occitanie/gard-30/nimes/mort-de-valentin-un-rassemblement-prevu-mais-non-declare-est-interdit-par-la-prefecture-du-gard-8859317"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "007 First Light franchit les 5 millions de ventes",
+            "resume": "IO Interactive et Amazon MGM Studios ont annoncé le 11 décembre que 007 First Light a dépassé 5 millions d'exemplaires vendus depuis sa sortie en mai.",
+            "details": "Le jeu, déjà le plus rapide à se vendre de l'histoire du studio danois (1,5 million en 24 heures), était à 4 millions en août. IO Interactive annonce aussi un DLC gratuit et une première « mission 00 » pour février 2027. La version Switch 2 est attendue le 18 mars 2027.",
+            "src": "Nintendo Life",
+            "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le binaire des Gambier",
+        "texte": "Bien avant que Leibniz ne publie son arithmétique binaire en 1703, les habitants de Mangareva, en Polynésie française, calculaient déjà par doublements. Leur numération traditionnelle comptait les unités de 1 à 9, puis utilisait des mots dédiés pour 10 (takau), 20 (paua), 40 (tataua) et 80 (varu). Un nombre comme 70 se disait donc « tataua paua takau », soit 40 + 20 + 10, une décomposition en puissances de deux appliquée aux dizaines. Les chercheurs Andrea Bender et Sieghard Beller ont décrit ce système hybride, décimal et binaire, dans la revue PNAS fin 2013. Selon eux, il facilitait le calcul mental des tributs de poissons, de noix de coco ou de fruits à pain dus aux chefs."
+      },
+      "lecture": {
+        "en": {
+          "titre": "James Bond's new game passes five million sales",
+          "texte": "The video game 007 First Light has now sold more than five million copies around the world, its developer IO Interactive announced on 11 December. The Danish studio, best known for the Hitman series, released its James Bond adventure in May, and it quickly became the fastest-selling game in the company's history, with 1.5 million copies sold in the first 24 hours.\nThe game tells the story of a young Bond before he earns his famous licence to kill. Instead of copying the films, the developers created an original story, which helped the game stand out in a crowded market.\nThe success is not slowing down. IO Interactive plans to release a free update and a first \"00 mission\" in February 2027, and a version for Nintendo's Switch 2 is due on 18 March 2027. For a studio that bet its future on a new licence, the gamble seems to have paid off.",
+          "vocab": [
+            {
+              "cible": "copies",
+              "fr": "exemplaires",
+              "ex": "has now sold more than five million copies around the world"
+            },
+            {
+              "cible": "best known for",
+              "fr": "surtout connu pour",
+              "ex": "The Danish studio, best known for the Hitman series"
+            },
+            {
+              "cible": "fastest-selling",
+              "fr": "qui s'est vendu le plus rapidement",
+              "ex": "it quickly became the fastest-selling game in the company's history"
+            },
+            {
+              "cible": "stand out",
+              "fr": "se démarquer",
+              "ex": "which helped the game stand out in a crowded market"
+            },
+            {
+              "cible": "crowded market",
+              "fr": "marché saturé",
+              "ex": "which helped the game stand out in a crowded market"
+            },
+            {
+              "cible": "is due on",
+              "fr": "est prévu le",
+              "ex": "a version for Nintendo's Switch 2 is due on 18 March 2027"
+            },
+            {
+              "cible": "the gamble seems to have paid off",
+              "fr": "le pari semble avoir payé",
+              "ex": "the gamble seems to have paid off"
+            }
+          ],
+          "questions": [
+            {
+              "q": "How many copies did the game sell in its first 24 hours?",
+              "r": "1.5 million copies."
+            },
+            {
+              "q": "What is coming to the game in February 2027?",
+              "r": "A free update and a first \"00 mission\"."
+            }
+          ],
+          "src": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+        }
+      }
+    },
     {
       "id": "2026-12-12-18",
       "label": "Point de 18h",
@@ -1820,138 +1935,6 @@
       "culture": {
         "sujet": "Mangareva, l'île qui comptait en binaire",
         "texte": "Bien avant Leibniz, des insulaires du Pacifique manipulaient sans le savoir des puissances de deux. À Mangareva, dans l'archipel des Gambier (Polynésie française), l'ancien système de numération combinait une base dix pour les unités et une série de mots pour des paquets de 10, 20, 40 et 80 : takau, paua, tataua et varu. Chaque palier double le précédent, si bien que les dizaines se notaient comme un nombre binaire : 70 se disait « tataua paua takau », soit 40 + 20 + 10. Les linguistes Andrea Bender et Sieghard Beller ont décrit ce mécanisme dans la revue PNAS en décembre 2013. Ce système hybride facilitait le calcul mental des grandes quantités de biens échangés, comme les poissons, les noix de coco ou le poulpe."
-      }
-    },
-    {
-      "id": "2026-12-03-06",
-      "label": "Point de 6h",
-      "date": "2026-12-03",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-12-03T05:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Vautrin chez Dassault, à la DGA et au camp de Souge ce jeudi",
-            "resume": "La ministre des Armées Catherine Vautrin se rend ce jeudi 3 décembre en Gironde et dans les Landes.",
-            "details": "Au programme : les chaînes d'assemblage du Rafale et du Falcon 10X chez Dassault Aviation à Mérignac, le site landais de DGA Essais de missiles à Biscarrosse, puis le camp militaire de Souge. Biscarrosse a accueilli le 4 novembre le tir de la fusée-sonde SyLEx, présenté par la ministre comme une avancée pour la dissuasion. La visite intervient en pleine bataille budgétaire, alors que l'exécutif cherche à préserver les crédits de la LPM actualisée.",
-            "src": "Beloud",
-            "url": "https://www.beloud.com/news/150495273"
-          },
-          {
-            "titre": "68 000 civils de la Défense appelés aux urnes jusqu'au 10 décembre",
-            "resume": "Les élections professionnelles du ministère des Armées et des Anciens combattants s'ouvrent ce 3 décembre et durent une semaine.",
-            "details": "Près de 68 000 agents civils (fonctionnaires, ouvriers de l'État et contractuels) votent pour leurs représentants, de façon entièrement dématérialisée. Le résultat fixera la représentativité syndicale au sein du ministère pour les quatre prochaines années, dans un contexte de forte montée en charge industrielle et RH liée au réarmement.",
-            "src": "defense.gouv.fr",
-            "url": "https://www.defense.gouv.fr/sga/actualites/elections-professionnelles-auront-lieu-du-3-au-10-decembre-2026"
-          }
-        ],
-        "occitanie": [
-          {
-            "une": true,
-            "titre": "Colère viticole : l'A9 bloquée trois heures entre Sète et Agde",
-            "resume": "Mercredi 2 décembre, des viticulteurs ont coupé l'autoroute A9 dans les deux sens pour réclamer la libération de collègues audois entendus par la police à Montpellier.",
-            "details": "Onze vignerons de l'Aude étaient convoqués par la police judiciaire pour des dégradations commises lors de la manifestation de Béziers du 15 novembre 2025, qui avait réuni environ 4 000 personnes. Le syndicat des vignerons de l'Aude dénonce un « acharnement judiciaire » et accuse le parquet de raviver la colère d'une filière déjà en crise.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/herault/sete/c-est-vraiment-degoutant-des-viticulteurs-bloquent-le-trafic-sur-cette-autoroute-pendant-trois-heures-pour-demander-la-liberation-de-leurs-collegues-interpelles-3459797.html"
-          },
-          {
-            "titre": "300 vignerons font le siège du commissariat de Montpellier",
-            "resume": "Le 2 décembre, quelque 300 viticulteurs se sont rassemblés devant le commissariat de Montpellier en soutien aux onze Audois convoqués.",
-            "details": "Les chiffres varient selon les médias, de 200 à 300 manifestants. Le rassemblement, lancé à l'appel du syndicat audois, a précédé le blocage de l'A9 dans l'après-midi. La filière languedocienne reste mobilisée contre la chute des prix et les importations.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/on-est-la-pour-les-soutenir-300-viticulteurs-mobilises-devant-le-commissariat-de-montpellier-pour-11-vignerons-audois-convoques-par-la-police-apres-des-degradations-3459410.html"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Arkane Lyon aurait trouvé un repreneur pour finir Blade",
-            "resume": "Selon The Verge, repris par PC Gamer le 2 décembre, Xbox a trouvé un acheteur pour son studio lyonnais Arkane Lyon.",
-            "details": "Microsoft, qui veut se séparer du studio de Dishonored, devait chercher un repreneur avant toute fermeture, comme l'impose le droit français ; l'échéance avait été repoussée au 13 décembre. Plusieurs offres circulaient, dont une d'Ubisoft. Environ 217 emplois sont en jeu ; l'identité de l'acheteur n'est pas confirmée officiellement.",
-            "src": "The Verge / PC Gamer",
-            "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
-          },
-          {
-            "titre": "Dan Houser, ex-Rockstar, prépare un monde ouvert comique",
-            "resume": "Le cofondateur de Rockstar a présenté le 2 décembre en vidéo son prochain jeu, un monde ouvert à tonalité comique, dont la vraie révélation est prévue en 2027.",
-            "details": "Le projet est développé par son studio Absurd Ventures et sera édité par le coréen Smilegate. L'ancien scénariste de GTA et Red Dead Redemption mène en parallèle d'autres projets dans son univers maison.",
-            "src": "Gaming Route",
-            "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
-          },
-          {
-            "titre": "Capcom débranchera Exoprimal en septembre 2027",
-            "resume": "Capcom a annoncé le 2 décembre le retrait de la vente de son jeu de tir multijoueur Exoprimal en mars 2027, puis la fermeture de ses serveurs en septembre 2027.",
-            "details": "Sorti en 2023, le jeu de tir à dinosaures n'a jamais trouvé son public. Le jeu deviendra injouable après l'arrêt des serveurs, nouvel exemple de la fragilité des titres « service ».",
-            "src": "Gaming Route",
-            "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
-          },
-          {
-            "titre": "Cyberpunk 2 pas encore en production complète, 320 développeurs fin 2027",
-            "resume": "CD Projekt a indiqué à ses investisseurs que Cyberpunk 2 n'était pas encore entré en pleine production.",
-            "details": "Le studio polonais vise 320 développeurs sur le projet d'ici fin 2027, signe d'une sortie encore lointaine. Ses équipes restent d'abord mobilisées sur le prochain The Witcher.",
-            "src": "Gaming Route",
-            "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Kuk, le jardin de 7 000 ans des Hautes-Terres",
-        "texte": "Bien avant les premiers explorateurs européens, des cultivateurs de Nouvelle-Guinée drainaient déjà des marais pour faire pousser des bananiers. Sur le site de Kuk, à environ 1 550 mètres d'altitude dans les Hautes-Terres occidentales de Papouasie-Nouvelle-Guinée, les archéologues ont mis au jour des buttes de culture et des fossés de drainage dont les plus anciens remontent à environ 7 000 ans. Les grains d'amidon et les phytolithes retrouvés montrent la culture du taro, de l'igname et de la banane, dont la domestication s'est en partie faite dans cette région. Kuk prouve que l'agriculture y a été inventée de façon indépendante, sans influence du Croissant fertile ou de la Chine. Le site a été inscrit au patrimoine mondial de l'Unesco en 2008, le premier de Papouasie-Nouvelle-Guinée."
-      },
-      "lecture": {
-        "en": {
-          "titre": "A French game studio may have found a lifeline",
-          "texte": "Arkane Lyon, the French studio behind the acclaimed Dishonored series, may finally have a future. According to a report by The Verge, Microsoft's Xbox division has found a buyer for the studio, which has been working for years on a game based on the Marvel character Blade.\nMicrosoft decided earlier this year to get rid of the studio as part of wider cost cuts. However, French labour law required the company to look for a potential buyer before it could shut the studio down. The deadline was pushed back to 13 December, and several companies, reportedly including Ubisoft, made offers.\nAbout 217 jobs depend on the outcome. Developers say Blade is close to completion, so a new owner could allow them to finish and release it. The name of the buyer has not been officially confirmed yet.",
-          "vocab": [
-            {
-              "cible": "lifeline",
-              "fr": "bouée de sauvetage",
-              "ex": "A French game studio may have found a lifeline"
-            },
-            {
-              "cible": "acclaimed",
-              "fr": "salué par la critique",
-              "ex": "the French studio behind the acclaimed Dishonored series"
-            },
-            {
-              "cible": "get rid of",
-              "fr": "se débarrasser de",
-              "ex": "Microsoft decided earlier this year to get rid of the studio"
-            },
-            {
-              "cible": "cost cuts",
-              "fr": "réductions de coûts",
-              "ex": "as part of wider cost cuts"
-            },
-            {
-              "cible": "shut down",
-              "fr": "fermer (une entreprise)",
-              "ex": "before it could shut the studio down"
-            },
-            {
-              "cible": "pushed back",
-              "fr": "repoussé",
-              "ex": "The deadline was pushed back to 13 December"
-            },
-            {
-              "cible": "depend on the outcome",
-              "fr": "dépendre de l'issue",
-              "ex": "About 217 jobs depend on the outcome."
-            }
-          ],
-          "questions": [
-            {
-              "q": "Why couldn't Microsoft simply close Arkane Lyon?",
-              "r": "Because French labour law required it to look for a buyer first."
-            },
-            {
-              "q": "Why could a new owner be good news for Blade?",
-              "r": "The game is close to completion, so the team could finish and release it."
-            }
-          ],
-          "src": "The Verge / PC Gamer",
-          "url": "https://gamingroute.com/gaming-news-today-december-2-2026/"
-        }
       }
     }
   ]
