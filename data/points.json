@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-13T09:33:01Z",
+  "updatedAt": "2026-12-13T15:32:49Z",
   "points": [
+    {
+      "id": "2026-12-13-18",
+      "label": "Point de 18h",
+      "date": "2026-12-13",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-13T17:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Drones intercepteurs : la DGA fait voler une pile thermique issue des missiles",
+            "resume": "La Direction générale de l'armement a présenté le 13 décembre les premiers vols du démonstrateur POWER, qui alimente un drone d'interception sans batterie lithium.",
+            "details": "Testée au centre DGA Techniques terrestres de Bourges, cette pile thermique développée avec ASB reprend une technologie employée sur les missiles. Inerte avant activation, elle se stocke très longtemps sans entretien et résiste au grand froid, deux faiblesses des batteries lithium-ion. La DGA juge la piste « prometteuse » et vise désormais une pré-série, alors que les premiers intercepteurs Gobi Zephyr d'Harmattan AI ont été livrés aux forces fin novembre.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/"
+          },
+          {
+            "titre": "La Marine veut louer un navire pour mesurer le bruit de ses bâtiments",
+            "resume": "Le Service de soutien de la flotte a lancé une demande d'information pour louer, avec option d'achat, un navire d'essais et de mesures acoustiques.",
+            "details": "Il cherche un bâtiment de type océanographique, silencieux, capable d'embarquer hydrophones et capteurs pour contrôler la signature sonore des navires, un enjeu clé face aux sous-marins. Le seul bâtiment d'essais et de mesures de la flotte, le Monge, est accaparé par les essais de missiles de la dissuasion. Une procédure d'achat pourrait être lancée au premier semestre 2027.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/13/la-marine-nationale-veut-louer-un-navire-dessais-et-de-mesures-acoustiques-avec-une-option-dachat/"
+          }
+        ],
+        "france": [
+          {
+            "une": true,
+            "titre": "Depuis Mayotte, Marine Le Pen justifie la non-censure par des « avancées »",
+            "resume": "En déplacement à Mayotte ce dimanche 13 décembre, la candidate RN a défendu le refus de son parti de faire tomber le gouvernement Lecornu sur les budgets.",
+            "details": "Elle met en avant l'indexation de toutes les pensions de retraite sur l'inflation et le maintien de l'abattement de 10 % des retraités, qui éviterait l'impôt sur le revenu à environ 600 000 foyers. Elle invoque aussi les conséquences « cataclysmiques » qu'aurait une crise financière. Le RN ne compte pas voter les quatre nouvelles motions de censure débattues lundi sur les budgets de la Sécurité sociale et de l'État ; ces concessions restent présentées par elle seule.",
+            "src": "AFP / Boursorama",
+            "url": "https://www.boursorama.com/actualite-economique/actualites/le-pen-justifie-la-non-censure-du-rn-par-des-avancees-sur-les-budgets-94b595ef72aff9a7142cc34e542a099a"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "L'orgue des pompiers d'Aquincum",
+        "texte": "Le plus vieil orgue d'Europe dont on ait retrouvé les pièces a été offert, en 228 de notre ère, à une confrérie de pompiers romains. Ses restes ont été exhumés en 1931 à Aquincum, l'ancêtre romain de Budapest, dans la cave du siège du collège des centonarii, une association d'artisans qui servait aussi de brigade anti-incendie. Une plaque de bronze indique que l'instrument a été donné par Caius Julius Viatorinus, et la mention des consuls de l'année permet de le dater de 228. Il comptait 52 tuyaux de bronze répartis en quatre rangées de 13, actionnés par un clavier. La même ville a livré l'épitaphe d'Aelia Sabina, épouse d'un organiste de la IIe légion Adiutrix, saluée comme joueuse d'hydraulis : l'orgue, inventé à Alexandrie au IIIe siècle avant notre ère, faisait déjà carrière en province danubienne."
+      }
+    },
     {
       "id": "2026-12-13-12",
       "label": "Point de 12h",
@@ -1936,30 +1976,6 @@
           "src": "Quartz / 20 Minutes",
           "url": "https://fr.qz.com/dassault-cadence-quatre-rafale-mois-deux-ans-120326"
         }
-      }
-    },
-    {
-      "id": "2026-12-03-18",
-      "label": "Point de 18h",
-      "date": "2026-12-03",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-12-03T17:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "une": true,
-            "titre": "Rafale F5 : premiers avions attendus à Mont-de-Marsan en 2032",
-            "resume": "En déplacement dans les Landes ce jeudi 3 décembre, la ministre des Armées Catherine Vautrin a annoncé l'arrivée des premiers Rafale F5 sur la base aérienne 118 de Mont-de-Marsan en 2032.",
-            "details": "Le standard F5, rénovation à mi-vie du Rafale, doit apporter le radar RBE2 XG, le futur missile nucléaire hypersonique ASN4G et le pilotage d'un drone de combat furtif dérivé du nEUROn ; la DGA vise un lancement en réalisation fin 2026 et une qualification vers 2033. Mont-de-Marsan, qui abrite le centre d'expertise aérienne militaire, accueillera les premiers exemplaires. La tournée de la ministre passait aussi par l'usine Dassault de Mérignac, le site DGA Essais de missiles de Biscarrosse et le camp de Souge.",
-            "src": "Headtopics (presse régionale)",
-            "url": "https://fr.headtopics.com/news/defense-les-premiers-rafale-f5-arriveront-a-90393308"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Michilimackinac, la partie de crosse qui prit un fort",
-        "texte": "Le 2 juin 1763, une partie de crosse a permis de s'emparer d'un fort britannique sans siège ni assaut préalable. Ce jour-là, des Ojibwés et des Sauks disputent un match devant Fort Michilimackinac, au détroit reliant les lacs Michigan et Huron, officiellement pour fêter l'anniversaire du roi George III. La balle est volontairement lancée par-dessus la palissade ; les joueurs s'engouffrent par la porte ouverte et saisissent les armes que des femmes avaient cachées sous leurs couvertures. Sur une trentaine de soldats de la garnison, une quinzaine sont tués et les autres capturés. L'épisode s'inscrit dans la rébellion de Pontiac contre la domination britannique dans les Grands Lacs, et le récit qu'en laissa le marchand Alexander Henry, rescapé, en a fait l'un des coups de main les plus célèbres de l'histoire nord-américaine."
       }
     }
   ]
