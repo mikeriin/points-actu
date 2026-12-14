@@ -1,6 +1,85 @@
 {
-  "updatedAt": "2026-12-13T15:32:49Z",
+  "updatedAt": "2026-12-14T03:32:57Z",
   "points": [
+    {
+      "id": "2026-12-14-06",
+      "label": "Point de 6h",
+      "date": "2026-12-14",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-14T05:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "une": true,
+            "titre": "À Lyon, Lisnard lance sa « révolution du bon sens » devant 15 000 personnes",
+            "resume": "David Lisnard, maire de Cannes et candidat Nouvelle Énergie à la présidentielle 2027, a tenu dimanche 13 décembre à Eurexpo (Chassieu) son premier grand meeting de campagne.",
+            "details": "Les organisateurs revendiquent 15 000 participants, au-delà des 10 000 annoncés, un chiffre sans comptage indépendant. Pendant deux heures, il a dénoncé « l'addiction » de la classe politique à la dépense publique et aux normes, promis davantage de décentralisation et proposé d'abaisser la majorité pénale à 16 ans. Hervé Morin, Hervé Novelli et Alain Madelin étaient dans la salle.",
+            "src": "Lyon Capitale",
+            "url": "https://www.lyoncapitale.fr/actualite/presidentielle-2027-en-meeting-a-lyon-david-lisnard-lance-la-revolution-du-bon-sens-acclame-par-15-000-sympathisants"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le secret de Méchain, l'astronome qui fit le mètre",
+        "texte": "Le mètre a été défini en partie grâce à une erreur qu'un de ses deux pères a cachée jusqu'à sa mort. En 1792, l'Académie des sciences charge Jean-Baptiste Delambre et Pierre Méchain de mesurer le méridien de Dunkerque à Barcelone, base de la nouvelle unité. À Barcelone, en 1793, Méchain trouve un écart d'environ trois secondes d'arc entre deux mesures de latitude, celle du fort de Montjuïc et celle de l'auberge de la Fontana de Oro, soit une centaine de mètres sur le terrain. Incapable de l'expliquer, il ne publie que les valeurs qui l'arrangent et garde ses carnets sous clé. Le mètre étalon en platine est déposé aux Archives en juin 1799, et Méchain meurt de la fièvre jaune à Castellón en septembre 1804, en tentant de prolonger la mesure vers les Baléares. Delambre découvre l'anomalie en dépouillant ses notes, et l'historien Ken Alder a reconstitué toute l'affaire en 2002."
+      },
+      "lecture": {
+        "en": {
+          "titre": "A packed hall in Lyon for an outsider candidate",
+          "texte": "On Sunday, David Lisnard, the mayor of Cannes, held the first big rally of his campaign for the 2027 French presidential election. The event took place at Eurexpo, a huge exhibition centre near Lyon, and organisers claimed that around 15,000 supporters turned up, far more than the 10,000 they had expected. Those figures have not been independently checked.\nFor two hours, Lisnard laid out the main lines of his programme. He attacked what he called the political class's long addiction to public spending and red tape, and he called for more power to be handed to local authorities. On security, he proposed that young people be tried as adults from the age of 16.\nSeveral former ministers sat in the audience. For a candidate who started as an outsider, the size of the crowd was a way to show that his campaign is gaining momentum, even as rivals question his rise in the polls.",
+          "vocab": [
+            {
+              "cible": "rally",
+              "fr": "meeting, rassemblement",
+              "ex": "held the first big rally of his campaign"
+            },
+            {
+              "cible": "turned up",
+              "fr": "sont venus, se sont présentés",
+              "ex": "around 15,000 supporters turned up"
+            },
+            {
+              "cible": "independently checked",
+              "fr": "vérifié de façon indépendante",
+              "ex": "Those figures have not been independently checked."
+            },
+            {
+              "cible": "laid out",
+              "fr": "a exposé, a présenté",
+              "ex": "Lisnard laid out the main lines of his programme"
+            },
+            {
+              "cible": "red tape",
+              "fr": "paperasserie, excès de normes",
+              "ex": "addiction to public spending and red tape"
+            },
+            {
+              "cible": "gaining momentum",
+              "fr": "prendre de l'élan, progresser",
+              "ex": "his campaign is gaining momentum"
+            },
+            {
+              "cible": "question",
+              "fr": "mettre en doute",
+              "ex": "even as rivals question his rise in the polls"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Where exactly did the rally take place?",
+              "r": "At Eurexpo, an exhibition centre near Lyon."
+            },
+            {
+              "q": "What did Lisnard propose about young offenders?",
+              "r": "That they be tried as adults from 16."
+            }
+          ],
+          "src": "Lyon Capitale",
+          "url": "https://www.lyoncapitale.fr/actualite/presidentielle-2027-en-meeting-a-lyon-david-lisnard-lance-la-revolution-du-bon-sens-acclame-par-15-000-sympathisants"
+        }
+      }
+    },
     {
       "id": "2026-12-13-18",
       "label": "Point de 18h",
@@ -1842,140 +1921,6 @@
       "culture": {
         "sujet": "L'année où il est tombé 26 mètres d'eau",
         "texte": "Entre le 1er août 1860 et le 31 juillet 1861, Cherrapunji, dans l'État indien du Meghalaya, a reçu 26 461 mm de pluie, le record mondial sur douze mois consécutifs. Le seul mois de juillet 1861 y a apporté environ 9 300 mm, plus que ce que Paris reçoit en quinze ans. Ce déluge s'explique par la géographie : les vents de mousson, chargés d'humidité au-dessus du golfe du Bengale, viennent buter sur l'escarpement des collines Khasi et y déversent l'essentiel de leur eau. Le village voisin de Mawsynram dispute aujourd'hui à Cherrapunji le titre de lieu le plus arrosé du globe, avec près de 11 900 mm par an en moyenne. Paradoxe : faute de forêts et de sols capables de retenir l'eau sur ce plateau calcaire, Cherrapunji connaît des pénuries d'eau potable pendant la saison sèche."
-      }
-    },
-    {
-      "id": "2026-12-04-06",
-      "label": "Point de 6h",
-      "date": "2026-12-04",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-12-04T05:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Dassault vise quatre Rafale par mois d'ici deux ans",
-            "resume": "Lors de la visite de Catherine Vautrin à Mérignac le 3 décembre, le PDG de Dassault Aviation, Éric Trappier, a annoncé une cadence de quatre Rafale par mois d'ici deux ans.",
-            "details": "Cette montée en cadence doit absorber un carnet de commandes export et national très chargé. Les équipements du standard F5 seront intégrés à partir de 2033, mais les contrats correspondants avec le ministère restent à signer. Sur le futur drone accompagnateur du Rafale, Éric Trappier a dit préférer une solution française ou européenne, et le délégué général pour l'armement Patrick Pailloux a parlé de « nos drones ».",
-            "src": "Quartz / 20 Minutes",
-            "url": "https://fr.qz.com/dassault-cadence-quatre-rafale-mois-deux-ans-120326"
-          },
-          {
-            "titre": "Combat collaboratif terrestre : Thales lance la phase 2 de LATACC",
-            "resume": "Thales a annoncé le 3 décembre le lancement de la deuxième phase du projet européen LATACC (Land Tactical Collaborative Combat).",
-            "details": "Cette phase doit faire mûrir les démonstrateurs technologiques développés lors de la première, qui visait à connecter le poste de commandement de brigade, les véhicules de combat, le fantassin débarqué et les robots terrestres. La première phase, financée par le Fonds européen de la défense à hauteur d'environ 49 millions d'euros, réunissait 34 partenaires de 13 pays sous la coordination de Thales, dont Rheinmetall, Leonardo et Saab. Un enjeu central pour les transmissions et la numérisation de l'armée de Terre.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/12/03/thales-a-lance-la-second-phase-du-projet-europeen-de-combat-collaboratif-terrestre-latacc/"
-          },
-          {
-            "titre": "Dissuasion avancée : Pays-Bas et Danemark se rapprochent de Paris",
-            "resume": "La ministre des Armées a fait état le 3 décembre d'un renforcement de la coopération militaire avec les Pays-Bas et le Danemark au titre de la « dissuasion avancée ».",
-            "details": "Les échanges portent notamment sur le domaine naval et les missiles. Les deux pays figurent parmi les partenaires européens associés à la dissuasion avancée présentée par Emmanuel Macron le 2 mars 2026 à l'Île Longue, qui permet notamment aux alliés de participer à des exercices nucléaires français. La décision d'emploi reste exclusivement française.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/12/03/au-titre-de-la-dissuasion-avancee-les-pays-bas-et-le-danemark-renforcent-leur-cooperation-militaire-avec-la-france/"
-          }
-        ],
-        "france": [
-          {
-            "une": true,
-            "titre": "Lecornu prépare un gouvernement resserré pour janvier",
-            "resume": "Selon des sources de l'AFP le 3 décembre, Sébastien Lecornu envisage un remaniement début janvier 2027 pour réduire le nombre de ministres.",
-            "details": "L'idée aurait été évoquée mercredi à Matignon par son directeur de cabinet : libérer les ministres qui veulent faire campagne pour la présidentielle et réaliser des économies de fonctionnement. Matignon n'a pas confirmé. Le scénario dépend de l'issue des débats sur le budget 2027, que le Premier ministre doit encore négocier avec les présidents de groupe ce mois-ci.",
-            "src": "AFP / Politique Matin",
-            "url": "https://www.politiquematin.fr/sebastien-lecornu-remaniement-janvier-2027"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Métro toulousain : la ligne C glisserait jusqu'en 2030",
-            "resume": "La mise en service de la ligne C du métro de Toulouse, jusqu'ici prévue fin 2028, serait repoussée en 2030.",
-            "details": "En cause, le retard accumulé par trois des cinq tunneliers, jugé impossible à rattraper, et près d'un an d'essais à vide après la fin des travaux. Les sources divergent entre le premier et le second semestre 2030. Le nouveau calendrier officiel doit être présenté le 9 décembre devant Tisséo Collectivités.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/ligne-c-du-metro-de-toulouse-vers-un-nouveau-report-et-une-ouverture-en-2030-on-vous-explique-pourquoi-3460052.html"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Rayman Legends Retold sort enfin, deux mois après son report",
-            "resume": "Le remake de Rayman Legends par Ubisoft est sorti le 3 décembre sur PS5, Xbox Series, Switch 2 et PC.",
-            "details": "Développé avec Ubisoft Montpellier, berceau de la série, et Ubisoft Milan, le jeu était déjà « gold » quand l'éditeur l'a repoussé du 1er octobre au 3 décembre. Vendu 39,99 €, il arrive dans une période difficile pour Ubisoft, en pleine restructuration et vague de licenciements.",
-            "src": "Ubisoft News",
-            "url": "https://news.ubisoft.com/en-gb/article/2WxMvhIp4tEdeBz8HELI15/rayman-legends-retold-launching-december-3"
-          },
-          {
-            "titre": "Marvel's Iron Man d'EA Motive dévoile son premier trailer",
-            "resume": "Electronic Arts a diffusé le 3 décembre à 17h (heure de Paris) le premier trailer officiel de Marvel's Iron Man, développé par EA Motive.",
-            "details": "Le jeu, annoncé en 2022, avait fuité en août. Il est attendu sur PS5, Xbox Series et PC, avec une sortie évoquée pour 2027, sans date officielle confirmée à ce stade.",
-            "src": "Game Informer",
-            "url": "https://gameinformer.com/2026/12/02/reveal-trailer-for-motives-iron-man-game-debuts-tomorrow"
-          },
-          {
-            "titre": "Warhammer 40,000 : Dawn of War IV débarque sur PC",
-            "resume": "Le quatrième épisode de la série de stratégie en temps réel Dawn of War est sorti le 3 décembre sur PC.",
-            "details": "La licence de stratégie dans l'univers de Warhammer 40,000 n'avait plus connu d'épisode principal depuis Dawn of War III en 2017. Il fait partie des grosses sorties d'une semaine chargée, aux côtés de Rayman Legends Retold.",
-            "src": "ActuGaming",
-            "url": "https://www.actugaming.net/?p=837438"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le foie d'ours polaire, poison des explorateurs",
-        "texte": "Manger le foie d'un ours polaire peut tuer, et les marins de Willem Barentsz l'ont appris à leurs dépens. Lors de leur hivernage forcé sur la Nouvelle-Zemble en 1596-1597, plusieurs hommes tombèrent gravement malades après en avoir consommé ; le chroniqueur Gerrit de Veer rapporte que leur peau se mit à peler. La cause ne fut établie qu'en 1943 par le médecin norvégien Kåre Rodahl, qui mesura dans ce foie une concentration de vitamine A de l'ordre de 10 000 à 20 000 UI par gramme. Quelques dizaines de grammes suffisent donc à dépasser largement la dose toxique, provoquant maux de tête, vomissements et desquamation. Les Inuits, eux, connaissaient le danger depuis longtemps et jetaient traditionnellement ce foie."
-      },
-      "lecture": {
-        "en": {
-          "titre": "Four Rafales a month: France speeds up its fighter production",
-          "texte": "France's main fighter jet maker wants to build planes much faster. On 3 December, during a visit by Defence Minister Catherine Vautrin to the Dassault Aviation factory near Bordeaux, chief executive Éric Trappier said the company aims to produce four Rafale jets a month within two years.\nThe goal is to keep up with strong demand from both the French air force and foreign customers. The next version of the aircraft, called F5, will receive its new equipment from 2033, although the contracts with the ministry have not been signed yet.\nThe visit also raised a key question: which drone will fly alongside the Rafale in future combat? Trappier said he would rather rely on a French or European solution than on a foreign one. For Paris, the issue is not only technical but also political, because every major decision is weighed against the need to protect national sovereignty.",
-          "vocab": [
-            {
-              "cible": "keep up with",
-              "fr": "suivre le rythme de",
-              "ex": "The goal is to keep up with strong demand from both the French air force and foreign customers."
-            },
-            {
-              "cible": "aims to",
-              "fr": "vise à",
-              "ex": "Éric Trappier said the company aims to produce four Rafale jets a month within two years."
-            },
-            {
-              "cible": "within two years",
-              "fr": "d'ici deux ans",
-              "ex": "the company aims to produce four Rafale jets a month within two years."
-            },
-            {
-              "cible": "although",
-              "fr": "bien que",
-              "ex": "although the contracts with the ministry have not been signed yet."
-            },
-            {
-              "cible": "raised a key question",
-              "fr": "a soulevé une question essentielle",
-              "ex": "The visit also raised a key question"
-            },
-            {
-              "cible": "would rather",
-              "fr": "préférerait",
-              "ex": "Trappier said he would rather rely on a French or European solution than on a foreign one."
-            },
-            {
-              "cible": "weighed against",
-              "fr": "mis en balance avec",
-              "ex": "every major decision is weighed against the need to protect national sovereignty."
-            }
-          ],
-          "questions": [
-            {
-              "q": "How many Rafale jets does Dassault want to build each month?",
-              "r": "Four jets a month, within two years."
-            },
-            {
-              "q": "What kind of drone solution does Éric Trappier prefer?",
-              "r": "A French or European one."
-            }
-          ],
-          "src": "Quartz / 20 Minutes",
-          "url": "https://fr.qz.com/dassault-cadence-quatre-rafale-mois-deux-ans-120326"
-        }
       }
     }
   ]
