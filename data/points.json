@@ -1,6 +1,85 @@
 {
-  "updatedAt": "2026-12-14T15:32:51Z",
+  "updatedAt": "2026-12-15T03:33:27Z",
   "points": [
+    {
+      "id": "2026-12-15-06",
+      "label": "Point de 6h",
+      "date": "2026-12-15",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-15T05:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "une": true,
+            "titre": "Budget 2027 : Lecornu passe en force sur les dépenses de l'État",
+            "resume": "Lundi 14 décembre, après le rejet de quatre motions de censure, Sébastien Lecornu a de nouveau engagé le 49.3, cette fois sur les volets dépenses des budgets de l'État et de la Sécurité sociale.",
+            "details": "Les motions déposées par la gauche ont plafonné autour de 170 voix, loin des 288 nécessaires pour renverser le gouvernement, ce qui vaut adoption des volets recettes. La gauche doit répliquer par de nouvelles motions mercredi 16 décembre, avant une adoption définitive visée pour le 18, après un aller-retour au Sénat. Pour s'assurer la neutralité des socialistes, le Premier ministre a concédé la réindexation des pensions sur l'inflation et reporté la fiscalisation des jeunes retraités.",
+            "src": "AFP / Boursorama",
+            "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le courrier ailé des sultans",
+        "texte": "Au XIIe siècle, un message pouvait traverser la Syrie plus vite qu'un cavalier, porté par un pigeon. Vers 1171, le souverain Nur ad-Din organisa un réseau officiel de pigeons voyageurs reliant les villes et forteresses de son domaine, pour être averti des mouvements des Croisés. Les Mamelouks d'Égypte, notamment sous Baybars (1260-1277), le combinèrent avec le barid, une poste à relais de chevaux reliant Le Caire à Damas, où les montures étaient changées à chaque station. Les dépêches confiées aux oiseaux étaient écrites sur un papier extrêmement fin, appelé « papier des oiseaux », et souvent envoyées en double par deux pigeons pour parer aux pertes. Les colombiers de la citadelle du Caire servaient de terminus à ce réseau, qui resta en usage jusqu'aux destructions de l'invasion de Tamerlan en Syrie en 1400-1401."
+      },
+      "lecture": {
+        "en": {
+          "titre": "France's prime minister forces his budget through again",
+          "texte": "On Monday, French Prime Minister Sébastien Lecornu survived four no-confidence motions in the National Assembly. The motions, filed by left-wing parties, won around 170 votes at most, far below the 288 needed to bring down the government. As a result, the revenue side of the 2027 budget is now considered adopted.\nLecornu then used Article 49.3 of the Constitution once more. This controversial tool allows the government to pass a bill without a vote, unless MPs topple it. This time, it covered public spending for both the state and the social security system.\nTo avoid defeat, the prime minister made concessions to the Socialists: pensions will keep rising with inflation. The left plans to strike back on Wednesday, while the government hopes the budget will be finally approved by 18 December, just before Christmas.",
+          "vocab": [
+            {
+              "cible": "to survive",
+              "fr": "survivre, résister à",
+              "ex": "Sébastien Lecornu survived four no-confidence motions in the National Assembly."
+            },
+            {
+              "cible": "no-confidence motion",
+              "fr": "motion de censure",
+              "ex": "Sébastien Lecornu survived four no-confidence motions in the National Assembly."
+            },
+            {
+              "cible": "far below",
+              "fr": "bien en dessous de",
+              "ex": "far below the 288 needed to bring down the government."
+            },
+            {
+              "cible": "to bring down",
+              "fr": "renverser, faire tomber",
+              "ex": "far below the 288 needed to bring down the government."
+            },
+            {
+              "cible": "to topple",
+              "fr": "renverser",
+              "ex": "unless MPs topple it."
+            },
+            {
+              "cible": "concessions",
+              "fr": "concessions",
+              "ex": "the prime minister made concessions to the Socialists"
+            },
+            {
+              "cible": "to strike back",
+              "fr": "riposter",
+              "ex": "The left plans to strike back on Wednesday"
+            }
+          ],
+          "questions": [
+            {
+              "q": "How many votes were needed to bring down the government?",
+              "r": "288 votes."
+            },
+            {
+              "q": "What concession did Lecornu make to the Socialists?",
+              "r": "Pensions will keep rising with inflation."
+            }
+          ],
+          "src": "AFP / Boursorama",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6"
+        }
+      }
+    },
     {
       "id": "2026-12-14-18",
       "label": "Point de 18h",
@@ -1783,94 +1862,6 @@
       "culture": {
         "sujet": "La langue des signes née sans professeur",
         "texte": "Au Nicaragua, une langue entière est apparue sous les yeux des linguistes en moins de dix ans, inventée par des enfants. En 1977, une école spécialisée de Managua accueille une cinquantaine d'enfants sourds, jusque-là isolés dans leurs familles avec de simples gestes domestiques. Après la révolution sandiniste, un centre professionnel ouvre en 1980 et compte plus de 400 élèves en 1983. Les enseignants misent sur la lecture labiale, mais dans la cour et le bus, les élèves fusionnent leurs gestes en un système commun. Invitée en 1986, la linguiste américaine Judy Kegl constate que les plus jeunes, arrivés ensuite, ont doté cette langue d'une grammaire plus riche et régulière que celle de leurs aînés. L'Idioma de Señas de Nicaragua est depuis un cas d'école sur la capacité innée des enfants à créer une langue."
-      }
-    },
-    {
-      "id": "2026-12-05-06",
-      "label": "Point de 6h",
-      "date": "2026-12-05",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-12-05T05:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "titre": "Budget 2027 : Bercy vise les retraités pour trouver des économies",
-            "resume": "Vendredi 4 décembre sur franceinfo, le ministre des Comptes publics David Amiel a jugé « indispensable » de réformer l'abattement fiscal de 10 % dont bénéficient les retraités.",
-            "details": "L'exécutif chercherait au moins 6 milliards d'euros d'économies supplémentaires pour tenir la trajectoire du budget 2027, selon Les Échos. L'abattement de 10 % sur les pensions, plafonné, profite surtout aux retraités les plus aisés et figure depuis longtemps parmi les niches visées. La mesure promet un débat tendu au Parlement, où le gouvernement Lecornu ne dispose pas de majorité.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-vendredi-04-decembre-2026_8291138.html",
-            "une": true
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Nancy : grand défilé de la Saint-Nicolas sous haute sécurité",
-            "resume": "Le défilé de la Saint-Nicolas traverse Nancy ce samedi 5 décembre jusqu'à la place Stanislas, avec un dispositif de sécurité renforcé.",
-            "details": "Le centre-ville est fermé à la circulation pendant le défilé : la ville conseille le train, le tram et les parkings relais. C'est le temps fort des fêtes de Saint-Nicolas, qui courent du 20 novembre au 3 janvier et attirent chaque année des dizaines de milliers de visiteurs en Lorraine.",
-            "src": "Onivapp",
-            "url": "https://onivapp.com/blog/fetes-de-saint-nicolas-nancy-2026"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le « homard des arbres » qui a survécu sur un rocher",
-        "texte": "Pendant 80 ans, on a cru disparu un phasme géant de 15 cm, avant de le retrouver accroché à un seul buisson sur un pic rocheux perdu dans le Pacifique. Le phasme de l'île Lord Howe (Dryococelus australis), surnommé « homard des arbres », pullulait sur cette île au large de l'Australie jusqu'au naufrage du navire Makambo en juin 1918, qui y débarqua des rats. En quelques années, l'insecte fut anéanti et considéré comme éteint. En février 2001, des scientifiques escaladant Ball's Pyramid, un piton volcanique de 562 m situé à une vingtaine de kilomètres de Lord Howe, découvrirent 24 individus sous un unique arbuste. En 2003, quelques spécimens furent prélevés et confiés notamment au zoo de Melbourne, où l'élevage a depuis produit des milliers d'insectes en vue d'une réintroduction sur l'île, débarrassée de ses rats en 2019."
-      },
-      "lecture": {
-        "en": {
-          "titre": "Nancy Celebrates Saint Nicholas with a Giant Parade",
-          "texte": "On Saturday 5 December, the city of Nancy, in north-eastern France, holds its famous Saint Nicholas parade. Floats, music bands and costumed characters move slowly through the streets before reaching Place Stanislas, the elegant square at the heart of the city.\nThe parade is the highlight of a festival that runs from 20 November to 3 January. Saint Nicholas is the patron saint of Lorraine, and the tradition is deeply rooted in the region: children often receive gifts and gingerbread on this day, long before Christmas.\nBecause the event attracts huge crowds, the authorities have stepped up security this year. The city centre is closed to traffic, and residents are encouraged to take the train or the tram, or to leave their cars in park-and-ride car parks on the outskirts.",
-          "vocab": [
-            {
-              "cible": "float",
-              "fr": "char (de défilé)",
-              "ex": "Floats, music bands and costumed characters move slowly through the streets."
-            },
-            {
-              "cible": "highlight",
-              "fr": "temps fort",
-              "ex": "The parade is the highlight of a festival that runs from 20 November to 3 January."
-            },
-            {
-              "cible": "deeply rooted",
-              "fr": "profondément ancré",
-              "ex": "The tradition is deeply rooted in the region."
-            },
-            {
-              "cible": "to attract huge crowds",
-              "fr": "attirer des foules immenses",
-              "ex": "Because the event attracts huge crowds, the authorities have stepped up security this year."
-            },
-            {
-              "cible": "to step up",
-              "fr": "renforcer, intensifier",
-              "ex": "The authorities have stepped up security this year."
-            },
-            {
-              "cible": "to be encouraged to",
-              "fr": "être incité à",
-              "ex": "Residents are encouraged to take the train or the tram."
-            },
-            {
-              "cible": "outskirts",
-              "fr": "périphérie, abords",
-              "ex": "Leave their cars in park-and-ride car parks on the outskirts."
-            }
-          ],
-          "questions": [
-            {
-              "q": "Where does the parade end?",
-              "r": "At Place Stanislas, in the heart of Nancy."
-            },
-            {
-              "q": "Why is the city centre closed to traffic?",
-              "r": "Because the parade attracts huge crowds and security has been stepped up."
-            }
-          ],
-          "src": "Onivapp",
-          "url": "https://onivapp.com/blog/fetes-de-saint-nicolas-nancy-2026"
-        }
       }
     }
   ]
