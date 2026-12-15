@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-15T03:33:27Z",
+  "updatedAt": "2026-12-15T09:32:47Z",
   "points": [
+    {
+      "id": "2026-12-15-12",
+      "label": "Point de 12h",
+      "date": "2026-12-15",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-15T11:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Tchad : avions français et troupes tchadiennes s'entraînent jusqu'à Abéché",
+            "resume": "L'état-major des armées a fait état lundi 14 décembre d'un exercice aéroterrestre conjoint franco-tchadien, relayé ce mardi par la presse tchadienne.",
+            "details": "Des moyens aériens français ont opéré depuis N'Djamena jusqu'à la région d'Abéché, dans le Ouaddaï, aux côtés de forces terrestres tchadiennes, pour travailler la coordination face aux groupes armés. C'est un signal fort : N'Djamena avait rompu ses accords de défense avec Paris fin 2024 et récupéré la base d'Abéché en janvier 2025. Le retour de deux Mirage 2000 et d'un C-130 à N'Djamena le 19 novembre avait amorcé ce dégel, dans le cadre d'un « partenariat militaire opérationnel ».",
+            "src": "Le Pays (Tchad)",
+            "url": "https://www.lepaystchad.com/exercice-aeroterrestre-conjoint-franco-tchadien-dans-le-cadre-du-partenariat-militaire-operationnel/",
+            "une": true
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Halo : Campaign Evolved lance ce soir son mode Firefight gratuit",
+            "resume": "La mise à jour Firefight du remake de Halo sort ce mardi 15 décembre à 19h (heure de Paris), gratuitement pour tous les possesseurs du jeu.",
+            "details": "Ce mode de survie en coopération jusqu'à quatre joueurs propose 10 cartes, 9 variantes et trois nouveaux types d'ennemis, avec matchmaking croisé Xbox, PS5 et PC. La mise à jour ajoute aussi le mode Cinéma et le score de campagne. Une variante « Classic » reprend la formule de Halo 3: ODST, avec 15 vagues réparties en trois manches.",
+            "src": "GameRiv",
+            "url": "https://gameriv.com/halo-campaign-evolved-firefight-update/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "La nonne éthiopienne qui jouait du piano comme personne",
+        "texte": "Une religieuse orthodoxe éthiopienne, cloîtrée une partie de sa vie, a composé l'une des musiques pour piano les plus singulières du XXe siècle. Née Yewubdar Guèbrou le 12 décembre 1923 à Addis-Abeba, Emahoy Tsegué-Maryam Guèbrou part étudier en Suisse dès l'âge de 10 ans, où elle apprend le violon et le piano. Après l'invasion italienne de 1936, elle se retire dans un monastère et y devient religieuse, avant de revenir à la musique en mêlant gammes pentatoniques éthiopiennes, blues et romantisme européen. Ses premiers disques, enregistrés en Allemagne en 1967, servent à financer des œuvres pour les orphelins. Redécouverte en 2006 grâce au volume 21 de la collection « Éthiopiques », elle meurt à Jérusalem le 26 mars 2023, à 99 ans."
+      }
+    },
     {
       "id": "2026-12-15-06",
       "label": "Point de 6h",
@@ -1806,62 +1839,6 @@
       "culture": {
         "sujet": "Le phare romain qui éclaire encore l'Atlantique",
         "texte": "Sur un promontoire de La Corogne, en Galice, un phare construit par les Romains guide toujours les navires, près de deux mille ans après sa construction. La tour d'Hercule a été érigée à la fin du Ier ou au début du IIe siècle, sous l'empereur Trajan, à l'entrée d'une route maritime vers la Gaule et la Bretagne. Une inscription au pied de l'édifice livre même le nom de son architecte, Caius Sevius Lupus, originaire d'Aeminium, l'actuelle Coimbra au Portugal. Entre 1788 et 1791, l'ingénieur Eustaquio Giannini l'a enveloppée d'un habillage néoclassique sans détruire le noyau romain, qui reste visible à l'intérieur. Haute d'environ 55 mètres, elle est le seul phare romain encore en service et figure depuis 2009 au patrimoine mondial de l'Unesco."
-      }
-    },
-    {
-      "id": "2026-12-05-12",
-      "label": "Point de 12h",
-      "date": "2026-12-05",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-12-05T11:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "titre": "Vie chère : acte VIII sous haute surveillance dans plusieurs villes",
-            "resume": "Le mouvement contre la vie chère organise ce samedi 5 décembre sa huitième journée de mobilisation, face à une série d'interdictions préfectorales.",
-            "details": "Les préfets ont interdit les rassemblements non déclarés dans les centres de Dijon, Besançon et Le Mans, ainsi que dans tout le département des Bouches-du-Rhône jusqu'à lundi 5h. À Lyon, un vaste périmètre est fermé aux manifestations à partir de midi en raison de la Fête des Lumières. Les autorités invoquent les débordements des précédentes journées ; les revendications portent sur les salaires et le blocage des prix de l'énergie et des produits de base.",
-            "src": "Ouest-France",
-            "url": "https://www.ouest-france.fr/societe/manifestation/mobilisation-du-samedi-5-decembre-au-mans-la-prefecture-interdit-a-nouveau-toute-manifestation-dans-deux-secteurs-de-la-ville-c8b2dbfc-eff5-11f1-92a4-d1a3d49e8576",
-            "une": true
-          },
-          {
-            "titre": "Présidentielle : Mélenchon défie Édouard Philippe sur ses terres du Havre",
-            "resume": "Jean-Luc Mélenchon, candidat LFI pour 2027, tient ce samedi un meeting au Havre, la ville d'Édouard Philippe.",
-            "details": "C'est son troisième grand rendez-vous de l'automne, après Clermont-Ferrand le 11 octobre et la convention du Bourget le 7 novembre. Le choix est symbolique : ancien bastion communiste, Le Havre est dirigé par l'un de ses principaux concurrents pour l'accès au second tour. Mélenchon y avait obtenu 30,17 % au premier tour en 2022 ; Raphaël Glucksmann et Fabien Roussel tiennent leur premier meeting dimanche.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Montpellier : centre-ville interdit aux rassemblements jusqu'à 22h",
-            "resume": "Le préfet de l'Hérault interdit tout rassemblement dans une partie du centre de Montpellier ce samedi, de 8h à 22h.",
-            "details": "La mesure vise les appels à manifester relayés sur les réseaux sociaux dans le cadre de l'acte VIII contre la vie chère. La préfecture s'appuie sur les troubles constatés lors des précédentes journées. Un arrêté national interdit par ailleurs la vente et l'usage de feux d'artifice en métropole jusqu'au 12 décembre.",
-            "src": "Tout Montpellier",
-            "url": "https://toutmontpellier.fr/news/montpellier-les-rassemblements-interdits-dans-le-centre-ce-samedi-5-de"
-          },
-          {
-            "titre": "Toulouse : trois cortèges annoncés, aucun déclaré en préfecture",
-            "resume": "Les manifestants contre la vie chère prévoient trois points de départ à Toulouse ce samedi : Esquirol, les Carmes et Jean-Jaurès.",
-            "details": "Aucune de ces manifestations n'a été déclarée auprès de la préfecture de Haute-Garonne. La ville avait déjà connu des perturbations vendredi avec l'Agriparade des agriculteurs. Des perturbations dans le centre sont à prévoir dans l'après-midi.",
-            "src": "Headtopics",
-            "url": "https://fr.headtopics.com/news/manifestation-contre-la-vie-chere-a-toulouse-trois-points-90451519"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Game Awards : Geoff Keighley promet une technologie qui « changera votre avenir »",
-            "resume": "À cinq jours de la cérémonie du 10 décembre, l'organisateur des Game Awards a teasé une première mystérieuse présentée comme une « nouvelle technologie ».",
-            "details": "Le visuel diffusé alimente les hypothèses, plusieurs sites y voyant plutôt un indice vers Judas, le jeu de Ken Levine, sans confirmation. GTA VI mène les nominations avec huit citations, et CD Projekt Red a confirmé une nouvelle présentation de The Witcher 4 lors du show.",
-            "src": "Xboxygen",
-            "url": "https://www.xboxygen.com/News/377057-game-awards-2026-la-mysterieuse-annonce-de-nouvelle-technologie-a-deja-ete-dechiffree"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "La langue des signes née sans professeur",
-        "texte": "Au Nicaragua, une langue entière est apparue sous les yeux des linguistes en moins de dix ans, inventée par des enfants. En 1977, une école spécialisée de Managua accueille une cinquantaine d'enfants sourds, jusque-là isolés dans leurs familles avec de simples gestes domestiques. Après la révolution sandiniste, un centre professionnel ouvre en 1980 et compte plus de 400 élèves en 1983. Les enseignants misent sur la lecture labiale, mais dans la cour et le bus, les élèves fusionnent leurs gestes en un système commun. Invitée en 1986, la linguiste américaine Judy Kegl constate que les plus jeunes, arrivés ensuite, ont doté cette langue d'une grammaire plus riche et régulière que celle de leurs aînés. L'Idioma de Señas de Nicaragua est depuis un cas d'école sur la capacité innée des enfants à créer une langue."
       }
     }
   ]
