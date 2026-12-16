@@ -1,6 +1,119 @@
 {
-  "updatedAt": "2026-12-15T15:33:07Z",
+  "updatedAt": "2026-12-16T03:33:19Z",
   "points": [
+    {
+      "id": "2026-12-16-06",
+      "label": "Point de 6h",
+      "date": "2026-12-16",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-16T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Drone intercepteur : huit industriels en compétition pour les armées",
+            "resume": "Le ministère des Armées a retenu huit entreprises, dont cinq françaises, pour développer un drone intercepteur, selon Opex360 (14 décembre).",
+            "details": "Certains candidats concourent en consortium. Le besoin vise à abattre à moindre coût les drones d'attaque, dont l'usage massif en Ukraine a montré qu'ils saturent les défenses classiques. La mise en concurrence doit déboucher sur une sélection resserrée avant d'éventuelles commandes.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/",
+            "une": true
+          }
+        ],
+        "france": [
+          {
+            "titre": "Budget 2027 : course contre la montre avant l'échéance du 17 décembre",
+            "resume": "Après le rejet de quatre motions de censure lundi, le gouvernement Lecornu vise une adoption définitive du budget vendredi 18 décembre.",
+            "details": "Les recettes du budget de l'État sont considérées comme adoptées ; un nouveau 49.3 a été engagé sur les dépenses et le budget de la Sécurité sociale. Les motions de la gauche ont plafonné à 172 voix, loin des 288 requises, faute de soutien du RN. Le délai constitutionnel de 70 jours expire le 17 décembre, ouvrant en théorie la voie aux ordonnances.",
+            "src": "NosParlementaires",
+            "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Culture : les acteurs du Grand Est redoutent un « plan social massif »",
+            "resume": "Réunis à Nancy mardi 15 décembre, des acteurs culturels de la région ont dit leur crainte de nouvelles coupes dans le budget régional de la culture.",
+            "details": "Ils estiment subir déjà depuis l'an dernier une vague de suppressions d'emplois et de projets. Le budget régional 2027 doit être arbitré dans un contexte de baisse des dotations de l'État aux collectivités.",
+            "src": "France 3 Grand Est",
+            "url": "https://france3-regions.franceinfo.fr/grand-est/"
+          },
+          {
+            "titre": "Reims : la violence recule dans la rue, pas au domicile",
+            "resume": "Le bilan de la sécurité présenté le 15 décembre aux élus rémois fait du domicile le lieu le plus dangereux de la ville.",
+            "details": "Le constat pointe le poids des violences intrafamiliales dans la délinquance enregistrée, alors que les violences sur la voie publique reculent. Il alimente le débat sur les moyens d'accompagnement des victimes.",
+            "src": "France 3 Grand Est",
+            "url": "https://france3-regions.franceinfo.fr/grand-est/"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Noël sans train entre Toulouse et Cahors : la ligne POLT coupée",
+            "resume": "La ligne Paris-Orléans-Limoges-Toulouse est interrompue jusqu'au 29 décembre après le déraillement d'un nouvel Intercités en essai, annonce France 3 Occitanie le 15 décembre.",
+            "details": "Plus aucun train ne circule entre Toulouse et Cahors pendant les fêtes. Les nouvelles rames Intercités doivent remplacer la flotte actuelle de la POLT au cours de 2027, une ligne régulièrement critiquée pour ses pannes et retards.",
+            "src": "France 3 Occitanie",
+            "url": "https://france3-regions.franceinfo.fr/occitanie/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "L'enclave dans l'enclave dans l'enclave",
+        "texte": "Jusqu'en 2015, un champ de jute de moins d'un hectare était le seul territoire au monde enclavé sur trois niveaux. Dahala Khagrabari, parcelle indienne, se trouvait au cœur d'une enclave bangladaise, elle-même logée dans une enclave indienne, le tout entouré par le Bangladesh. Ce casse-tête frontalier, hérité des principautés de Cooch Behar et de Rangpur, comptait au total 162 enclaves : 111 indiennes au Bangladesh et 51 bangladaises en Inde. Signé en 1974, l'accord frontalier ne fut ratifié par l'Inde qu'en 2015, via le 100e amendement de sa Constitution. Dans la nuit du 31 juillet au 1er août 2015, les enclaves furent échangées et quelque 51 000 habitants, jusque-là quasi apatrides, purent choisir leur nationalité."
+      },
+      "lecture": {
+        "en": {
+          "titre": "France puts eight companies in the race for an interceptor drone",
+          "texte": "France's Ministry of the Armed Forces has selected eight companies to develop an interceptor drone, a small aircraft designed to hunt down and destroy enemy drones. Five of the competitors are French, and some of them have teamed up in consortiums to strengthen their bids.\nThe need is urgent. The war in Ukraine has shown that cheap attack drones can overwhelm traditional air defences. Firing an expensive missile at a drone that costs only a few thousand euros is simply not sustainable in the long run. An interceptor drone offers a cheaper answer: it can be launched quickly, chase its target and bring it down.\nBy putting several manufacturers in competition, the ministry hopes to speed up development and keep costs under control. The best projects should then be shortlisted before any large orders are placed.",
+          "vocab": [
+            {
+              "cible": "to hunt down",
+              "fr": "traquer",
+              "ex": "a small aircraft designed to hunt down and destroy enemy drones"
+            },
+            {
+              "cible": "teamed up",
+              "fr": "se sont associés",
+              "ex": "some of them have teamed up in consortiums to strengthen their bids"
+            },
+            {
+              "cible": "bids",
+              "fr": "offres, candidatures",
+              "ex": "some of them have teamed up in consortiums to strengthen their bids"
+            },
+            {
+              "cible": "overwhelm",
+              "fr": "submerger, saturer",
+              "ex": "cheap attack drones can overwhelm traditional air defences"
+            },
+            {
+              "cible": "sustainable",
+              "fr": "tenable, soutenable",
+              "ex": "is simply not sustainable in the long run"
+            },
+            {
+              "cible": "keep costs under control",
+              "fr": "maîtriser les coûts",
+              "ex": "the ministry hopes to speed up development and keep costs under control"
+            },
+            {
+              "cible": "shortlisted",
+              "fr": "présélectionnés",
+              "ex": "The best projects should then be shortlisted before any large orders are placed."
+            }
+          ],
+          "questions": [
+            {
+              "q": "How many of the eight selected companies are French?",
+              "r": "Five of them."
+            },
+            {
+              "q": "Why is an interceptor drone better than a missile against cheap drones?",
+              "r": "Because it is much cheaper, so it is more sustainable."
+            }
+          ],
+          "src": "Opex360",
+          "url": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/"
+        }
+      }
+    },
     {
       "id": "2026-12-15-18",
       "label": "Point de 18h",
@@ -1700,140 +1813,6 @@
       "culture": {
         "sujet": "La fresque du désert effacée au pinceau",
         "texte": "Le mouvement de peinture aborigène le plus célèbre du monde est né sur le mur d'une école, et ce mur a été repeint en blanc trois ans plus tard. En 1971, à Papunya, une communauté du désert central australien, l'instituteur Geoffrey Bardon encourage des anciens à peindre leurs récits du Rêve sur les murs de l'école. Kaapa Tjampitjinpa, Billy Stockman Tjapaltjarri ou Long Jack Phillipus Tjakamarra réalisent alors la fresque « Honey Ant Dreaming », consacrée à la fourmi à miel. Dès 1972, les peintres fondent leur propre coopérative, Papunya Tula Artists, et passent aux toiles et panneaux à motifs de points, conçus pour masquer les éléments sacrés aux non-initiés. En 1974, la fresque originale est recouverte lors de travaux d'entretien du bâtiment. En 2007, la National Gallery of Australia achète la toile « Warlugulong » (1977) de Clifford Possum Tjapaltjarri pour 2,4 millions de dollars australiens, un record à l'époque pour une œuvre aborigène."
-      }
-    },
-    {
-      "id": "2026-12-06-06",
-      "label": "Point de 6h",
-      "date": "2026-12-06",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-12-06T05:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Successeur du Leclerc : Arquus et Michelin proposent un châssis français",
-            "resume": "Un rapport sénatorial relayé le 5 décembre par Opex360 révèle qu'Arquus et Michelin travaillent à un châssis pour le futur char CAPINT.",
-            "details": "Le démonstrateur présenté par KNDS à Eurosatory en juin repose sur un châssis dérivé du Leopard 2A8 allemand, surmonté d'une tourelle française Ascalon. L'alternative décrite viserait un char d'environ 45 tonnes avec tourelle KNDS France et canon de 120 mm, sur un châssis Arquus à chenilles en gomme fournies par Michelin. Plus compact, il serait plus facile à transporter par rail. Aucun contrat n'est signé à ce stade.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/12/05/arquus-et-michelin-ont-lintention-de-developper-un-chassis-pour-le-futur-char-capint-successeur-du-leclerc/",
-            "une": true
-          },
-          {
-            "titre": "Le 43e régiment d'infanterie renaît à Lille pour épauler le 1er Corps",
-            "resume": "L'armée de Terre va réactiver le 43e RI au 1er janvier 2027 pour soutenir l'état-major du 1er Corps d'armée, à la citadelle de Lille.",
-            "details": "Dissous en 2011 lors de la RGPP, le régiment doit compter jusqu'à 500 militaires, avec une montée en puissance étalée sur deux ans. L'annonce a été faite le 3 décembre par le général Benoît Desmeulles. Le 1er Corps d'armée a succédé au Corps de réaction rapide-France le 1er janvier 2026.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/12/05/larmee-de-terre-va-reactiver-le-43e-regiment-dinfanterie-pour-soutenir-letat-major-du-1er-corps-darmee/"
-          },
-          {
-            "titre": "Le SAMP/T NG franco-italien financé pour l'Ukraine par l'argent européen",
-            "resume": "La neuvième tranche du prêt européen de soutien à l'Ukraine finance pour la première fois des sections de défense sol-air SAMP/T NG, rapporte FOB le 5 décembre.",
-            "details": "Sur les 90 milliards d'euros promis pour 2026-2027 via l'Ukraine Support Loan, environ 20 milliards ont déjà été déboursés. Ce prêt impose d'acheter en priorité auprès d'industriels européens, ukrainiens ou de l'EEE, ce qui profite au consortium Eurosam (MBDA-Thales). Le système termine l'année avec une série de commandes.",
-            "src": "FOB",
-            "url": "https://forcesoperations.com/fin-dannee-sur-les-chapeaux-de-roue-pour-le-samp-t-ng/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Vie chère : l'acte VIII ne rassemble que quelques centaines de personnes par ville",
-            "resume": "Samedi 5 décembre, le huitième samedi de mobilisation contre la vie chère a réuni de petits cortèges, de 200 à 300 personnes à Angers ou à Tours.",
-            "details": "À Angers, la manifestation a dégénéré en affrontements avec les CRS en plein marché de Noël, avec des interpellations. À Bordeaux, la préfecture avait interdit tout rassemblement dans l'agglomération. Aucun bilan national du ministère de l'Intérieur n'était encore publié dans la nuit, loin des 550 000 manifestants comptés le 17 octobre.",
-            "src": "Ouest-France",
-            "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-contre-la-vie-chere-a-angers-du-5-decembre-des-affrontements-au-marche-de-noel-des-scenes-de-chaos-dans-le-centre-cdb6f577-ec01-47e5-b18b-b57bf4cee21c"
-          },
-          {
-            "titre": "Dimanche à gauche : Glucksmann à Paris, Roussel dans le Pas-de-Calais",
-            "resume": "Raphaël Glucksmann tient un meeting ce dimanche 6 décembre à La Villette, tandis que Fabien Roussel réunit ses soutiens à Avion.",
-            "details": "Ces deux rendez-vous s'inscrivent dans la précampagne présidentielle, alors que la gauche reste divisée. Le même jour, un rassemblement rue Monsieur-le-Prince à Paris marque les 40 ans de la mort de Malik Oussekine, tué en 1986 lors des manifestations étudiantes.",
-            "src": "Fondation Jean-Jaurès",
-            "url": "https://www.jean-jaures.org/publication/le-calendrier-de-la-fin-dannee-2026-2/"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Nancy : le grand défilé de la Saint-Nicolas a ouvert le week-end",
-            "resume": "Le grand défilé de la Saint-Nicolas s'est élancé samedi soir de la place Carnot vers la place Stanislas, où le maire a remis les clés de la ville au saint patron de la Lorraine.",
-            "details": "Plus de 100 000 visiteurs étaient attendus selon ICI Lorraine, avec une projection en vidéo-mapping sur l'Hôtel de Ville après le cortège. Les animations se poursuivent ce dimanche dans le secteur piéton, place de la Carrière et place Stanislas.",
-            "src": "Ville de Nancy",
-            "url": "https://saint-nicolas.nancy.fr/edition-2026/le-grand-defile-de-saint-nicolas"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Tournefeuille revote après une élection perdue à une voix",
-            "resume": "Les électeurs de Tournefeuille (Haute-Garonne) retournent aux urnes ce dimanche 6 décembre pour une municipale partielle.",
-            "details": "En mars, le socialiste Frédéric Parre l'avait emporté avec 6 262 voix contre 6 261 au centriste Laurent Soulié, avant que l'élection ne soit annulée. Les deux mêmes listes s'affrontent, Stéphane Pérez figurant désormais sur la liste de Frédéric Parre. Un éventuel second tour aurait lieu le 13 décembre.",
-            "src": "Le Journal toulousain",
-            "url": "https://www.lejournaltoulousain.fr/occitanie/haute-garonne/tournefeuille/municipales-a-tournefeuille-le-duel-parre-soulie-sera-rejoue-404630/"
-          },
-          {
-            "titre": "Montpellier : la mobilisation contre la vie chère s'effrite",
-            "resume": "Quelques centaines de personnes seulement se sont réunies samedi 5 décembre places Albert-Ier et Jean-Jaurès, malgré l'interdiction de rassemblement dans le centre.",
-            "details": "Les lycéens et étudiants, moteurs des premiers samedis, étaient peu nombreux selon ICI Hérault. Les manifestants présents disent vouloir poursuivre le mouvement malgré la baisse de participation.",
-            "src": "ICI Occitanie",
-            "url": "https://www.ici.fr/occitanie/herault-34/montpellier/on-n-est-pas-nombreux-mais-suffisamment-a-montpellier-les-manifestants-veulent-que-le-mouvement-continue-2621246"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le géant de granit qui n'a jamais tenu debout",
-        "texte": "Le plus grand monolithe que l'Antiquité ait tenté de dresser ne se trouve pas en Égypte, mais à Aksoum, en Éthiopie. La « Grande Stèle », taillée dans un seul bloc de granite d'environ 33 mètres et 520 tonnes, s'est effondrée et brisée, probablement dès son érection vers le IVe siècle. Comme ses voisines, elle était sculptée pour imiter un immeuble à plusieurs étages, avec fausses portes, fenêtres et poutres en bois figurées dans la pierre. Les blocs étaient extraits à Gobedra, à environ 4 kilomètres, puis acheminés sans roue ni animal de trait connus pour une telle charge. Une autre stèle de 24 mètres, emportée à Rome par l'Italie fasciste en 1937, n'est revenue qu'en 2005, découpée en trois morceaux et transportée par un Antonov An-124, avant d'être redressée en 2008."
-      },
-      "lecture": {
-        "en": {
-          "titre": "A French chassis for France's next tank?",
-          "texte": "France is looking for a successor to its Leclerc main battle tank, which should be retired before 2038. Last June, the defence group KNDS presented a demonstrator called CAPINT. It combines a hull derived from the German Leopard 2A8 with a new French turret.\nHowever, a French Senate report reveals that two French companies, Arquus and Michelin, are working on an alternative. Their tank would weigh about 45 tonnes and carry a 120 mm gun in a KNDS turret. Arquus would design a more compact hull, and Michelin would supply rubber tracks instead of heavy steel ones.\nSupporters argue that a smaller vehicle would be easier to move by rail, since the Leopard sometimes struggles to fit through tunnels. Critics doubt that a brand-new chassis could be ready in time. For now, no contract has been signed, and the army has not made a final decision.",
-          "vocab": [
-            {
-              "cible": "successor",
-              "fr": "successeur",
-              "ex": "France is looking for a successor to its Leclerc main battle tank."
-            },
-            {
-              "cible": "to be retired",
-              "fr": "être retiré du service",
-              "ex": "which should be retired before 2038."
-            },
-            {
-              "cible": "derived from",
-              "fr": "dérivé de",
-              "ex": "It combines a hull derived from the German Leopard 2A8 with a new French turret."
-            },
-            {
-              "cible": "to supply",
-              "fr": "fournir",
-              "ex": "Michelin would supply rubber tracks instead of heavy steel ones."
-            },
-            {
-              "cible": "supporters argue that",
-              "fr": "les partisans font valoir que",
-              "ex": "Supporters argue that a smaller vehicle would be easier to move by rail."
-            },
-            {
-              "cible": "to struggle to",
-              "fr": "avoir du mal à",
-              "ex": "since the Leopard sometimes struggles to fit through tunnels."
-            },
-            {
-              "cible": "to make a decision",
-              "fr": "prendre une décision",
-              "ex": "the army has not made a final decision."
-            }
-          ],
-          "questions": [
-            {
-              "q": "Which companies are working on an alternative chassis?",
-              "r": "Arquus and Michelin."
-            },
-            {
-              "q": "Why could a smaller tank be an advantage?",
-              "r": "It would be easier to transport by rail, especially through tunnels."
-            }
-          ],
-          "src": "Opex360",
-          "url": "https://www.opex360.com/2026/12/05/arquus-et-michelin-ont-lintention-de-developper-un-chassis-pour-le-futur-char-capint-successeur-du-leclerc/"
-        }
       }
     }
   ]
