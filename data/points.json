@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-16T03:33:19Z",
+  "updatedAt": "2026-12-16T09:33:13Z",
   "points": [
+    {
+      "id": "2026-12-16-12",
+      "label": "Point de 12h",
+      "date": "2026-12-16",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-16T11:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Immobilier militaire : naissance de la D2ID, l'externalisation en ligne de mire",
+            "resume": "Un décret publié au Journal officiel du 16 décembre crée la Direction de l'immobilier et de l'infrastructure de défense (D2ID), rattachée au secrétariat général pour l'administration.",
+            "details": "Le texte (décret n° 2026-1178 du 11 décembre) fusionne deux services et confie aussi à la nouvelle direction le logement, l'environnement et la transition énergétique du ministère. La réforme prévoit des transferts d'effectifs et un recours accru à des prestataires privés, ce qui inquiète déjà une partie des militaires, très attentifs à l'état des casernes et des logements.",
+            "src": "Armées.com",
+            "url": "https://armees.com/immobilier-militaire-armees-creation-d2id-externalisation/",
+            "une": true
+          }
+        ],
+        "france": [
+          {
+            "titre": "Hommage à Ginette Kolinka : le grand rabbin presse le RN de s'effacer",
+            "resume": "Invité de franceinfo ce mercredi matin, le grand rabbin Haïm Korsia a estimé que le RN « devrait faire un pas de retrait » lors de l'hommage national de jeudi.",
+            "details": "La rescapée d'Auschwitz-Birkenau, morte le 9 décembre à 101 ans, sera honorée jeudi 17 décembre aux Invalides en présence d'Emmanuel Macron. Sa famille a fait savoir lundi à l'AFP qu'elle s'opposait à la présence de représentants du RN, qui avait annoncé vouloir y assister. En juin, le parti avait respecté une demande similaire de la famille de Marc Bloch.",
+            "src": "franceinfo / AFP",
+            "url": "https://www.dhnet.be/dernieres-depeches/2026/12/14/hommage-a-ginette-kolinka-la-famille-soppose-a-la-presence-de-representants-du-rn-PQGUAGSWWRDXBFMOVDJYDX5ASQ/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le premier roman d'Amérique latine, amputé par la censure",
+        "texte": "Le premier roman d'Amérique latine a été publié sans sa fin : la censure espagnole en avait interdit le dernier tome. El Periquillo Sarniento, de José Joaquín Fernández de Lizardi, paraît à Mexico en 1816, en livraisons, alors que la Nouvelle-Espagne est en pleine guerre d'indépendance. Le récit suit un vaurien qui traverse toutes les couches de la société coloniale, du couvent à la prison, et en dresse une satire mordante. Le quatrième volume, qui contenait notamment une charge contre l'esclavage, fut bloqué par les autorités. Lizardi, surnommé « El Pensador Mexicano » d'après le journal qu'il avait fondé en 1812, mourut de la tuberculose en 1827 sans voir son œuvre complète, publiée seulement en 1830-1831."
+      }
+    },
     {
       "id": "2026-12-16-06",
       "label": "Point de 6h",
@@ -1780,39 +1813,6 @@
       "culture": {
         "sujet": "Le sextant géant enterré de Samarcande",
         "texte": "Au XVe siècle, le meilleur observatoire du monde ne se trouvait ni en Europe ni en Chine, mais à Samarcande, et son instrument principal était creusé dans une colline. Le prince timouride Ulugh Beg y fit bâtir vers 1420 un observatoire dont le sextant méridien, dit « Fakhri », avait un rayon d'environ 40 mètres. Grâce à lui, ses astronomes établirent un catalogue d'un peu plus de 1 000 étoiles, publié vers 1437 dans le Zij-i Sultani, le premier travail de cette ampleur depuis Ptolémée. Ils mesurèrent aussi la durée de l'année sidérale à 365 jours 6 heures 10 minutes 8 secondes, soit moins d'une minute d'écart avec la valeur moderne. Après l'assassinat d'Ulugh Beg en 1449, l'observatoire fut abandonné puis démoli. Il ne fut retrouvé qu'en 1908 par l'archéologue russe Vassili Viatkine, qui dégagea la partie souterraine du sextant, encore visible aujourd'hui."
-      }
-    },
-    {
-      "id": "2026-12-06-12",
-      "label": "Point de 12h",
-      "date": "2026-12-06",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-12-06T11:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Roumanie : 60 soldats français testent une unité de drones de contact",
-            "resume": "À partir de ce dimanche 6 décembre, une soixantaine de militaires français participent à l'exercice multinational EAGLE SPEARHEAD en Roumanie, selon le ministère des Armées.",
-            "details": "L'enjeu principal est d'intégrer une unité de drones de contact dans la manœuvre interarmes, une capacité que l'armée de Terre cherche à généraliser. L'exercice s'inscrit dans la mission AIGLE, où la France est nation-cadre du bataillon multinational de l'OTAN déployé en Roumanie. Il fait partie d'une série d'entraînements de défense collective menés en parallèle, avec PIKNE en Estonie et SKYSHARK 26 sur la façade atlantique.",
-            "src": "Ministère des Armées",
-            "url": "https://www.defense.gouv.fr/operations/points-situation-operations/point-situation-operations-du-jeudi-27-novembre-au-jeudi-03-decembre-2026",
-            "une": true
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Fortnite pulvérise son record avec plus de 18 millions de joueurs",
-            "resume": "L'événement « Out of Time » et le concert de Drake, samedi 5 décembre, ont réuni entre 18 et 19,4 millions de joueurs simultanés selon les sources, avant le lancement ce dimanche de la saison Fortnite Infinite.",
-            "details": "Epic Games revendique plus de 18 millions de participants, le plus grand événement en direct de l'histoire du jeu ; le site de suivi Fortnite.gg relève un pic d'environ 19,4 millions. Le précédent record, 14,3 millions, datait de novembre 2024. La nouvelle saison Infinite introduit un mode à la première personne en battle royale, une première pour ce jeu lancé il y a plus de neuf ans.",
-            "src": "Push Square",
-            "url": "https://www.pushsquare.com/news/2026/12/fortnite-live-event-breaks-concurrent-player-record-adds-fps-mode-in-new-infinite-season"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "La fresque du désert effacée au pinceau",
-        "texte": "Le mouvement de peinture aborigène le plus célèbre du monde est né sur le mur d'une école, et ce mur a été repeint en blanc trois ans plus tard. En 1971, à Papunya, une communauté du désert central australien, l'instituteur Geoffrey Bardon encourage des anciens à peindre leurs récits du Rêve sur les murs de l'école. Kaapa Tjampitjinpa, Billy Stockman Tjapaltjarri ou Long Jack Phillipus Tjakamarra réalisent alors la fresque « Honey Ant Dreaming », consacrée à la fourmi à miel. Dès 1972, les peintres fondent leur propre coopérative, Papunya Tula Artists, et passent aux toiles et panneaux à motifs de points, conçus pour masquer les éléments sacrés aux non-initiés. En 1974, la fresque originale est recouverte lors de travaux d'entretien du bâtiment. En 2007, la National Gallery of Australia achète la toile « Warlugulong » (1977) de Clifford Possum Tjapaltjarri pour 2,4 millions de dollars australiens, un record à l'époque pour une œuvre aborigène."
       }
     }
   ]
