@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-17T09:33:08Z",
+  "updatedAt": "2026-12-17T15:32:51Z",
   "points": [
+    {
+      "id": "2026-12-17-18",
+      "label": "Point de 18h",
+      "date": "2026-12-17",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Un plongeur de la Marine nationale meurt à l'entraînement au large de la Corse",
+            "resume": "Un plongeur de la Marine nationale âgé de 29 ans a perdu la vie lors d'un entraînement au large de la Corse, selon Opex360 ce 17 décembre.",
+            "details": "Le marin avait rejoint la Marine par l'École de maistrance de Saint-Mandrier, qui forme les futurs officiers mariniers. Les circonstances exactes de l'accident doivent encore être établies. Ce décès intervient après celui de deux sapeurs de l'armée de Terre, morts lors d'un exercice en mai.",
+            "src": "Opex360",
+            "url": "https://opex360.com/2026/12/17/un-plongeur-de-la-marine-nationale-a-accidentellement-perdu-la-vie-lors-dun-entrainement-au-large-de-la-corse"
+          },
+          {
+            "titre": "Armée de Terre : un marché de plus de 500 M€ pour des véhicules tout-terrain",
+            "resume": "L'armée de Terre a lancé un appel à candidatures pour un nouveau marché de véhicules tout-terrain légers, dont certains chenillés, rapporte Forces Operations Blog le 17 décembre.",
+            "details": "Le montant global est estimé à plus de 500 millions d'euros. Ce marché vise à renouveler la mobilité légère des unités, un besoin renforcé par les retours d'expérience d'Ukraine sur la dispersion et la mobilité des petites équipes.",
+            "src": "FOB",
+            "url": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre"
+          }
+        ],
+        "france": [
+          {
+            "titre": "Hommage à Ginette Kolinka : Macron cible le « point de détail » de Le Pen",
+            "resume": "Lors de l'hommage national à la rescapée d'Auschwitz, ce jeudi 17 décembre aux Invalides, Emmanuel Macron a dénoncé ceux qui ont voulu réduire les chambres à gaz à « un point de détail de l'histoire ».",
+            "details": "Sans nommer Jean-Marie Le Pen, auteur de la formule en 1987, le chef de l'État a parlé d'une injure intolérable envers les victimes de la Shoah. Des élus du Rassemblement national étaient présents malgré l'opposition de la famille, une présence jugée indécente par plusieurs responsables politiques. Ginette Kolinka est morte le 9 décembre à 101 ans.",
+            "src": "franceinfo",
+            "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-emmanuel-macron-denonce-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-a-un-point-de-detail-de-l-histoire_8333553.html",
+            "une": true
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "L'Alsace atteint 1,95 million d'habitants, tirée par le Bas-Rhin",
+            "resume": "Selon les chiffres de l'Insee publiés ce jeudi 17 décembre et relayés par les DNA, l'Alsace compte désormais 1,95 million d'habitants.",
+            "details": "La croissance est nettement plus marquée dans le Bas-Rhin, autour de 1,17 million d'habitants, que dans le Haut-Rhin, environ 770 000. Les deux départements alsaciens font figure d'exception dans un Grand Est où la population recule dans la plupart des autres départements.",
+            "src": "DNA",
+            "url": "https://www.titrespresse.com/33210972603/alsace-rhin-region"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Vienne, 1881 : le premier estomac qui a survécu au bistouri",
+        "texte": "Le 29 janvier 1881 à Vienne, le chirurgien Theodor Billroth retira une partie de l'estomac d'une femme de 43 ans, Therese Heller, atteinte d'un cancer du pylore, et elle se réveilla. Avant lui, deux tentatives avaient échoué : Jules Péan à Paris en 1879, dont la patiente mourut au bout de quelques jours, puis Ludwik Rydygier en Pologne en 1880, dont le patient ne survécut que quelques heures. Billroth, aidé de ses assistants, raccorda directement le reste de l'estomac au duodénum, montage qui porte encore aujourd'hui le nom de « Billroth I ». Sa patiente vécut environ quatre mois avant de succomber à des métastases au foie, mais l'opération avait prouvé qu'on pouvait ôter une partie du tube digestif et survivre. Quelques années plus tard, son élève Anton von Eiselsberg et d'autres développèrent la variante « Billroth II », toujours enseignée dans les facultés de médecine."
+      }
+    },
     {
       "id": "2026-12-17-12",
       "label": "Point de 12h",
@@ -1775,46 +1824,6 @@
           "src": "France 3 Occitanie",
           "url": "https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/cinq-candidats-a-la-reprise-et-une-commande-de-50-000-obus-pour-relancer-les-forges-de-tarbes-3462434.html"
         }
-      }
-    },
-    {
-      "id": "2026-12-07-18",
-      "label": "Point de 18h",
-      "date": "2026-12-07",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-12-07T17:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "une": true,
-            "titre": "Colère des jeunes : Lecornu promet 100 000 boursiers et 60 000 places",
-            "resume": "Le Premier ministre Sébastien Lecornu a présenté ce lundi 7 décembre, en conférence de presse, ses mesures pour répondre à la mobilisation des lycéens et des étudiants.",
-            "details": "Le gouvernement annonce 60 000 places supplémentaires dans l'enseignement supérieur sur deux ans, dont 30 000 dès l'an prochain, ainsi qu'un audit des places restées vacantes. 100 000 boursiers de plus sont prévus dès l'année prochaine, et le contrôle continu de première doit être allégé avec un « droit à l'erreur ». Ces mesures doivent entrer dans le budget 2027, en plein débat au Parlement ; l'Unef les juge déjà insuffisantes.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Resident Evil : Capcom donne rendez-vous aux Game Awards du 10 décembre",
-            "resume": "Capcom prépare une annonce liée à Resident Evil pour la cérémonie des Game Awards, dans la nuit du 10 au 11 décembre (heure française), selon Gameblog le 7 décembre.",
-            "details": "D'après Gameblog, il s'agirait d'un remake baptisé Resident Evil Veronica, du nom de l'épisode sorti en 2000 sur Dreamcast. La cérémonie se tient au Peacock Theater de Los Angeles ; GTA VI y mène avec huit nominations et Resident Evil Requiem concourt pour le titre de jeu de l'année.",
-            "src": "Gameblog",
-            "url": "https://www.gameblog.fr/jeu-video/ed/news/resident-evil-veronica-annonce-game-awards-2026-teasing-728342"
-          },
-          {
-            "titre": "Gran Turismo 7 offre sept voitures avec sa mise à jour du 10 décembre",
-            "resume": "Polyphony Digital a détaillé le 7 décembre la seconde partie de la mise à jour Spec IV de Gran Turismo 7, attendue le 10 décembre sur PS5.",
-            "details": "La mise à jour ajoute sept voitures gratuites et marque, selon Gameblog, le retour d'un contenu absent de la série depuis treize ans. Sorti en mars 2022, le jeu de Kazunori Yamauchi continue d'être enrichi par des mises à jour régulières.",
-            "src": "Gameblog",
-            "url": "https://www.gameblog.fr/jeu-video/ed/news/gran-turismo-7-mise-a-jour-spec-4-2-trailer-728306"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Onesimus, l'esclave qui apprit à Boston à vaincre la variole",
-        "texte": "En 1721, la meilleure arme de Boston contre la variole venait d'Afrique de l'Ouest, par la bouche d'un homme réduit en esclavage. Vers 1706, Onesimus explique à son propriétaire, le pasteur Cotton Mather, qu'on l'a protégé enfant en lui inoculant le pus d'un malade dans une petite incision : la variolisation, pratiquée de longue date dans sa région d'origine. Quand l'épidémie frappe Boston en 1721, Mather convainc le médecin Zabdiel Boylston de tenter l'expérience, malgré l'hostilité violente d'une partie de la ville : une grenade est même lancée chez Mather. Boylston inocule environ 240 personnes, dont seulement 6 meurent, soit 2,5 %, contre près de 14 % chez les malades « naturels » (844 morts sur environ 5 900 cas). Ces chiffres, publiés à Londres, pèseront dans l'adoption de l'inoculation, 75 ans avant le vaccin de Jenner."
       }
     }
   ]
