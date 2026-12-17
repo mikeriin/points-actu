@@ -1,6 +1,103 @@
 {
-  "updatedAt": "2026-12-16T15:32:45Z",
+  "updatedAt": "2026-12-17T03:33:25Z",
   "points": [
+    {
+      "id": "2026-12-17-06",
+      "label": "Point de 6h",
+      "date": "2026-12-17",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-17T05:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "titre": "Jeudi de grèves : aéroports parisiens, France Télévisions et RER perturbés",
+            "resume": "Plusieurs mouvements sociaux convergent ce jeudi 17 décembre, des aéroports de Roissy et Orly aux antennes de France Télévisions.",
+            "details": "La CGT et FO du groupe ADP ont déposé un préavis couvrant Roissy et Orly du 17 au 20 décembre, à l'approche des départs en vacances ; les pilotes d'Air France ont en revanche levé le leur, qui courait jusqu'au 26. À France Télévisions, la CGT, la CFDT, FO et le SNJ appellent à 24 heures de grève. En Île-de-France, la grève sur la ligne L du Transilien continue de perturber le RER A dans l'ouest.",
+            "src": "Ma vigilance",
+            "url": "https://mavigilance.fr/jour/2026-12-17"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Épidémies hivernales : l'hôpital d'Épinal déclenche son plan blanc",
+            "resume": "L'hôpital Émile-Durkheim d'Épinal a activé mercredi 16 décembre son plan blanc face à l'afflux de patients lié à la situation épidémique.",
+            "details": "Le dispositif permet de rappeler du personnel, de déprogrammer des interventions et de réorganiser les lits. Selon Santé publique France, le Grand Est figure parmi les trois régions les plus touchées par le Covid, alors que la France est entrée en phase épidémique pour la grippe.",
+            "src": "France 3 Grand Est",
+            "url": "https://france3-regions.franceinfo.fr/grand-est/"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "EA fusionne avec le saoudien Savvy pour créer un géant du jeu vidéo",
+            "resume": "Le fonds souverain saoudien PIF a annoncé le 16 décembre la fusion d'Electronic Arts et de Savvy Games Group au sein d'une nouvelle entité, Savvy Entertainment.",
+            "details": "Andrew Wilson dirigera l'ensemble tout en restant patron d'EA, qui continuera d'exister comme marque et société distincte ; son directeur financier Stuart Canfield occupera le même poste dans le nouveau groupe. Savvy Entertainment réunira EA et les autres actifs du PIF, dont Scopely (Monopoly Go) et ESL FACEIT Group. L'opération, qui prolonge le rachat d'EA par un consortium mené par le PIF, reste soumise à l'approbation des régulateurs selon plusieurs médias.",
+            "src": "PC Gamer",
+            "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+            "une": true
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Une pluie d'étoiles de 7 500 tonnes",
+        "texte": "Le dôme du Louvre Abu Dhabi pèse environ 7 500 tonnes, soit à peu près le poids de la tour Eiffel, et semble pourtant flotter au-dessus de l'eau. Conçu par Jean Nouvel et inauguré le 8 novembre 2017, il mesure 180 mètres de diamètre et ne repose que sur quatre piliers dissimulés dans les bâtiments. Sa structure est faite de huit couches superposées, quatre d'acier inoxydable et quatre d'aluminium, percées de 7 850 « étoiles » géométriques toutes différentes. La lumière qui les traverse produit au sol une « pluie de lumière », inspirée des rais de soleil filtrant à travers les palmes des oasis et les toits des souks. Le musée, posé sur l'île de Saadiyat, est le fruit d'un accord intergouvernemental signé en 2007 entre la France et les Émirats arabes unis."
+      },
+      "lecture": {
+        "en": {
+          "titre": "EA and Saudi-backed Savvy join forces to build a gaming giant",
+          "texte": "Electronic Arts, the American publisher behind EA Sports FC and The Sims, is merging with Savvy Games Group, a company owned by Saudi Arabia's Public Investment Fund. Together they will form a new group called Savvy Entertainment, which will also include the mobile studio Scopely and the esports organiser ESL FACEIT Group.\nAndrew Wilson, EA's long-time boss, will run the combined company while remaining in charge of EA. According to the announcement, EA will keep operating as a separate brand, so players should not expect their favourite franchises to change their names overnight.\nThe deal is a major step in Saudi Arabia's strategy to diversify its economy beyond oil and become a key player in entertainment. However, the merger still has to be approved by regulators, and critics are concerned about the growing influence of a state fund over one of the world's biggest game companies.",
+          "vocab": [
+            {
+              "cible": "to merge with",
+              "fr": "fusionner avec",
+              "ex": "Electronic Arts [...] is merging with Savvy Games Group"
+            },
+            {
+              "cible": "to join forces",
+              "fr": "unir ses forces",
+              "ex": "EA and Saudi-backed Savvy join forces to build a gaming giant"
+            },
+            {
+              "cible": "to remain in charge of",
+              "fr": "rester à la tête de",
+              "ex": "will run the combined company while remaining in charge of EA"
+            },
+            {
+              "cible": "overnight",
+              "fr": "du jour au lendemain",
+              "ex": "players should not expect their favourite franchises to change their names overnight"
+            },
+            {
+              "cible": "to diversify",
+              "fr": "diversifier",
+              "ex": "Saudi Arabia's strategy to diversify its economy beyond oil"
+            },
+            {
+              "cible": "to be approved by regulators",
+              "fr": "être autorisé par les autorités de régulation",
+              "ex": "the merger still has to be approved by regulators"
+            },
+            {
+              "cible": "to be concerned about",
+              "fr": "s'inquiéter de",
+              "ex": "critics are concerned about the growing influence of a state fund"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Who will lead Savvy Entertainment?",
+              "r": "Andrew Wilson, who will also stay CEO of EA."
+            },
+            {
+              "q": "What must happen before the merger is complete?",
+              "r": "Regulators have to approve it."
+            }
+          ],
+          "src": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/"
+        }
+      }
+    },
     {
       "id": "2026-12-16-18",
       "label": "Point de 18h",
@@ -1713,101 +1810,6 @@
       "culture": {
         "sujet": "L'étoile invitée du 7 décembre 185",
         "texte": "Il y a 1 841 ans jour pour jour, le 7 décembre 185, des astronomes chinois notaient l'apparition d'une « étoile invitée » dans le ciel austral : c'est la plus ancienne supernova consignée par écrit. Le Livre des Han postérieurs la situe dans l'astérisme de la « Porte du Sud », près des actuelles Alpha et Bêta du Centaure, et la décrit grosse comme « une demi-natte de bambou », changeant de couleurs. Elle resta visible environ huit mois avant de s'éteindre au cours de l'année 186. Les astronomes l'associent aujourd'hui au rémanent RCW 86, une bulle de gaz chaud située à quelque 8 000 années-lumière. En 2011, les données du télescope spatial WISE ont suggéré qu'il s'agissait d'une naine blanche ayant explosé au centre d'une cavité creusée par les vents stellaires, ce qui explique la taille étonnamment grande du rémanent pour son âge."
-      }
-    },
-    {
-      "id": "2026-12-07-06",
-      "label": "Point de 6h",
-      "date": "2026-12-07",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-12-07T05:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "DINAMO : l'armée de Terre veut son propre réseau électrique au combat",
-            "resume": "Zone Militaire détaille le 6 décembre le programme DINAMO, censé permettre à l'armée de Terre de produire, stocker et distribuer de l'électricité au plus près des combats.",
-            "details": "Robots, combat collaboratif, équipements du fantassin, transmissions et guerre électronique font exploser les besoins en énergie sur le terrain. Une première brique, un chargeur universel silencieux pouvant délivrer jusqu'à 3 200 W pour équipements portatifs et véhicules, doit être livrée d'ici la fin de l'année. Enjeu tactique : un point de production fixe devient une cible facile pour un drone bon marché, d'où l'intérêt de micro-réseaux dispersés, mobiles et discrets.",
-            "src": "Zone Militaire",
-            "url": "https://www.opex360.com/2026/12/06/avec-dinamo-larmee-de-terre-pourra-produire-et-distribuer-de-lelectricite-sur-le-champ-de-bataille/"
-          },
-          {
-            "titre": "L'armée de l'Air veut louer des avions de voltige électriques",
-            "resume": "L'armée de l'Air et de l'Espace cherche à louer des avions de voltige à propulsion électrique, rapporte Zone Militaire le 6 décembre.",
-            "details": "Le projet s'inscrit dans la recherche de solutions moins coûteuses et moins dépendantes du carburant pour certaines missions d'entraînement. La formule de la location permet de tester ces appareils sans engager d'achat. Le ministère a mis à jour en octobre sa stratégie énergétique de défense pour l'adapter à l'hypothèse d'un engagement majeur.",
-            "src": "Zone Militaire",
-            "url": "https://www.opex360.com/2026/12/06/larmee-de-lair-de-lespace-veut-louer-des-avions-de-voltige-a-propulsion-electrique/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Colère des jeunes : Lecornu abat ses cartes cet après-midi",
-            "resume": "Le Premier ministre Sébastien Lecornu présente ce lundi 7 décembre, à 15h30, ses « annonces importantes » pour les lycéens et les étudiants mobilisés.",
-            "details": "Rien n'a filtré du contenu, mais il s'est dit prêt à aller plus loin sur les bourses des étudiants des classes moyennes et sur le nombre de places dans le supérieur. Matignon précise que les mesures seront inscrites au budget 2027, en pleine négociation. En octobre, le gouvernement avait déjà promis des places supplémentaires dans le supérieur et le remplacement de Parcoursup ; une nouvelle journée de mobilisation est en préparation pour le 19 décembre.",
-            "src": "Ouest-France",
-            "url": "https://www.ouest-france.fr/education/ecole/colere-des-lyceens-et-des-etudiants-le-premier-ministre-sebastien-lecornu-fera-des-annonces-importantes-lundi-220af716-efb5-11f1-92a4-d1a3d49e8576",
-            "une": true
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "La plus vieille mine du monde est en Eswatini",
-        "texte": "Il y a environ 43 000 ans, des humains creusaient déjà la roche d'une colline d'Eswatini pour en extraire un pigment scintillant. Sur le mont Ngwenya, à la frontière sud-africaine, le site de Lion Cavern a été fouillé dans les années 1960 par Adrian Boshier et Peter Beaumont. Les datations au radiocarbone de charbons de bois retrouvés dans les déblais ont fait remonter l'exploitation à plus de 40 000 ans, ce qui en fait la plus ancienne mine connue. Les mineurs y extrayaient de l'hématite spéculaire, un oxyde de fer brillant probablement utilisé en cosmétique ou lors de rituels, avec des outils de pierre. Ironie de l'histoire : les fouilles ont été menées parce qu'une mine moderne de fer, ouverte en 1964, menaçait le site ; ce gisement a été exploité jusqu'en 1977, notamment pour l'exportation vers le Japon."
-      },
-      "lecture": {
-        "en": {
-          "titre": "Powering the battlefield: the French Army's electricity challenge",
-          "texte": "Modern soldiers do not only need fuel and ammunition. They also need electricity. Robots, drones, radios, night-vision equipment and electronic warfare systems all depend on batteries, and the demand keeps growing. To deal with this, the French Army is developing a programme called DINAMO, designed to produce, store and distribute power close to the front line.\nOne of the first steps is a universal charger for portable equipment and vehicles. It can deliver up to 3,200 watts without making any noise, which matters when troops want to stay hidden. According to the specialist website Zone Militaire, this charger should be delivered by the end of the year.\nHowever, energy also creates new risks. A large, fixed generator is easy to spot, and a cheap drone could destroy it. That is why experts recommend small, mobile and discreet power networks, spread out across the battlefield, so that losing one does not leave a whole unit in the dark.",
-          "vocab": [
-            {
-              "cible": "demand",
-              "fr": "demande, besoin",
-              "ex": "the demand keeps growing"
-            },
-            {
-              "cible": "to deal with",
-              "fr": "faire face à, gérer",
-              "ex": "To deal with this, the French Army is developing a programme called DINAMO"
-            },
-            {
-              "cible": "close to the front line",
-              "fr": "près de la ligne de front",
-              "ex": "designed to produce, store and distribute power close to the front line"
-            },
-            {
-              "cible": "to deliver",
-              "fr": "fournir / livrer",
-              "ex": "It can deliver up to 3,200 watts without making any noise"
-            },
-            {
-              "cible": "to spot",
-              "fr": "repérer",
-              "ex": "A large, fixed generator is easy to spot"
-            },
-            {
-              "cible": "spread out",
-              "fr": "dispersé, réparti",
-              "ex": "spread out across the battlefield"
-            },
-            {
-              "cible": "to leave someone in the dark",
-              "fr": "laisser quelqu'un dans le noir (sans courant)",
-              "ex": "so that losing one does not leave a whole unit in the dark"
-            }
-          ],
-          "questions": [
-            {
-              "q": "Why is a silent charger useful for soldiers?",
-              "r": "Because it helps troops stay hidden from the enemy."
-            },
-            {
-              "q": "Why do experts prefer small, mobile power networks?",
-              "r": "Because a large fixed generator is easy to find and destroy with a cheap drone."
-            }
-          ],
-          "src": "Zone Militaire",
-          "url": "https://www.opex360.com/2026/12/06/avec-dinamo-larmee-de-terre-pourra-produire-et-distribuer-de-lelectricite-sur-le-champ-de-bataille/"
-        }
       }
     }
   ]
