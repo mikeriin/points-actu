@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-18T09:32:45Z",
+  "updatedAt": "2026-12-18T15:33:08Z",
   "points": [
+    {
+      "id": "2026-12-18-18",
+      "label": "Point de 18h",
+      "date": "2026-12-18",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-18T17:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "La Finlande préfère l'obusier israélien ATMOS au CAESAr français",
+            "resume": "Le ministère finlandais de la Défense a autorisé le 17 décembre l'achat d'obusiers ATMOS d'Elbit Systems pour sa défense côtière, écartant le CAESAr de KNDS France.",
+            "details": "Les ATMOS remplaceront les canons côtiers fixes de 130 mm de la Marine finlandaise, jugés trop vulnérables, qui doivent être retirés au début des années 2030. Helsinki estime que l'ATMOS était le seul candidat à remplir toutes ses exigences militaires, avec l'offre économiquement la plus avantageuse ; le ministre Antti Häkkänen a aussi cité le Danemark, qui l'utilise déjà. Nouveau revers export pour le CAESAr, qui faisait figure de favori, après le choix danois de remplacer ses CAESAr 8x8 par des ATMOS.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/18/la-finlande-choisit-lobusier-israelien-atmos-aux-depens-du-caesar-pour-moderniser-sa-defense-cotiere/"
+          }
+        ],
+        "france": [
+          {
+            "une": true,
+            "titre": "Mobilisation du 19 décembre : les préfets bouclent les centres-villes",
+            "resume": "À la veille de la journée de mobilisation contre la vie chère, plusieurs préfectures ont publié ce vendredi des arrêtés interdisant manifestations et carburant à emporter.",
+            "details": "À Lille, tout rassemblement est interdit dans le périmètre du centre-ville, tout comme le port de liquides inflammables. À Grenoble et Clermont-Ferrand, les attroupements sont proscrits en centre-ville samedi, et la vente de carburant en récipient transportable est interdite dans tout le Puy-de-Dôme jusqu'à dimanche 8h. Les autorités craignent des débordements après des appels relayés sur les réseaux sociaux, au lendemain du conseil de défense réuni par Emmanuel Macron.",
+            "src": "France 3 Hauts-de-France",
+            "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/lille/mobilisation-du-19-decembre-manifestation-interdite-controles-renforces-et-dispositif-policier-exceptionnel-a-lille-3468188.html"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Meurtre de Valentin : nouveau rassemblement d'ultradroite interdit à Nîmes",
+            "resume": "La préfète du Gard, Fabienne Decottignies, a interdit le rassemblement que la Ligue du Midi prévoyait dimanche 20 décembre à 15h devant la Maison Carrée.",
+            "details": "La préfecture redoute des propos haineux et de graves troubles à l'ordre public, et prévient que les contrevenants s'exposent à des poursuites. Valentin Rey, employé municipal de 22 ans, a été tué dans une rue de Nîmes dans la nuit du 5 au 6 décembre. Un premier rassemblement, interdit le 13 décembre, avait tout de même réuni environ 500 personnes ; le maire Vincent Bouget avait dénoncé une « récupération nauséabonde ».",
+            "src": "France 3 Occitanie",
+            "url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/meurtre-de-valentin-la-prefecture-interdit-un-nouveau-rassemblement-a-nimes-organise-par-l-ultradroite-3468182.html"
+          },
+          {
+            "titre": "Montpellier et Perpignan sous cloche pour la mobilisation de samedi",
+            "resume": "Les préfectures de l'Hérault et des Pyrénées-Orientales interdisent les rassemblements dans les centres-villes de Montpellier et Perpignan le 19 décembre.",
+            "details": "Dans l'Hérault, l'interdiction court de 8h à 22h à Montpellier, et le transport ou l'usage de carburant en jerrican est proscrit dans tout le département de 6h à minuit, avec un dispositif de sécurité renforcé. Dans les Pyrénées-Orientales, le port et le transport de bidons de carburant restent interdits jusqu'au 4 janvier 2027.",
+            "src": "InfOccitanie",
+            "url": "https://infoccitanie.fr/montpellier-manifestations-interdites-forces-de-lordre-renforcees-un-important-dispositif-de-securite-deploye-ce-samedi/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le bout d'Amérique coincé derrière la frontière",
+        "texte": "Aux États-Unis, des écoliers passent une frontière internationale quatre fois par jour simplement pour aller en classe. Ils vivent à Point Roberts, pointe de terre de l'État de Washington d'environ 13 km² qui n'est reliée au reste du pays que par le Canada. L'anomalie date du traité de l'Oregon de 1846 : Londres et Washington fixent la frontière sur le 49e parallèle sans remarquer que cette ligne coupe en deux la péninsule de Tsawwassen, au sud de Vancouver. Les quelque mille habitants permanents n'ont pas de lycée : au-delà des premières classes, les élèves prennent le bus pour Blaine, à une quarantaine de kilomètres, via deux postes-frontières à l'aller et deux au retour. Pendant la fermeture de la frontière liée au Covid, en 2020-2021, la commune s'est retrouvée presque coupée du monde, ses commerces privés des visiteurs canadiens qui les faisaient vivre."
+      }
+    },
     {
       "id": "2026-12-18-12",
       "label": "Point de 12h",
@@ -1782,30 +1831,6 @@
           "src": "Opex360",
           "url": "https://www.opex360.com/2026/12/08/avec-guepe-un-mirage-2000d-dote-de-la-nacelle-astac-peut-analyser-les-signaux-electromagnetiques-en-temps-reel/"
         }
-      }
-    },
-    {
-      "id": "2026-12-08-18",
-      "label": "Point de 18h",
-      "date": "2026-12-08",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-12-08T17:00:00Z",
-      "sections": {
-        "grandest": [
-          {
-            "une": true,
-            "titre": "Neige et verglas : trois départements lorrains et champenois en vigilance orange",
-            "resume": "Météo-France a placé ce mardi 8 décembre la Meurthe-et-Moselle, la Haute-Marne et les Vosges, ainsi que la Haute-Saône voisine, en vigilance orange neige-verglas pour mercredi à partir de 7 heures.",
-            "details": "Les précipitations débuteront sous forme de neige jusqu'en plaine avant de tourner rapidement en pluies verglaçantes, avec 1 à 3 cm de neige attendus et jusqu'à 5 cm sur le massif vosgien. Ce passage au niveau orange durcit l'alerte jaune émise plus tôt pour un épisode annoncé bref, de mardi soir à mercredi midi, qui touche aussi l'Alsace, la Moselle, la Marne, la Meuse et les Ardennes. Les trajets de mercredi matin sont les plus exposés.",
-            "src": "franceinfo",
-            "url": "https://www.franceinfo.fr/environnement/meteo/la-meurthe-et-moselle-la-haute-marne-la-haute-saone-et-les-vosges-placees-en-vigilance-orange-neige-verglas-a-partir-de-7-heures-demain-matin_8320275.html"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "74 minutes dans l'ombre de la Lune",
-        "texte": "Le 30 juin 1973, un Concorde a poursuivi une éclipse totale de Soleil au-dessus du Sahara et l'a vue durer 74 minutes, au lieu d'à peine plus de sept au sol. Parti de Las Palmas, aux Canaries, le prototype 001 a rejoint l'ombre de la Lune au-dessus de la Mauritanie puis l'a accompagnée vers l'est, au-dessus du Mali et du Niger, à environ Mach 2 et 17 000 mètres d'altitude. Des hublots avaient été percés dans le toit de l'appareil pour que les astronomes embarqués puissent observer la couronne solaire et la chromosphère. Cette éclipse était l'une des plus longues du XXe siècle, et aucune observation aussi prolongée d'une totalité n'avait jamais été réalisée. L'avion, avec ses hublots de toit, est aujourd'hui exposé au musée de l'Air et de l'Espace du Bourget."
       }
     }
   ]
