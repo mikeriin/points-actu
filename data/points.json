@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-18T03:32:59Z",
+  "updatedAt": "2026-12-18T09:32:45Z",
   "points": [
+    {
+      "id": "2026-12-18-12",
+      "label": "Point de 12h",
+      "date": "2026-12-18",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-18T11:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "une": true,
+            "titre": "Manifestations du 19 décembre : Macron réunit un conseil de défense",
+            "resume": "Emmanuel Macron a présidé ce vendredi 18 décembre à 10h un conseil de défense et de sécurité nationale à l'Élysée, à la veille d'une journée de mobilisation jugée « à haut risque ».",
+            "details": "L'exécutif redoute une répétition des débordements du 17 octobre et s'inquiète d'appels à la violence relayés sur les réseaux sociaux. Environ 70 000 policiers et gendarmes seraient mobilisés samedi, avec des rassemblements interdits dans les centres-villes et près des centres commerciaux, dispositif maintenu dimanche. La coordination des gilets jaunes veut en faire un acte contre la vie chère, rejointe possiblement par des organisations de jeunesse, Solidaires et la CGT Paris ; le ministre de l'Intérieur Laurent Nuñez promet des forces de l'ordre « intraitables ».",
+            "src": "CNews",
+            "url": "https://www.cnews.fr/france/2026-12-18/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "L'île baptisée d'après un club de café",
+        "texte": "La terre ferme la plus septentrionale du globe porte le nom d'un club de café de Copenhague. Kaffeklubben Ø, îlot d'environ un kilomètre de long au large du nord du Groenland, se situe vers 83°40′ de latitude nord, à quelque 700 km du pôle Nord. Aperçue par l'explorateur américain Robert Peary en 1900, elle est foulée en 1921 par le géologue danois Lauge Koch, qui la nomme en hommage au cercle du café du Musée minéralogique de Copenhague. Son titre est pourtant contesté : depuis 1978, des expéditions ont repéré plus au nord des bancs de graviers, comme Oodaaq, que la banquise et les tempêtes font apparaître puis disparaître. Faute de stabilité, ces bancs ne sont généralement pas reconnus comme de véritables îles."
+      }
+    },
     {
       "id": "2026-12-18-06",
       "label": "Point de 6h",
@@ -1782,48 +1806,6 @@
       "culture": {
         "sujet": "74 minutes dans l'ombre de la Lune",
         "texte": "Le 30 juin 1973, un Concorde a poursuivi une éclipse totale de Soleil au-dessus du Sahara et l'a vue durer 74 minutes, au lieu d'à peine plus de sept au sol. Parti de Las Palmas, aux Canaries, le prototype 001 a rejoint l'ombre de la Lune au-dessus de la Mauritanie puis l'a accompagnée vers l'est, au-dessus du Mali et du Niger, à environ Mach 2 et 17 000 mètres d'altitude. Des hublots avaient été percés dans le toit de l'appareil pour que les astronomes embarqués puissent observer la couronne solaire et la chromosphère. Cette éclipse était l'une des plus longues du XXe siècle, et aucune observation aussi prolongée d'une totalité n'avait jamais été réalisée. L'avion, avec ses hublots de toit, est aujourd'hui exposé au musée de l'Air et de l'Espace du Bourget."
-      }
-    },
-    {
-      "id": "2026-12-08-12",
-      "label": "Point de 12h",
-      "date": "2026-12-08",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-12-08T11:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "une": true,
-            "titre": "Budget de la Sécu : 49.3 imminent, censure vendredi, adoption visée le 19 décembre",
-            "resume": "Ce mardi 8 décembre, Sébastien Lecornu s'apprête à engager la responsabilité du gouvernement sur le budget de la Sécurité sociale, en nouvelle lecture à l'Assemblée.",
-            "details": "Les débats sont prévus les 8, 9 et 11 décembre ; la motion de censure déjà promise par LFI serait examinée vendredi 11, le règlement imposant 48 heures entre dépôt et vote. Si l'exécutif survit, d'autres 49.3 suivraient sur les recettes, les dépenses et la lecture définitive, avec une adoption des deux budgets visée au 19 décembre. Le recours aux ordonnances reste une option de repli.",
-            "src": "Affiches Parisiennes",
-            "url": "https://mesinfos.fr/75000-paris/budget-2027-sebastien-lecornu-pret-a-degainer-le-493-des-ce-mardi-a-l-assemblee-344800.html"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Neige sur l'Alsace et la Lorraine : un épisode bref mais glissant",
-            "resume": "Quelques centimètres de neige sont attendus mardi 8 décembre en Alsace, tandis que six départements du nord-est sont en vigilance jaune neige-verglas.",
-            "details": "Selon un météorologue cité par France 3, on attend environ 1 cm à Strasbourg, 2 cm à Haguenau et 3 à 5 cm sur les reliefs, surtout en début de matinée. La Moselle, la Meurthe-et-Moselle, la Meuse, la Marne et les Ardennes figurent parmi les départements en jaune. Les températures repassent au-dessus de zéro dès mercredi soir ; la veille, de la « neige industrielle » liée à la pollution avait blanchi des toits en Moselle et à Strasbourg.",
-            "src": "France 3 Grand Est",
-            "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/neige-en-alsace-pourquoi-ca-ne-va-pas-durer-3462101.html"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Pic de froid : jusqu'à -8 °C sur l'Aubrac et la Margeride",
-            "resume": "Le pic de froid annoncé par Météo-France pour ce mardi 8 décembre se traduit par de fortes gelées sur les reliefs de l'Aveyron et de la Lozère.",
-            "details": "Le thermomètre descend entre -5 et -8 °C sur les plateaux de l'Aubrac et de la Margeride, avec des gelées jusqu'en plaine au lever du jour. Aucune vigilance orange n'est en cours dans la région ; la remontée des températures est attendue à partir de mercredi.",
-            "src": "InfOccitanie",
-            "url": "https://infoccitanie.fr/meteo-nouvelles-gelees-au-programme-ce-mardi-en-occitanie/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le code qui faisait payer une dent deux sicles",
-        "texte": "Trois siècles avant Hammurabi et sa loi du talion, un roi sumérien punissait déjà les coups et blessures par de simples amendes en argent. Le code d'Ur-Nammu, fondateur de la IIIe dynastie d'Ur vers 2112 av. J.-C., est le plus ancien recueil de lois connu à ce jour. Ses premiers fragments, une tablette exhumée à Nippur, n'ont été identifiés qu'en 1952 par l'assyriologue Samuel Noah Kramer dans les réserves du musée d'Istanbul. On y lit qu'un homme qui tranche le pied d'un autre doit payer 10 sicles d'argent, et 2 sicles pour une dent cassée. Là où le code d'Hammurabi, vers 1754 av. J.-C., exigera « œil pour œil », Ur-Nammu tarifait donc le préjudice : une logique d'indemnisation étonnamment moderne."
       }
     }
   ]
