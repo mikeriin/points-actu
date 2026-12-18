@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-17T15:32:51Z",
+  "updatedAt": "2026-12-18T03:32:59Z",
   "points": [
+    {
+      "id": "2026-12-18-06",
+      "label": "Point de 6h",
+      "date": "2026-12-18",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-18T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "une": true,
+            "titre": "Le Rafale aura son SCALP Mk II, missile de croisière dopé d'ici 2029",
+            "resume": "La DGA a notifié jeudi 17 décembre à MBDA, via l'OCCAR, le contrat de développement et de production du missile de croisière SCALP Mk II.",
+            "details": "Destiné aux Rafale de l'armée de l'Air et de l'Espace et de la Marine, il doit entrer en service d'ici 2029. Portée nettement accrue (aucun chiffre officiel), ogive unitaire à la place de la charge tandem BROACH, nouveau capteur et navigation résistante au brouillage GPS. Le Royaume-Uni ne s'associe pas à cette commande, dont le volume n'a pas été dévoilé.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/"
+          }
+        ],
+        "france": [
+          {
+            "titre": "Budgets 2027 : dernière ligne droite pour Lecornu après deux ultimes 49.3",
+            "resume": "Le délai constitutionnel de 70 jours pour l'examen du budget a expiré jeudi 17 décembre à minuit ; l'adoption définitive des budgets de l'État et de la Sécurité sociale est attendue ce vendredi.",
+            "details": "Le Premier ministre a engagé la responsabilité du gouvernement le 16 décembre sur les deux textes. Les motions de censure déposées par la gauche n'ont jusqu'ici jamais approché les 288 voix nécessaires, le RN refusant de les voter. Le dépassement du délai n'empêche pas d'aller au bout de la procédure.",
+            "src": "Journal du Net",
+            "url": "https://www.journaldunet.com/business/action-publique/1560583-sebastien-lecornu-declenche-deux-derniers-49-3-sur-les-budgets-de-2027/"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Orphelins de Malgré-nous : l'indemnisation encore sacrifiée par le 49.3",
+            "resume": "L'indemnisation des orphelins d'incorporés de force d'Alsace et de Moselle, votée par l'Assemblée puis le Sénat, a été écartée du budget 2027 retenu par le gouvernement.",
+            "details": "C'est la deuxième année consécutive que la mesure disparaît lors du passage au 49.3, après le budget 2026. Son coût est estimé à 31 millions d'euros. Le député du Bas-Rhin Emmanuel Fernandes (LFI), à l'origine de l'amendement, dénonce une injustice et promet de revenir à la charge.",
+            "src": "France 3 Grand Est",
+            "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/l-indemnisation-des-malgre-nous-une-nouvelle-fois-ecartee-du-budget-de-l-etat-3467171.html"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Évasion en plein jour à Seysses : le détenu toujours en fuite",
+            "resume": "Un détenu de la maison d'arrêt de Seysses (Haute-Garonne) s'est évadé jeudi 17 décembre vers 10h en escaladant un portail, au moment où les surveillants venaient le chercher.",
+            "details": "Incarcéré pour violences sur sa compagne et vols de voitures de luxe, il devait être remis à l'Allemagne. Hélicoptère et équipes cynophiles ont été mobilisés ; sa compagne a été placée sous protection de la gendarmerie. Un syndicat pénitentiaire affirme avoir alerté à plusieurs reprises sur ce quartier.",
+            "src": "France 3 Occitanie",
+            "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/il-s-evade-de-la-prison-de-seysses-en-plein-jour-un-helicoptere-et-des-chiens-a-ses-trousses-3467942.html"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Sony ne presse pas la PS6 : la PS5 se vend encore bien",
+            "resume": "Le PDG de Sony, Hiroki Totoki, a expliqué dans un entretien investisseurs publié le 17 décembre que la PS5 se vend assez bien pour ne pas précipiter sa remplaçante.",
+            "details": "Ces propos éloignent la perspective d'une PS6 en 2027. Le contexte pèse : la hausse du coût des composants, mémoire en tête, fait craindre un prix de lancement très élevé pour la prochaine génération.",
+            "src": "TechPowerUp",
+            "url": "https://techpowerup.com/355916/sony-says-the-ps5-is-still-selling-so-the-ps6-can-wait"
+          },
+          {
+            "titre": "GameMaker licencie et se recentre sur une équipe réduite",
+            "resume": "Opera, maison mère du moteur GameMaker, a annoncé le 17 décembre des licenciements et une restructuration de l'équipe.",
+            "details": "Le nombre de postes supprimés n'a pas été communiqué. Le moteur, très utilisé par les studios indépendants, continue d'être développé ; aucun changement de prix ni de feuille de route n'est annoncé, mais l'éditeur dit devoir revoir son modèle économique.",
+            "src": "PC Gamer",
+            "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le train jaune qui ausculte le Shinkansen",
+        "texte": "Pendant des décennies, apercevoir un Shinkansen jaune vif passait au Japon pour un porte-bonheur. Surnommé « Doctor Yellow », ce train d'inspection ne transporte aucun passager : il mesure en roulant à grande vitesse l'état des voies, de la caténaire et de la signalisation de la ligne Tōkaidō-San'yō. Ses horaires n'étant pas publiés, des passionnés se relaient pour signaler ses passages, d'où sa réputation de rareté. La rame T4 de la série 923, en service depuis 2001, a été retirée en janvier 2025, et la dernière rame doit suivre vers 2027. Les mesures seront désormais assurées par des capteurs installés sur des N700S commerciaux, qui inspectent la ligne tout en transportant des voyageurs."
+      },
+      "lecture": {
+        "en": {
+          "titre": "France orders a smarter cruise missile for the Rafale",
+          "texte": "France has signed a contract to develop and build a new version of its SCALP cruise missile. The defence procurement agency, the DGA, awarded the deal to the European missile maker MBDA on 17 December 2026.\nThe SCALP Mk II is designed to fly much further than the current model, although the exact range has not been disclosed. It will carry a single, more powerful warhead and a new sensor. Above all, its navigation system is built to keep working even when enemies jam GPS signals, a threat that has become common since the war in Ukraine.\nThe missile is expected to enter service with Rafale fighter jets of both the Air and Space Force and the Navy by 2029. Unlike earlier versions, this programme does not include the United Kingdom, and the number of missiles ordered remains confidential.",
+          "vocab": [
+            {
+              "cible": "to award a deal",
+              "fr": "attribuer un contrat",
+              "ex": "The defence procurement agency, the DGA, awarded the deal to the European missile maker MBDA on 17 December 2026."
+            },
+            {
+              "cible": "to disclose",
+              "fr": "révéler, divulguer",
+              "ex": "although the exact range has not been disclosed."
+            },
+            {
+              "cible": "warhead",
+              "fr": "ogive, charge militaire",
+              "ex": "It will carry a single, more powerful warhead and a new sensor."
+            },
+            {
+              "cible": "to jam",
+              "fr": "brouiller",
+              "ex": "its navigation system is built to keep working even when enemies jam GPS signals"
+            },
+            {
+              "cible": "to enter service",
+              "fr": "entrer en service",
+              "ex": "The missile is expected to enter service with Rafale fighter jets"
+            },
+            {
+              "cible": "unlike",
+              "fr": "contrairement à",
+              "ex": "Unlike earlier versions, this programme does not include the United Kingdom"
+            },
+            {
+              "cible": "to remain confidential",
+              "fr": "rester confidentiel",
+              "ex": "the number of missiles ordered remains confidential."
+            }
+          ],
+          "questions": [
+            {
+              "q": "Why is the new navigation system important?",
+              "r": "Because it keeps working when enemies jam GPS signals."
+            },
+            {
+              "q": "When should the SCALP Mk II enter service?",
+              "r": "By 2029, on Rafale jets of the Air and Space Force and the Navy."
+            }
+          ],
+          "src": "Opex360",
+          "url": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/"
+        }
+      }
+    },
     {
       "id": "2026-12-17-18",
       "label": "Point de 18h",
@@ -1702,128 +1824,6 @@
       "culture": {
         "sujet": "Le code qui faisait payer une dent deux sicles",
         "texte": "Trois siècles avant Hammurabi et sa loi du talion, un roi sumérien punissait déjà les coups et blessures par de simples amendes en argent. Le code d'Ur-Nammu, fondateur de la IIIe dynastie d'Ur vers 2112 av. J.-C., est le plus ancien recueil de lois connu à ce jour. Ses premiers fragments, une tablette exhumée à Nippur, n'ont été identifiés qu'en 1952 par l'assyriologue Samuel Noah Kramer dans les réserves du musée d'Istanbul. On y lit qu'un homme qui tranche le pied d'un autre doit payer 10 sicles d'argent, et 2 sicles pour une dent cassée. Là où le code d'Hammurabi, vers 1754 av. J.-C., exigera « œil pour œil », Ur-Nammu tarifait donc le préjudice : une logique d'indemnisation étonnamment moderne."
-      }
-    },
-    {
-      "id": "2026-12-08-06",
-      "label": "Point de 6h",
-      "date": "2026-12-08",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-12-08T05:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Budget 2027 : Vautrin défend munitions, drones et guerre électronique au Sénat",
-            "resume": "Lundi 7 décembre, la ministre des Armées Catherine Vautrin a plaidé devant les sénateurs pour le renforcement des capacités militaires inscrit au budget 2027.",
-            "details": "Elle a cité comme priorités les munitions, les drones, les frappes dans la profondeur et la guerre électronique, en s'appuyant sur les leçons de l'Ukraine et du Moyen-Orient. Le projet de loi de finances prévoit 63,4 milliards d'euros hors pensions pour la mission Défense, soit environ 6,4 milliards de plus qu'en 2026 à périmètre constant. La ministre avait averti qu'un retard du budget bloquerait les nouvelles commandes.",
-            "src": "Anadolu",
-            "url": "https://www.aa.com.tr/fr/politique/budget-2027-catherine-vautrin-plaide-au-s%C3%A9nat-pour-renforcer-les-capacit%C3%A9s-militaires-francaises/4150460"
-          },
-          {
-            "titre": "Successeur du Leclerc : Arquus propose un char moyen de 45 tonnes",
-            "resume": "Arquus a mis sur la table, selon Meta-Defense le 7 décembre, un châssis national et un char moyen d'environ 45 tonnes pour le programme CAPINT.",
-            "details": "Le CAPINT (capacité intermédiaire) est désormais l'hypothèse privilégiée par l'exécutif pour succéder au Leclerc, d'après les récentes déclarations de la ministre. La filiale de John Cockerill avançait déjà l'idée d'un châssis développé avec Michelin. La proposition bouscule l'approche de la DGA et ouvre la concurrence face aux solutions existantes.",
-            "src": "Meta-Defense",
-            "url": "https://meta-defense.fr/2026/12/07/arquus-chassis-char-intermediaire"
-          }
-        ],
-        "france": [
-          {
-            "une": true,
-            "titre": "Budget de la Sécu : premier 49.3 attendu ce mardi à l'Assemblée",
-            "resume": "Revenu lundi 7 décembre en nouvelle lecture à l'Assemblée, le budget de la Sécurité sociale devrait être adopté par 49.3 dès ce mardi 8 décembre, ouvrant la voie à une motion de censure.",
-            "details": "Faute d'accord en commission mixte paritaire, Sébastien Lecornu veut faire passer ses budgets avant Noël avec un déficit de 5 % en 2027 ; plusieurs 49.3 seraient nécessaires au total pour la Sécu et l'État. LFI a annoncé une motion de censure, examinée au plus tôt vendredi. Le RN dit pouvoir s'abstenir si le budget est « réversible » et le PS attend des gestes du gouvernement avant de trancher.",
-            "src": "LCP",
-            "url": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Francis Heaulme, le « routard du crime », meurt en prison à Ensisheim",
-            "resume": "Le tueur en série Francis Heaulme, 67 ans, a été retrouvé mort lundi 7 décembre dans sa cellule de la maison centrale d'Ensisheim (Haut-Rhin).",
-            "details": "Né à Metz, il avait été condamné pour onze meurtres commis entre 1984 et 1992, dont celui de deux enfants à Montigny-lès-Metz. Les premières constatations ne révèlent pas l'intervention d'un tiers et des examens médico-légaux sont en cours ; il avait été hospitalisé à Nancy en avril. Il devait encore être jugé aux assises pour un douzième meurtre : sa mort éteint l'action publique et prive les familles de procès.",
-            "src": "ICI Alsace",
-            "url": "https://www.ici.fr/grand-est/alsace-cea/ensisheim/mort-de-francis-heaulme-aucun-element-ne-revele-l-intervention-d-un-tiers-des-constatations-medico-legales-en-cours-1215798"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Forges de Tarbes : cinq repreneurs en lice pour la dernière usine d'obus",
-            "resume": "Lors d'une audience au tribunal de commerce de Tarbes le 7 décembre, cinq offres de reprise ont été recensées pour les Forges de Tarbes, en redressement judiciaire depuis fin octobre.",
-            "details": "Deux candidats sont français, le lyonnais CMW et le stéphanois Setforge, les trois autres sont étrangers. L'usine est la seule en France à fabriquer des corps d'obus de 155 mm et KNDS est son unique client ; l'État a commandé en novembre 50 000 obus à KNDS pour soutenir l'activité. La décision sur le repreneur est attendue fin décembre.",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/cinq-candidats-a-la-reprise-et-une-commande-de-50-000-obus-pour-relancer-les-forges-de-tarbes-3462434.html"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Plus de 200 studios de jeu vidéo fermés depuis 2022",
-            "resume": "Le suivi tenu par Amir Satvat recense 203 fermetures de studios depuis 2022, selon un décompte publié le 8 décembre.",
-            "details": "Près de 89 % des studios fermés étaient implantés en Amérique du Nord ou en Europe. L'année 2026 a été marquée par de lourdes coupes, de la fermeture de BioWare par EA à la faillite de PlayerUnknown Productions début décembre. En France, le sort d'Arkane Lyon (217 emplois) reste suspendu à une vente par Microsoft.",
-            "src": "Power Up Gaming",
-            "url": "https://powerupgaming.co.uk/2026/12/08/game-studio-closures-203-amir-satvat"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le village qui négocie en sifflant",
-        "texte": "Dans la Sierra Mazateca, au nord de l'État d'Oaxaca, au Mexique, des hommes peuvent marchander une cargaison entière sans prononcer un mot, rien qu'en sifflant. Le mazatèque est une langue tonale : la hauteur de la voix y change le sens des mots, si bien qu'un sifflement qui reproduit la mélodie et le rythme des syllabes suffit à transmettre des phrases complètes. Le linguiste américain George M. Cowan a décrit le phénomène en 1948 dans la revue Language, sous le titre « Mazateco Whistled Speech ». Il y rapporte qu'un homme a conclu à distance, entièrement en sifflant, une vente de feuilles de maïs avec un passant sur le sentier. Cette « parole sifflée » sert surtout d'une colline à l'autre, là où la voix porte mal. Le mazatèque compte encore plus de 200 000 locuteurs."
-      },
-      "lecture": {
-        "en": {
-          "titre": "France's last shell factory looks for a new owner",
-          "texte": "In the south-west of France, a small factory has become a big question for the country's defence. The Forges de Tarbes is the only plant in France that makes the steel bodies of 155mm artillery shells, but it went into receivership at the end of October.\nOn 7 December, a commercial court in Tarbes heard that five companies want to take over the site. Two of them are French: CMW, based in Lyon, and Setforge, from Saint-Étienne. The other three bidders come from abroad, which worries some local officials who want to keep this strategic know-how in French hands.\nThe factory has only one customer, the arms maker KNDS. To keep production running, the French state ordered 50,000 shells from KNDS in November. A decision on the new owner is expected at the end of December, at a time when the war in Ukraine has shown how quickly armies can run out of ammunition.",
-          "vocab": [
-            {
-              "cible": "went into receivership",
-              "fr": "a été placée en redressement judiciaire",
-              "ex": "but it went into receivership at the end of October."
-            },
-            {
-              "cible": "take over",
-              "fr": "reprendre (une entreprise)",
-              "ex": "five companies want to take over the site."
-            },
-            {
-              "cible": "bidders",
-              "fr": "candidats à la reprise / enchérisseurs",
-              "ex": "The other three bidders come from abroad"
-            },
-            {
-              "cible": "know-how",
-              "fr": "savoir-faire",
-              "ex": "who want to keep this strategic know-how in French hands."
-            },
-            {
-              "cible": "arms maker",
-              "fr": "fabricant d'armes",
-              "ex": "The factory has only one customer, the arms maker KNDS."
-            },
-            {
-              "cible": "keep production running",
-              "fr": "maintenir la production",
-              "ex": "To keep production running, the French state ordered 50,000 shells"
-            },
-            {
-              "cible": "run out of",
-              "fr": "être à court de",
-              "ex": "how quickly armies can run out of ammunition."
-            }
-          ],
-          "questions": [
-            {
-              "q": "Why is the Forges de Tarbes factory important for France?",
-              "r": "It is the only plant in France that makes the bodies of 155mm artillery shells."
-            },
-            {
-              "q": "What did the French state do to support production?",
-              "r": "It ordered 50,000 shells from KNDS, the factory's only customer."
-            }
-          ],
-          "src": "France 3 Occitanie",
-          "url": "https://france3-regions.franceinfo.fr/occitanie/hautes-pyrenees/tarbes/cinq-candidats-a-la-reprise-et-une-commande-de-50-000-obus-pour-relancer-les-forges-de-tarbes-3462434.html"
-        }
       }
     }
   ]
