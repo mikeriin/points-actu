@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-18T15:33:08Z",
+  "updatedAt": "2026-12-19T03:33:21Z",
   "points": [
+    {
+      "id": "2026-12-19-06",
+      "label": "Point de 6h",
+      "date": "2026-12-19",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-19T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Le Danemark remet un milliard d'euros sur le SAMP/T NG franco-italien",
+            "resume": "Le ministère danois de la Défense a annoncé le 18 décembre un investissement supplémentaire d'environ 1 milliard d'euros pour acquérir davantage de systèmes SAMP/T NG, et prévoit de produire des missiles ASTER 30.",
+            "details": "Copenhague avait choisi au printemps ce système de défense aérienne d'Eurosam (MBDA et Thales) plutôt que le Patriot américain, pour des premières livraisons attendues en 2028. Cette nouvelle commande, assortie d'une production locale d'ASTER 30, conforte la filière européenne au moment où les cadences de missiles sont un enjeu majeur. Une bonne nouvelle pour l'industrie française, au lendemain du revers du CAESAr en Finlande.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/"
+          },
+          {
+            "titre": "Six ans après les deux premiers, un troisième VADOR rejoint l'armée de l'Air",
+            "resume": "L'armée de l'Air et de l'Espace a reçu son troisième avion léger de surveillance et de renseignement VADOR, selon Opex360 le 18 décembre.",
+            "details": "Basé sur le bimoteur Beechcraft King Air 350, le VADOR emporte des capteurs d'imagerie et de renseignement électromagnétique, au profit notamment de la Direction du renseignement militaire. Les deux premiers exemplaires avaient été livrés en 2020 ; la livraison du troisième, un temps avancée à 2023, a pris un net retard. Le programme ALSR vise à terme une flotte de huit appareils.",
+            "src": "Opex360",
+            "url": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/"
+          }
+        ],
+        "france": [
+          {
+            "une": true,
+            "titre": "Fin du feuilleton budgétaire : Lecornu survit et fait adopter ses budgets",
+            "resume": "Les budgets 2027 de l'État et de la Sécurité sociale ont été définitivement adoptés vendredi 18 décembre, après le rejet par l'Assemblée des quatre dernières motions de censure.",
+            "details": "Le gouvernement de Sébastien Lecornu avait engagé le 49.3 sur les deux textes ; les motions de la gauche ont échoué faute de soutien du Rassemblement national, très loin du seuil de 288 voix. Le Sénat avait rejeté le budget sans l'examiner deux jours plus tôt, signe des tensions avec la droite sénatoriale. Les textes doivent encore être promulgués, après un éventuel passage devant le Conseil constitutionnel.",
+            "src": "Ouest-France",
+            "url": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-face-a-quatre-ultimes-motions-de-censure-avant-de-clore-le-feuilleton-budgetaire-4cddbe4a-1755-4e1c-977a-b703602b34c5"
+          },
+          {
+            "titre": "Journée contre la vie chère : 70 000 policiers et gendarmes sur le pont",
+            "resume": "La mobilisation contre la vie chère, portée par des Gilets jaunes, la CGT et des organisations de jeunesse, a lieu ce samedi 19 décembre partout en France.",
+            "details": "Le ministre de l'Intérieur Laurent Nuñez juge la journée « à risque » et redoute une répétition des violences du 17 octobre. À Paris, un parcours est prévu et 104 stations Vélib' sont fermées ; de nombreuses villes interdisent les rassemblements en centre-ville. Les syndicats restent divisés sur l'appel, et le mouvement montre des signes d'essoufflement.",
+            "src": "France 3",
+            "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/manifestation-du-19-decembre-a-paris-parcours-stations-de-metro-et-velib-fermees-dispositif-de-securite-a-quoi-s-attendre-ce-samedi-3468620.html"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Fort Conger, la maison trop grande pour l'Arctique",
+        "texte": "En 1900, l'explorateur Robert Peary démonta une maison polaire pour en construire trois plus petites, parce que la grande était impossible à chauffer. Cette maison, Fort Conger, avait été montée en août 1881 sur l'île d'Ellesmere, dans l'Arctique canadien, par l'expédition américaine d'Adolphus Greely, dans le cadre de la première Année polaire internationale (1882-1883), qui réunissait une douzaine de pays. Préfabriquée et apportée par bateau, cette longue bâtisse de bois devait abriter 25 hommes pendant deux hivers d'observations scientifiques. Faute de ravitaillement, l'expédition dut l'abandonner en 1883 : seuls six hommes survécurent au sauvetage de 1884. Peary, de passage pour ses tentatives vers le pôle Nord, réutilisa le bois pour des huttes plus compactes, plus faciles à garder au chaud. Les vestiges de ces huttes, toujours visibles, sont aujourd'hui protégés comme site patrimonial au Canada."
+      },
+      "lecture": {
+        "en": {
+          "titre": "Denmark doubles down on a European air-defence shield",
+          "texte": "Denmark has decided to spend about one billion euros more on SAMP/T NG, a Franco-Italian air-defence system. The Danish defence ministry announced the decision on 18 December. Earlier this year, Copenhagen chose this European system instead of the American Patriot, and the first units are expected to arrive in 2028.\nThe new deal goes further than simply buying more launchers. Denmark also plans to produce ASTER 30 missiles, the interceptors used by the system. This matters because the war in Ukraine has shown that air-defence missiles run out quickly, and European factories are struggling to keep up with demand.\nFor the French defence industry, the news comes at a good moment. Only a day earlier, Finland had turned down the French CAESAr howitzer in favour of an Israeli rival. Analysts say Denmark's choice shows that some European countries are now willing to rely on European suppliers for their security.",
+          "vocab": [
+            {
+              "cible": "doubles down on",
+              "fr": "redouble d'efforts sur, mise encore plus sur",
+              "ex": "Denmark doubles down on a European air-defence shield"
+            },
+            {
+              "cible": "instead of",
+              "fr": "au lieu de",
+              "ex": "Copenhagen chose this European system instead of the American Patriot"
+            },
+            {
+              "cible": "run out",
+              "fr": "s'épuiser, venir à manquer",
+              "ex": "air-defence missiles run out quickly"
+            },
+            {
+              "cible": "struggling to keep up with",
+              "fr": "avoir du mal à suivre",
+              "ex": "European factories are struggling to keep up with demand"
+            },
+            {
+              "cible": "turned down",
+              "fr": "refuser, rejeter",
+              "ex": "Finland had turned down the French CAESAr howitzer"
+            },
+            {
+              "cible": "in favour of",
+              "fr": "au profit de",
+              "ex": "in favour of an Israeli rival"
+            },
+            {
+              "cible": "rely on",
+              "fr": "compter sur, dépendre de",
+              "ex": "willing to rely on European suppliers for their security"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which system did Denmark reject when it first chose SAMP/T NG?",
+              "r": "The American Patriot system."
+            },
+            {
+              "q": "Why is producing ASTER 30 missiles important?",
+              "r": "Because air-defence missiles run out quickly and factories struggle to meet demand."
+            }
+          ],
+          "src": "Opex360",
+          "url": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/"
+        }
+      }
+    },
     {
       "id": "2026-12-18-18",
       "label": "Point de 18h",
@@ -1727,110 +1829,6 @@
       "culture": {
         "sujet": "Le calife qui fit arpenter la Terre",
         "texte": "Vers 830, deux équipes de savants sont parties à pied dans des directions opposées, au nord et au sud, à travers la plaine de Sinjar, dans l'actuel Irak, jusqu'à voir l'étoile Polaire monter ou descendre d'exactement un degré. La mission avait été commandée par le calife abbasside al-Ma'mun, protecteur de la Maison de la sagesse de Bagdad, qui voulait vérifier les chiffres hérités des Grecs. Les arpenteurs mesuraient la distance à la corde, en plantant des piquets tout au long du chemin. Ils obtinrent 56 milles arabes et deux tiers pour un degré de méridien, soit environ 111,8 km si l'on retient un mille de 1 973 mètres. Multiplié par 360, cela donne une circonférence terrestre d'environ 40 250 km, à moins de 1 % de la valeur réelle (environ 40 008 km d'un pôle à l'autre)."
-      }
-    },
-    {
-      "id": "2026-12-09-06",
-      "label": "Point de 6h",
-      "date": "2026-12-09",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-12-09T05:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "GUEPE : le Mirage 2000D décrypte les signaux radar en plein vol",
-            "resume": "Le 8 décembre, Opex360 a détaillé GUEPE, un système qui permet à l'équipage d'un Mirage 2000D d'analyser en vol les émissions électromagnétiques captées par la nacelle ASTAC.",
-            "details": "Jusqu'ici, les données de l'ASTAC (Analyseur de signaux tactiques) n'étaient exploitées qu'après l'atterrissage. Selon le Centre d'expertise aérienne militaire (CEAM), l'analyse en temps réel permet de mieux apprécier la situation tactique, d'adapter la trajectoire et d'accélérer l'exploitation du renseignement. Une version précurseure du logiciel a déjà servi lors de missions de l'OTAN au-dessus de la mer Noire.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/12/08/avec-guepe-un-mirage-2000d-dote-de-la-nacelle-astac-peut-analyser-les-signaux-electromagnetiques-en-temps-reel/"
-          },
-          {
-            "titre": "La DGA commande plusieurs milliers de mini-PC à une PME française",
-            "resume": "Le 8 décembre, Logic Instrument a annoncé que sa filiale ELEXO avait été retenue par la DGA pour fournir plusieurs milliers de mini-PC dans le cadre de l'appel d'offres ACEMO 2027.",
-            "details": "Le même communiqué fait état d'un second contrat attribué par l'OTAN. Ces équipements informatiques sont destinés aux postes de travail des armées. L'annonce émane de l'industriel : le ministère n'a pas communiqué de montant.",
-            "src": "Logic Instrument",
-            "url": "https://www.webdisclosure.com/press-release/logic-instrument-epa-allog-la-dga-et-lotan-confient-deux-nouveaux-contrats-a-logic-instrument-G38V7CE2BlQ"
-          }
-        ],
-        "france": [
-          {
-            "une": true,
-            "titre": "Budget de la Sécu : Lecornu dégaine le 49.3, deux motions de censure déposées",
-            "resume": "Le Premier ministre Sébastien Lecornu a engagé mardi 8 décembre la responsabilité du gouvernement sur la première partie du budget 2027 de la Sécurité sociale.",
-            "details": "La gauche réplique avec deux motions de censure : l'une commune aux Insoumis, écologistes et communistes, l'autre des socialistes ; le dépôt est possible jusqu'à ce mercredi 16h45 et le débat est attendu vendredi. Sans le soutien du RN, elles n'ont pas de chance d'aboutir. Ce n'est que le premier de sept votes budgétaires susceptibles de passer par le 49.3, avec une adoption définitive visée avant Noël.",
-            "src": "LCP",
-            "url": "https://lcp.fr/actualites/apres-le-493-sur-le-budget-de-la-secu-le-gouvernement-devra-affronter-deux-motions-de"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Pluies verglaçantes : la vigilance orange étendue à quatre départements",
-            "resume": "Météo-France place la Haute-Marne, la Meurthe-et-Moselle, les Vosges et la Haute-Saône en vigilance orange neige-verglas à partir de 7h ce mercredi 9 décembre.",
-            "details": "Le principal danger vient des pluies verglaçantes du matin, plus marquées et durables des Vosges au plateau de Langres. Il est attendu 1 à 3 cm de neige en plaine, jusqu'à 5 cm dans les Vosges. L'Alsace fait partie des 21 départements en vigilance jaune.",
-            "src": "ICI",
-            "url": "https://www.ici.fr/infos/meteo/meteo-quatre-departements-places-en-vigilance-orange-la-neige-arrive-en-plaine-dans-le-quart-nord-est-ce-mercredi-5540472"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le foie qui empoisonnait les explorateurs polaires",
-        "texte": "Dans l'Arctique, le mets le plus dangereux n'est pas un poison mais un foie d'ours blanc. Lors de l'hivernage forcé de l'expédition de Willem Barentsz en Nouvelle-Zemble, en 1596-1597, le chroniqueur Gerrit de Veer raconte que des marins tombèrent gravement malades après en avoir mangé, leur peau se détachant ensuite par lambeaux. Les Inuits, eux, évitaient ce morceau depuis des générations et le donnaient rarement même à leurs chiens. Il fallut attendre 1943 pour que le Norvégien Kaare Rodahl et le Britannique Thomas Moore publient l'explication dans le Biochemical Journal : une concentration extrême de vitamine A. L'ours, au sommet d'une chaîne alimentaire marine riche en rétinol, en stocke dans son foie des quantités qui dépassent largement ce que l'organisme humain peut éliminer. L'hypervitaminose A aiguë provoque maux de tête, vomissements et desquamation, exactement les symptômes décrits trois siècles et demi plus tôt."
-      },
-      "lecture": {
-        "en": {
-          "titre": "French jets learn to read enemy signals in real time",
-          "texte": "France's Mirage 2000D jets carry a special pod called ASTAC, which listens to radar and radio signals coming from the ground. Until now, the crews could not use this data during the flight: the recordings were analysed only after the aircraft had landed.\nA new system called GUEPE changes that. According to the French Air Force's test centre, it allows the crew to process the signals while still in the air. As a result, they can get a clearer picture of the threats around them, adjust their route if a radar is tracking them, and pass on intelligence much faster.\nAn early version of the software has already been tested during NATO missions over the Black Sea, close to Russian forces. Electronic warfare is becoming a key skill in modern conflicts, where detecting the enemy first can make the difference between success and loss.",
-          "vocab": [
-            {
-              "cible": "pod",
-              "fr": "nacelle",
-              "ex": "France's Mirage 2000D jets carry a special pod called ASTAC"
-            },
-            {
-              "cible": "until now",
-              "fr": "jusqu'à présent",
-              "ex": "Until now, the crews could not use this data during the flight"
-            },
-            {
-              "cible": "to process",
-              "fr": "traiter",
-              "ex": "it allows the crew to process the signals while still in the air"
-            },
-            {
-              "cible": "to adjust",
-              "fr": "ajuster, modifier",
-              "ex": "adjust their route if a radar is tracking them"
-            },
-            {
-              "cible": "to track",
-              "fr": "suivre, pister",
-              "ex": "if a radar is tracking them"
-            },
-            {
-              "cible": "to pass on",
-              "fr": "transmettre",
-              "ex": "pass on intelligence much faster"
-            },
-            {
-              "cible": "key skill",
-              "fr": "compétence essentielle",
-              "ex": "Electronic warfare is becoming a key skill in modern conflicts"
-            }
-          ],
-          "questions": [
-            {
-              "q": "When was the ASTAC data analysed before GUEPE?",
-              "r": "Only after the aircraft had landed."
-            },
-            {
-              "q": "Where was an early version of the software tested?",
-              "r": "During NATO missions over the Black Sea."
-            }
-          ],
-          "src": "Opex360",
-          "url": "https://www.opex360.com/2026/12/08/avec-guepe-un-mirage-2000d-dote-de-la-nacelle-astac-peut-analyser-les-signaux-electromagnetiques-en-temps-reel/"
-        }
       }
     }
   ]
