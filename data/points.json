@@ -1,6 +1,71 @@
 {
-  "updatedAt": "2026-12-19T09:33:10Z",
+  "updatedAt": "2026-12-19T15:33:15Z",
   "points": [
+    {
+      "id": "2026-12-19-18",
+      "label": "Point de 18h",
+      "date": "2026-12-19",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-19T17:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "une": true,
+            "titre": "Acte X contre la vie chère : une mobilisation maigre mais tendue",
+            "resume": "Samedi 19 décembre à 14h, le ministère de l'Intérieur comptait 3 600 manifestants dans toute la France, dont 600 à Paris.",
+            "details": "Un chiffre très en deçà des 738 actions annoncées sur les cartes militantes et des craintes d'un « 17 octobre bis ». Le dispositif reste massif : 70 000 policiers et gendarmes, que Laurent Nuñez veut « intraitables ». À Paris, un rassemblement interdit s'est tenu devant le Sacré-Cœur ; à Grenoble, quatre personnes ont été placées en garde à vue après une tentative de blocage.",
+            "src": "Ouest-France",
+            "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-3-600-manifestants-en-france-a-14-h-selon-le-ministere-de-l-interieur-dont-600-a-paris-90c87ac9-c15e-43d5-9335-ebc98875a123"
+          },
+          {
+            "titre": "Marseille : cortèges sauvages dispersés et premières interpellations",
+            "resume": "En début d'après-midi, deux cortèges non autorisés se sont formés à Marseille malgré l'interdiction préfectorale.",
+            "details": "La préfecture de police a fait état de plusieurs interpellations, sans chiffre précis à ce stade, et de tensions sur le Vieux-Port. Des incidents ont aussi été signalés à Toulouse et Bordeaux, où les forces de l'ordre ont utilisé du gaz lacrymogène.",
+            "src": "franceinfo",
+            "url": "https://www.franceinfo.fr/societe/manifestations/le-point-sur-les-rassemblements-a-paris-et-en-regions-pour-la-mobilisation-du-19-decembre_8336592.html"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Molsheim : l'incendie du site Seveso de Safran maîtrisé, confinement levé",
+            "resume": "Le feu qui a touché samedi matin l'usine Safran Landing Systems de Molsheim (Bas-Rhin) a été maîtrisé vers 11h et la population a pu sortir.",
+            "details": "Le site est classé Seveso seuil haut. Selon la préfecture, les analyses d'air ne montrent pas de toxicité particulière dans les fumées. 71 pompiers et 35 engins ont été engagés ; quatre à cinq personnes, dont un pompier, ont été légèrement blessées selon les sources. Routes et trains reprennent, et une enquête doit établir l'origine du sinistre.",
+            "src": "France 3 Grand Est",
+            "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/incendie-dans-une-usine-safran-classee-seveso-a-molsheim-la-population-a-proximite-appelee-a-se-confiner-3468932.html"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Montpellier : 21 interpellations malgré l'interdiction de manifester",
+            "resume": "Des centaines de personnes ont défilé samedi à Montpellier en dépit de l'arrêté préfectoral ; la préfecture recensait 21 interpellations et 19 gardes à vue en milieu d'après-midi.",
+            "details": "Une douzaine de personnes avaient déjà été interpellées pour attroupement dès la matinée. Des tirs de gaz lacrymogène ont été observés en centre-ville.",
+            "src": "France 3 Occitanie",
+            "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/manifestation-du-19-decembre-a-montpellier-deja-21-interpellations-et-19-gardes-a-vue-des-centaines-de-manifestants-malgre-l-interdiction-prefectorale-3469082.html"
+          },
+          {
+            "titre": "Toulouse : le centre-ville bravé, la police répond au gaz lacrymogène",
+            "resume": "Une manifestation s'est formée samedi après-midi dans le centre de Toulouse, pourtant interdit aux rassemblements, avec une affluence en hausse vers 15h45.",
+            "details": "Le périmètre interdit court jusqu'au dimanche 20 décembre à 18h et les parades de Noël ont été annulées. Les forces de l'ordre ont fait usage de gaz lacrymogène ; aucun bilan des interpellations n'était encore publié.",
+            "src": "ICI Occitanie",
+            "url": "https://www.ici.fr/infos/economie-social/direct-mobilisation-du-19-decembre-un-samedi-classe-a-haut-risque-suivez-cette-nouvelle-journee-de-manifestations-7120012?at_locale=31"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Samsung et NVIDIA amènent le HDR10+ Gaming sur GeForce NOW",
+            "resume": "Samsung et NVIDIA ont annoncé le 19 décembre l'arrivée du format HDR10+ Gaming dans le service de cloud gaming GeForce NOW, prévue au premier semestre 2027.",
+            "details": "Ce standard HDR, jusqu'ici réservé aux PC, ajuste l'image aux capacités de l'écran. En passant par le cloud, il pourra être exploité directement sur les téléviseurs compatibles, sans PC haut de gamme.",
+            "src": "Funky Kit",
+            "url": "https://funkykit.com/news/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "L'oryx sauvé, le sanctuaire rayé",
+        "texte": "Le premier site jamais retiré de la liste du patrimoine mondial de l'UNESCO est un refuge animalier : le sanctuaire de l'oryx arabe, à Oman. L'antilope blanche y avait été réintroduite en 1982, dix ans après l'abattage des derniers individus sauvages, à partir d'animaux élevés en captivité. Inscrit en 1994, le sanctuaire est radié en 2007 après qu'Oman a réduit sa superficie d'environ 90 % pour ouvrir la zone à la prospection d'hydrocarbures. Le braconnage avait déjà fait chuter la population locale d'environ 450 bêtes en 1996 à 65 environ, dont seulement quatre couples reproducteurs. Paradoxe : en 2011, l'oryx arabe devient la première espèce à repasser de « éteinte à l'état sauvage » à « vulnérable » sur la liste rouge de l'UICN, grâce aux réintroductions menées ailleurs dans la péninsule."
+      }
+    },
     {
       "id": "2026-12-19-12",
       "label": "Point de 12h",
@@ -1764,87 +1829,6 @@
           "src": "ABC Bourse",
           "url": "https://www.abcbourse.com/marches/ubisoft-obtient-448-millions-d-euros-de-tencent-pour-financer-ses-prochains-jeux_707375"
         }
-      }
-    },
-    {
-      "id": "2026-12-09-18",
-      "label": "Point de 18h",
-      "date": "2026-12-09",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-12-09T17:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "une": true,
-            "titre": "Missile balistique terrestre : la DGA confie l'étude à ArianeGroup",
-            "resume": "Le ministère des Armées a annoncé mercredi 9 décembre que la DGA a notifié à ArianeGroup une étude de levée de risques pour le futur missile balistique sol-sol conventionnel à très longue portée.",
-            "details": "L'étude doit durer deux ans et couvrir l'ensemble des travaux technologiques et industriels, avec des pistes pour accélérer le calendrier. La phase de réalisation est visée pour 2028 : une première version d'environ 1 000 km de portée, puis une version capable d'atteindre 2 500 km vers 2035. Le système devrait être mis en œuvre par l'armée de Terre, et ArianeGroup étudie des sites pour une nouvelle usine en France.",
-            "src": "Opex360",
-            "url": "https://www.opex360.com/2026/12/09/la-direction-generale-des-armees-confie-a-arianegroup-une-etude-sur-le-futur-missile-balistique-sol-sol-a-tres-longue-portee/"
-          },
-          {
-            "titre": "Drone français « abattu » au Mali : le ministère dément une intox",
-            "resume": "Le ministère des Armées a qualifié de fausses, mercredi 9 décembre, les informations diffusées en ligne selon lesquelles un drone français aurait été abattu dans l'espace aérien malien.",
-            "details": "Ce type de rumeur revient régulièrement depuis le départ des forces françaises du Mali, souvent avec des images d'autres conflits. Les précédentes publications du même genre avaient été démontées par des vérificateurs, les photos provenant du Soudan ou d'Inde.",
-            "src": "France 24",
-            "url": "https://www.france24.com/fr/afrique/20261209-non-drone-fran%C3%A7ais-n-a-pas-%C3%A9t%C3%A9-abattu-dans-espace-a%C3%A9rien-mali-intox"
-          },
-          {
-            "titre": "Défense 2040 : les Armées lancent un exercice de prospective à quinze ans",
-            "resume": "Le ministère des Armées a lancé le programme prospectif « Défense 2040 », destiné à préparer les forces aux ruptures des quinze prochaines années.",
-            "details": "L'exercice doit croiser évolutions démographiques, révolutions technologiques et formes possibles des conflits futurs. Meta-Defense s'interroge sur la pertinence d'un horizon aussi lointain alors que les ruptures, des drones à l'IA, s'enchaînent en quelques années.",
-            "src": "Meta-Defense",
-            "url": "https://meta-defense.fr/2026/12/09/defense-2040-prospective-francaise/"
-          }
-        ],
-        "france": [
-          {
-            "titre": "Budget de l'État : le Sénat adopte sa version, place au 49.3",
-            "resume": "Le Sénat a voté mercredi 9 décembre sa copie du projet de loi de finances pour 2027, modifiée pour tenter de peser sur la version finale du gouvernement.",
-            "details": "Les sénateurs avaient déjà adopté la partie recettes le 29 novembre, par 194 voix contre 119. Le gouvernement de Sébastien Lecornu, sans majorité absolue, devrait recourir à un nouveau 49.3 à l'Assemblée, possiblement dès vendredi. Les motions de censure déposées par le PS et LFI après le 49.3 de mardi sur le budget de la Sécu pourraient être examinées le même jour.",
-            "src": "AFP / Imaz Press",
-            "url": "https://imazpress.com/france-monde/budget-de-l-etat-le-senat-vote-sa-copie-en-attendant-un-nouveau-49-3"
-          }
-        ],
-        "grandest": [
-          {
-            "titre": "Sortie de l'Alsace du Grand Est : seize parlementaires dénoncent un rapport « à charge »",
-            "resume": "Au lendemain de la publication du rapport des inspections de l'État défavorable à une sortie de l'Alsace du Grand Est, seize parlementaires alsaciens contestent ses conclusions.",
-            "details": "Le rapport estime le coût de la séparation à 200 millions d'euros, voire plus, tout en reconnaissant un bilan positif à la Collectivité européenne d'Alsace. Brigitte Klinkert lui reproche de s'appuyer sur les seules données de la Région ; le président du Grand Est, Franck Leroy, salue au contraire le document. La proposition de loi, adoptée en avril par l'Assemblée (131 voix contre 100), attend son examen au Sénat.",
-            "src": "ICI Grand Est",
-            "url": "https://www.ici.fr/grand-est/sortie-de-l-alsace-du-grand-est-16-parlementaires-denoncent-un-rapport-a-charge-2844725"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Haute-Garonne : 8,8 millions d'euros pour rafraîchir les collèges",
-            "resume": "Le conseil départemental de la Haute-Garonne a voté mercredi 9 décembre une enveloppe de 8,8 millions d'euros pour protéger les collèges des fortes chaleurs.",
-            "details": "Le Département a aussi validé 2,5 millions d'euros sur cinq ans pour adapter des logements sociaux. Ces investissements répondent à la multiplication des épisodes caniculaires, qui rendent certaines salles de classe difficiles à occuper en fin d'année scolaire.",
-            "src": "Le Journal toulousain",
-            "url": "https://www.lejournaltoulousain.fr/occitanie/actualites-occitanie/88-millions-proteger-colleges-chaleur-406509/"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Riot débarque sur Roblox avec deux jeux League of Legends et TFT",
-            "resume": "Riot Games a lancé mercredi 9 décembre sur Roblox deux titres conçus avec le studio Twin Atlas : League of Legends: Wreck the Nexus et Teamfight Tactics: Spatula Smackdown.",
-            "details": "C'est la première incursion de l'éditeur de League of Legends sur la plateforme, qui revendique une audience massive chez les plus jeunes. L'opération vise à recruter de nouveaux joueurs vers ses licences phares plutôt qu'à générer des revenus directs.",
-            "src": "Insider Gaming",
-            "url": "https://insider-gaming.com/xbox-game-pass-december-2026-wave-1-games/"
-          },
-          {
-            "titre": "Riders Republic d'Ubisoft arrive sur Switch 2",
-            "resume": "Le jeu de sports extrêmes en monde ouvert d'Ubisoft est sorti mercredi 9 décembre sur Switch 2, avec le jeu de base et plusieurs packs.",
-            "details": "Développé par Ubisoft Annecy, le titre était sorti en 2021 sur les autres plateformes. Ce portage s'inscrit dans un calendrier allégé pour l'éditeur français, qui a repoussé ses grandes licences (Assassin's Creed, Far Cry, Ghost Recon) à l'exercice 2028-29.",
-            "src": "Gameblog",
-            "url": "https://www.gameblog.fr/jeu-video/ed/news/sorties-jeux-video-decembre-2026-dawn-of-war-poe-2-727859"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Nan Madol, la Venise de basalte du Pacifique",
-        "texte": "Au large de l'île de Pohnpei, en Micronésie, une ville entière a été bâtie sur près d'une centaine d'îlots artificiels en empilant des colonnes de basalte comme des rondins. Nan Madol fut le siège de la dynastie des Saudeleur, qui unifia Pohnpei à partir du XIIe siècle environ. Les archéologues estiment à quelque 750 000 tonnes la masse de basalte déplacée, sans métal, sans poulie et sans animal de trait ; certains murs dépassent 7 mètres de haut. Selon la tradition orale, la dynastie s'effondra vers 1628, renversée par le guerrier Isokelekel, et le site fut progressivement abandonné. Inscrit au patrimoine mondial de l'Unesco en 2016, il figure aussi sur la liste du patrimoine en péril, menacé par l'envasement des canaux et la mangrove."
       }
     }
   ]
