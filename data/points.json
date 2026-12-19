@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-19T03:33:21Z",
+  "updatedAt": "2026-12-19T09:33:10Z",
   "points": [
+    {
+      "id": "2026-12-19-12",
+      "label": "Point de 12h",
+      "date": "2026-12-19",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-19T11:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "titre": "« Noël du peuple » : la France sous haute surveillance pour l'acte X",
+            "resume": "Gilets jaunes, organisations lycéennes et étudiantes et une partie des syndicats manifestent ce samedi 19 décembre contre la vie chère, face à 70 000 policiers et gendarmes.",
+            "details": "Les rassemblements sont interdits dans les centres-villes et aux abords des centres commerciaux, à la demande de commerçants qui redoutent un nouveau 17 octobre. Le ministre de l'Intérieur Laurent Nuñez a classé la journée à « haut risque ». Les syndicats restent divisés : la CGT laisse ses unions départementales décider et n'appelle pas à rejoindre le rassemblement parisien. Le mouvement, qui s'essoufflait, joue gros le premier jour des vacances scolaires.",
+            "src": "Ouest-France",
+            "une": true,
+            "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-des-appels-a-se-mobiliser-pour-un-noel-du-peuple-les-autorites-craignent-des-debordements-90c87ac9-c15e-43d5-9335-ebc98875a123"
+          },
+          {
+            "titre": "Nantes et La Roche-sur-Yon verrouillent leurs centres jusqu'au soir",
+            "resume": "Les préfectures de Loire-Atlantique et de Vendée interdisent ce samedi les rassemblements non déclarés dans leurs centres-villes.",
+            "details": "À Nantes, l'interdiction court de 6h à 23h59 et s'étend aux zones commerciales de Beaulieu et Atlantis. À La Roche-sur-Yon, le périmètre est fermé de 8h à 18h. Des rassemblements restent annoncés à Saint-Nazaire, Rennes, Angers ou Cholet, souvent en début d'après-midi.",
+            "src": "Ouest-France",
+            "url": "https://ouest-france.fr/societe/manifestation/manifestations-du-19-decembre-sous-lappel-noel-du-peuple-a-quoi-faut-il-sattendre-en-loire-atlantique-2ee9279a-faec-11f1-ac39-07ca3283b1bc"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Une trentaine d'actions de Gilets jaunes prévues en Alsace",
+            "resume": "Le collectif alsacien des Gilets jaunes annonce une trentaine d'actions ce samedi, tandis que la CGT appelle à défiler à Strasbourg et Mulhouse.",
+            "details": "À Strasbourg, la préfecture du Bas-Rhin n'autorise qu'un parcours hors du centre-ville. Ailleurs dans la région, un rassemblement est annoncé à 10h place d'Erlon à Reims et à 14h à Châlons-en-Champagne ; le préfet de Meurthe-et-Moselle a appelé les manifestants à la responsabilité.",
+            "src": "France 3 Alsace",
+            "url": "https://www.titrespresse.com/33434452603/alsace-manifestations-decembre"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Toulouse : blocages annoncés et parades de Noël annulées",
+            "resume": "Malgré l'interdiction de manifester en centre-ville, des appels à bloquer le dépôt pétrolier, le pont de l'Embouchure ou le péage de Montgiscard circulent pour ce samedi.",
+            "details": "Faute de déclaration en préfecture, les rassemblements de l'acte X sont interdits et les effectifs de police renforcés. La mairie a annulé deux de ses quatre parades de Noël. Des actions sont aussi évoquées à Balma-Gramont et autour des places Jeanne-d'Arc et Jean-Jaurès.",
+            "src": "Le Journal Toulousain",
+            "url": "https://www.lejournaltoulousain.fr/occitanie/haute-garonne/toulouse/toulouse-malgre-interdiction-manifester-centre-ville-mobilisation-19-decembre-prepare-407742/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le réacteur nucléaire que personne n'a construit",
+        "texte": "Il y a environ deux milliards d'années, au Gabon, des réacteurs nucléaires ont fonctionné tout seuls, sans le moindre ingénieur. L'affaire commence en 1972 à l'usine de Pierrelatte : un analyste du CEA remarque que l'uranium venu de la mine d'Oklo contient 0,717 % d'uranium 235, au lieu des 0,720 % mesurés partout ailleurs sur Terre. Cet infime écart révèle que le minerai a déjà « brûlé » : à une époque où l'uranium 235 était bien plus abondant, l'eau infiltrée dans le gisement a joué le rôle de modérateur et déclenché des réactions en chaîne. Une quinzaine de zones de réaction ont été identifiées, actives par intermittence pendant des centaines de milliers d'années. L'étude des gaz piégés a même montré un cycle d'environ 30 minutes de fonctionnement suivi de deux heures et demie d'arrêt, l'eau s'évaporant puis revenant. Oklo reste le seul exemple connu de réacteur nucléaire naturel, et ses déchets n'ont presque pas migré en deux milliards d'années."
+      }
+    },
     {
       "id": "2026-12-19-06",
       "label": "Point de 6h",
@@ -1796,39 +1845,6 @@
       "culture": {
         "sujet": "Nan Madol, la Venise de basalte du Pacifique",
         "texte": "Au large de l'île de Pohnpei, en Micronésie, une ville entière a été bâtie sur près d'une centaine d'îlots artificiels en empilant des colonnes de basalte comme des rondins. Nan Madol fut le siège de la dynastie des Saudeleur, qui unifia Pohnpei à partir du XIIe siècle environ. Les archéologues estiment à quelque 750 000 tonnes la masse de basalte déplacée, sans métal, sans poulie et sans animal de trait ; certains murs dépassent 7 mètres de haut. Selon la tradition orale, la dynastie s'effondra vers 1628, renversée par le guerrier Isokelekel, et le site fut progressivement abandonné. Inscrit au patrimoine mondial de l'Unesco en 2016, il figure aussi sur la liste du patrimoine en péril, menacé par l'envasement des canaux et la mangrove."
-      }
-    },
-    {
-      "id": "2026-12-09-12",
-      "label": "Point de 12h",
-      "date": "2026-12-09",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-12-09T11:00:00Z",
-      "sections": {
-        "grandest": [
-          {
-            "une": true,
-            "titre": "Verglas : les Vosges maintenues en orange jusqu'à 16 heures",
-            "resume": "Lors de sa mise à jour de 6 heures ce mercredi 9 décembre, Météo-France a prolongé jusqu'à 16 heures la vigilance orange neige-verglas dans les Vosges.",
-            "details": "En Meurthe-et-Moselle et en Haute-Marne, l'alerte devait courir au moins jusqu'à la mi-journée, le temps que les températures remontent. Après quelques centimètres de neige en plaine, les précipitations se transforment en pluies verglaçantes, et Météo-France n'exclut pas un épisode plus fort qu'attendu. Le Bas-Rhin, le Haut-Rhin, la Moselle et la Meuse restent en jaune ; aucune vigilance neige-verglas n'est prévue jeudi.",
-            "src": "Journal de l'Économie",
-            "url": "https://www.journaldeleconomie.fr/meteo-du-9-decembre-35-departements-en-vigilance-les-vosges-en-orange-jusqua-16-h/"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Game Awards : GTA 6 favori, une cérémonie diffusée pour la première fois sur Disney+",
-            "resume": "À la veille des Game Awards, qui se tiennent jeudi 10 décembre au Peacock Theater de Los Angeles, le point sur ce qui est déjà confirmé.",
-            "details": "Grand Theft Auto 6 mène les nominations avec huit citations. Plusieurs studios ont confirmé des nouveautés pendant l'émission, dont Archetype Entertainment pour son RPG de science-fiction Exodus et Nexon pour NAKWON: Last Paradise et Vindictus: Defying Fate. Animée par Geoff Keighley, la soirée débute en pleine nuit de jeudi à vendredi pour l'Europe, et Disney promet des surprises.",
-            "src": "Journal du Geek",
-            "url": "https://www.journaldugeek.com/2026/12/09/game-awards-2026-a-quelles-annonces-sattendre-voici-ce-qui-a-deja-fuite/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le calife qui fit arpenter la Terre",
-        "texte": "Vers 830, deux équipes de savants sont parties à pied dans des directions opposées, au nord et au sud, à travers la plaine de Sinjar, dans l'actuel Irak, jusqu'à voir l'étoile Polaire monter ou descendre d'exactement un degré. La mission avait été commandée par le calife abbasside al-Ma'mun, protecteur de la Maison de la sagesse de Bagdad, qui voulait vérifier les chiffres hérités des Grecs. Les arpenteurs mesuraient la distance à la corde, en plantant des piquets tout au long du chemin. Ils obtinrent 56 milles arabes et deux tiers pour un degré de méridien, soit environ 111,8 km si l'on retient un mille de 1 973 mètres. Multiplié par 360, cela donne une circonférence terrestre d'environ 40 250 km, à moins de 1 % de la valeur réelle (environ 40 008 km d'un pôle à l'autre)."
       }
     }
   ]
