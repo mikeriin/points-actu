@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-12-20T03:33:09Z",
+  "updatedAt": "2026-12-20T09:33:08Z",
   "points": [
+    {
+      "id": "2026-12-20-12",
+      "label": "Point de 12h",
+      "date": "2026-12-20",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-20T11:00:00Z",
+      "sections": {},
+      "culture": {
+        "sujet": "L'Aérotrain, le bolide oublié de la Beauce",
+        "texte": "Le 5 mars 1974, un véhicule français a filé à 430,4 km/h sur coussin d'air au nord d'Orléans, un record jamais battu pour ce type d'engin. Il s'agissait de l'Aérotrain I80 HV, conçu par l'ingénieur Jean Bertin, qui glissait sans roues au-dessus d'un rail de béton en T inversé, poussé par un turboréacteur. Sa voie d'essai d'environ 18 km, perchée sur un viaduc entre Saran et Ruan, avait été construite à la fin des années 1960. En juillet 1974, l'État a abandonné le projet au profit d'un train à grande vitesse sur rail classique, qui deviendra le TGV. Le viaduc de béton est resté en place et se voit encore aujourd'hui au milieu des champs du Loiret."
+      }
+    },
     {
       "id": "2026-12-20-06",
       "label": "Point de 6h",
@@ -1812,48 +1825,6 @@
       "culture": {
         "sujet": "La tour qu'on gravit à cheval",
         "texte": "En 1716, le tsar Pierre le Grand serait monté à cheval jusqu'au sommet d'une tour de Copenhague, suivi de son épouse Catherine en carrosse. La Rundetaarn (« Tour ronde »), construite de 1637 à 1642 sur ordre du roi Christian IV, ne possède en effet presque aucune marche : on y monte par une rampe en spirale qui fait sept tours et demi autour d'un noyau central. Ce choix devait permettre de hisser en voiture les lourds instruments de l'observatoire astronomique installé au sommet, à près de 35 mètres de hauteur. Cet observatoire, toujours ouvert au public, est considéré comme le plus ancien d'Europe encore en fonctionnement. La tour servait aussi d'escalier d'accès à la bibliothèque de l'université, logée au-dessus de l'église de la Trinité qui lui est accolée."
-      }
-    },
-    {
-      "id": "2026-12-10-12",
-      "label": "Point de 12h",
-      "date": "2026-12-10",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-12-10T11:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "une": true,
-            "titre": "Budget de la Sécu : le RN épargne Lecornu, censure vendredi vouée à l'échec",
-            "resume": "Le Rassemblement national a annoncé mercredi soir qu'il ne voterait pas les motions de censure de la gauche contre le 49.3 sur le budget de la Sécurité sociale 2027, examinées vendredi 11 décembre.",
-            "details": "Sans les voix du RN, ni la motion de LFI, des écologistes et du groupe GDR (118 signataires) ni celle du PS ne peuvent atteindre la majorité absolue. Le RN dit avoir obtenu le maintien de l'indexation des pensions et vouloir éviter une crise financière et une nouvelle loi spéciale. Il garde toutefois la menace d'une censure sur le budget de l'État, adopté mardi par le Sénat (188 voix contre 123). Le texte vise un déficit de la Sécu de 14 milliards d'euros en 2027, contre 21,8 milliards en 2026.",
-            "src": "Ouest-France",
-            "url": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-le-texte-adopte-au-senat-le-rn-ne-votera-pas-les-motions-de-censure-de-la-gauche-vendredi-ab67296e-e951-4f0a-8963-faa0d69e44d0"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Toulouse Métropole vote son budget 2027 ce jeudi matin",
-            "resume": "Le conseil de Toulouse Métropole se réunit ce jeudi 10 décembre à 9h aux Espaces Vanel pour adopter son budget primitif 2027.",
-            "details": "L'ordre du jour prévoit aussi la création d'un conseil économique métropolitain, une nouvelle instance consultative associant les acteurs économiques du territoire. La séance intervient au lendemain de la hausse des tarifs Tisséo, qui porte le ticket à 2 euros.",
-            "src": "Toulouse Métropole",
-            "url": "https://metropole.toulouse.fr/actualites/conseil-metropolitain-du-10-decembre-2026"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Game Awards cette nuit : GTA VI favori avec huit nominations",
-            "resume": "La cérémonie des Game Awards 2026 se tient ce jeudi 10 décembre au Peacock Theater de Los Angeles, soit dans la nuit de jeudi à vendredi en France.",
-            "details": "Grand Theft Auto VI arrive en tête avec huit nominations, dont celle de jeu de l'année, devant Control Resonant et Resident Evil Requiem (six chacun) et Phantom Blade Zero (cinq). Comme chaque année, la soirée animée par Geoff Keighley doit servir de vitrine à de nombreuses annonces de nouveaux jeux.",
-            "src": "VGC",
-            "url": "https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "L'Islande, 74 ans sans bière",
-        "texte": "Jusqu'au 1er mars 1989, il était illégal de vendre de la bière forte en Islande, alors que le whisky et le vin y coulaient librement depuis des décennies. Le pays avait voté la prohibition totale par référendum en 1908, appliquée à partir de 1915. En 1922, l'Espagne menaça de cesser d'acheter le poisson islandais si Reykjavik ne laissait pas entrer ses vins : le vin fut donc autorisé. Un référendum de 1933 rouvrit la porte aux spiritueux, légaux dès 1935, mais la bière de plus de 2,25 % d'alcool resta interdite, jugée trop bon marché et trop tentante pour la jeunesse ouvrière. Il fallut un vote du Parlement en mai 1988 pour lever l'interdit ; chaque 1er mars, les Islandais fêtent depuis le « Bjórdagurinn », le jour de la bière."
       }
     }
   ]
