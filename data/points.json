@@ -1,6 +1,128 @@
 {
-  "updatedAt": "2026-12-19T15:33:15Z",
+  "updatedAt": "2026-12-20T03:33:09Z",
   "points": [
+    {
+      "id": "2026-12-20-06",
+      "label": "Point de 6h",
+      "date": "2026-12-20",
+      "hour": 6,
+      "tz": "+1",
+      "publishedAt": "2026-12-20T05:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "titre": "Blindé VBAE : un rapport parlementaire dénonce un programme à la dérive",
+            "resume": "Un rapport parlementaire relayé le 19 décembre par Zone Militaire juge que le programme de véhicule blindé d'aide à l'engagement (VBAE) a dérapé.",
+            "details": "Censé remplacer le VBL de l'armée de Terre, le VBAE n'a pas dépassé le stade du démonstrateur technologique. Les premiers exemplaires ne sont pas attendus avant 2030 au plus tôt. Le programme est mené avec la Belgique, qui a signé en mai 2026 avec la France un document fixant les caractéristiques du futur véhicule ; ses cibles avaient déjà été réduites lors de l'actualisation de la LPM.",
+            "src": "Zone Militaire",
+            "url": "https://opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire"
+          }
+        ],
+        "france": [
+          {
+            "une": true,
+            "titre": "Acte X : 73 000 manifestants et 662 interpellations au bilan final",
+            "resume": "Samedi soir, le ministre de l'Intérieur Laurent Nuñez a fait état de 662 interpellations en marge de la mobilisation contre la vie chère, qui a réuni 73 000 personnes selon le ministère.",
+            "details": "Le bilan a presque doublé depuis le point de 17h, qui recensait 370 interpellations, dont 44 à Paris. La capitale a compté 5 500 manifestants. « Ça a été extrêmement compliqué » pour les forces de l'ordre, a reconnu le ministre, tout en jugeant que le dispositif de 70 000 policiers et gendarmes « a parfaitement fonctionné », loin des 1 200 interpellations du 17 octobre.",
+            "src": "France 24",
+            "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre"
+          }
+        ],
+        "grandest": [
+          {
+            "titre": "Nancy : la mobilisation finit en heurts près de la gare",
+            "resume": "Samedi en fin de journée, quelques centaines de manifestants ont affronté les forces de l'ordre dans le quartier de la gare de Nancy.",
+            "details": "La préfecture a compté environ 1 600 manifestants au départ, contre au moins 3 000 selon France 3. Un manifestant et deux policiers ont été blessés ; 503 véhicules et 569 personnes avaient été contrôlés avant le défilé, dévié hors du centre-ville. À Metz, environ 350 personnes ont manifesté dans le calme, avec trois interpellations.",
+            "src": "France 3 Grand Est",
+            "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/mobilisation-du-19-decembre-suivez-le-rassemblement-a-nancy-le-parcours-devie-hors-du-centre-ville-3468995.html"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Toulouse : 4 000 manifestants bravent l'interdiction, commerces dégradés",
+            "resume": "Environ 4 000 personnes ont défilé samedi à Toulouse malgré l'interdiction de manifester en centre-ville, selon la préfecture.",
+            "details": "Les affrontements ont commencé vers 15h à Compans-Caffarelli, avec gaz lacrymogène et canons à eau. Plusieurs feux ont été allumés, dont un important incendie près de la station de métro Canal du Midi vers 16h50 ; une agence bancaire boulevard Lascrosses et plusieurs commerces ont été dégradés.",
+            "src": "France 3 Occitanie",
+            "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/en-images-manifestations-du-19-decembre-a-toulouse-malgre-l-interdiction-la-mobilisation-prend-de-l-ampleur-3469094.html"
+          }
+        ],
+        "jeuvideo": [
+          {
+            "titre": "Le studio français La Poule Noire licencie trois salariés",
+            "resume": "La Poule Noire, en redressement judiciaire depuis le 30 juillet, a annoncé le 19 décembre trois licenciements économiques effectifs au 29 décembre.",
+            "details": "Le studio indépendant assure poursuivre le développement de son prochain jeu, Matelotes. L'annonce illustre la crise du secteur en France, où 48 % des studios se déclarent déficitaires, contre 35 % un an plus tôt ; le SNJV et le SELL réclament une hausse du crédit d'impôt jeu vidéo.",
+            "src": "Achievement Industry",
+            "url": "https://achievementindustry.com/fr/articles/category/actualite/nouvelles-de-l-industrie/la-poule-noire-annonce-trois-licenciements-economiques"
+          },
+          {
+            "titre": "Poncle, créateur de Vampire Survivors, lance Vampire Party sur Steam",
+            "resume": "Le studio Poncle a sorti le 19 décembre Vampire Party, un jeu de soirée compétitif en local jusqu'à quatre joueurs.",
+            "details": "Il s'agit du premier nouveau jeu du studio britannique depuis le succès planétaire de Vampire Survivors. Le titre est jouable gratuitement ce week-end sur Steam.",
+            "src": "Gaming Route",
+            "url": "https://gamingroute.com/gaming-news-today-december-19-2026/"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "L'Arctique et ses jeux de douleur",
+        "texte": "Dans l'Arctique, on organise des compétitions où l'on se tire les oreilles avec une ficelle jusqu'à ce que l'un des deux abandonne. Ce « ear pull » figure au programme des World Eskimo-Indian Olympics, créées en 1961 à Fairbanks, en Alaska, pour préserver les jeux traditionnels des peuples inuit et amérindiens. Ces épreuves visaient à préparer à la survie : endurer la douleur, comme le froid qui mord, était une compétence vitale. La plus spectaculaire, le « one-foot high kick », consiste à sauter pour frapper du pied une balle suspendue, souvent en peau de phoque, puis à retomber sur ce même pied. On raconte qu'elle servait jadis à signaler de loin, à travers la toundra, une chasse réussie. Depuis 1970 et une première édition à Yellowknife, les Jeux d'hiver de l'Arctique réunissent aussi ces disciplines aux côtés des sports olympiques classiques."
+      },
+      "lecture": {
+        "en": {
+          "titre": "France's new armoured vehicle is stuck in the lab",
+          "texte": "A French parliamentary report published this week has sharply criticised the VBAE programme, a light armoured vehicle meant to replace the army's ageing VBL. According to the report, the project is \"drifting\": it has never gone beyond the stage of a technology demonstrator.\nThe consequences are concrete. French soldiers will have to wait until at least 2030 before the first vehicles reach their units. In the meantime, the army must keep using vehicles that are more than thirty years old, at a time when drones and modern weapons make protection more important than ever.\nThe programme is a joint effort with Belgium. In May 2026, the two countries signed a document setting out the key requirements of the future vehicle. However, the number of vehicles France intends to buy had already been reduced when the military budget law was updated, which raises doubts about the programme's priority.",
+          "vocab": [
+            {
+              "cible": "sharply criticised",
+              "fr": "vivement critiqué",
+              "ex": "A French parliamentary report published this week has sharply criticised the VBAE programme"
+            },
+            {
+              "cible": "ageing",
+              "fr": "vieillissant",
+              "ex": "meant to replace the army's ageing VBL"
+            },
+            {
+              "cible": "to go beyond",
+              "fr": "dépasser",
+              "ex": "it has never gone beyond the stage of a technology demonstrator"
+            },
+            {
+              "cible": "in the meantime",
+              "fr": "en attendant, entre-temps",
+              "ex": "In the meantime, the army must keep using vehicles that are more than thirty years old"
+            },
+            {
+              "cible": "joint effort",
+              "fr": "effort commun, coopération",
+              "ex": "The programme is a joint effort with Belgium."
+            },
+            {
+              "cible": "to set out",
+              "fr": "exposer, définir",
+              "ex": "a document setting out the key requirements of the future vehicle"
+            },
+            {
+              "cible": "to raise doubts",
+              "fr": "susciter des doutes",
+              "ex": "which raises doubts about the programme's priority"
+            }
+          ],
+          "questions": [
+            {
+              "q": "Which vehicle is the VBAE supposed to replace?",
+              "r": "The VBL, the army's old light armoured vehicle."
+            },
+            {
+              "q": "When will the first VBAE vehicles arrive, according to the report?",
+              "r": "Not before 2030."
+            }
+          ],
+          "src": "Zone Militaire",
+          "url": "https://opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire"
+        }
+      }
+    },
     {
       "id": "2026-12-19-18",
       "label": "Point de 18h",
@@ -1732,103 +1854,6 @@
       "culture": {
         "sujet": "L'Islande, 74 ans sans bière",
         "texte": "Jusqu'au 1er mars 1989, il était illégal de vendre de la bière forte en Islande, alors que le whisky et le vin y coulaient librement depuis des décennies. Le pays avait voté la prohibition totale par référendum en 1908, appliquée à partir de 1915. En 1922, l'Espagne menaça de cesser d'acheter le poisson islandais si Reykjavik ne laissait pas entrer ses vins : le vin fut donc autorisé. Un référendum de 1933 rouvrit la porte aux spiritueux, légaux dès 1935, mais la bière de plus de 2,25 % d'alcool resta interdite, jugée trop bon marché et trop tentante pour la jeunesse ouvrière. Il fallut un vote du Parlement en mai 1988 pour lever l'interdit ; chaque 1er mars, les Islandais fêtent depuis le « Bjórdagurinn », le jour de la bière."
-      }
-    },
-    {
-      "id": "2026-12-10-06",
-      "label": "Point de 6h",
-      "date": "2026-12-10",
-      "hour": 6,
-      "tz": "+1",
-      "publishedAt": "2026-12-10T05:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Élections professionnelles aux Armées : dernier jour pour voter",
-            "resume": "Le scrutin en ligne ouvert le 3 décembre aux agents civils du ministère des Armées se clôt ce jeudi 10 décembre.",
-            "details": "Le vote, entièrement dématérialisé, concerne entre 64 000 et 68 000 agents civils selon les pages du ministère. Les représentants élus siégeront quatre ans dans les instances consultatives, où sont examinées l'organisation des services et les orientations stratégiques. Les résultats sont attendus dans la foulée, avant la réception des syndicats à Matignon prévue le 11 décembre.",
-            "src": "defense.gouv.fr",
-            "url": "https://www.defense.gouv.fr/sga/actualites/elections-professionnelles-auront-lieu-du-3-au-10-decembre-2026"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Tisséo : le ticket passe à 2 euros, les abonnements flambent",
-            "resume": "Le comité syndical de Tisséo a adopté mercredi 9 décembre la nouvelle grille tarifaire des transports toulousains, applicable en juillet 2027.",
-            "details": "Le ticket unitaire passe de 1,90 à 2 euros et le carnet de dix trajets de 16 à 19 euros. Selon le groupe Métropole Écologiste, l'abonnement annuel grimpe de 625,40 à 693 euros et le pass 3 jours de 14,30 à 20 euros. L'opposition dénonce une hausse « injuste » pour les tarifs solidaires, remplacés par un ticket unique à 14 euros ; Tisséo parle d'une hausse « maîtrisée ».",
-            "src": "France 3 Occitanie",
-            "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/ticket-tisseo-a-2-euros-carnet-dix-deplacements-a-19-euros-pourquoi-et-quand-les-tarifs-du-metro-tramway-et-bus-a-toulouse-vont-augmenter-3463742.html"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "une": true,
-            "titre": "Ubisoft lève 448 millions d'euros auprès de Tencent",
-            "resume": "Ubisoft a annoncé le 9 décembre un accord engageant avec Tencent pour un investissement d'environ 448 millions d'euros destiné à soutenir sa feuille de route.",
-            "details": "Le montage combine 175 millions d'euros d'actions nouvelles de la filiale Vantage Studios, 175 millions d'obligations convertibles de cette même filiale et 98 millions d'obligations convertibles ou échangeables émises par Ubisoft Entertainment. Après l'opération, Tencent détiendrait 29,56 % du capital et des droits de vote concernés, hors conversion des obligations. Approuvé par le conseil d'administration le 8 décembre, l'accord reste soumis aux autorisations réglementaires.",
-            "src": "ABC Bourse",
-            "url": "https://www.abcbourse.com/marches/ubisoft-obtient-448-millions-d-euros-de-tencent-pour-financer-ses-prochains-jeux_707375"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "Le Damascène qui vit le sang traverser les poumons",
-        "texte": "Trois siècles avant les Européens, un médecin du Caire avait compris que le sang passe du cœur droit au cœur gauche en traversant les poumons. Ibn al-Nafis, né à Damas en 1213, le décrit vers 1242 dans son commentaire de l'anatomie du Canon d'Avicenne, en contredisant Galien qui imaginait des pores invisibles dans la cloison du cœur. Il affirme que cette cloison est épaisse et imperméable, et que le sang doit se mêler à l'air dans les poumons. L'idée ne réapparaît en Europe qu'avec Michel Servet en 1553 puis Realdo Colombo en 1559. Le texte dormit jusqu'en 1924, quand le médecin égyptien Muhyo al-Deen Altawi le redécouvrit dans un manuscrit de la bibliothèque de Berlin pour sa thèse à Fribourg. Ibn al-Nafis, mort au Caire en 1288, avait légué sa maison et sa bibliothèque à l'hôpital al-Mansuri."
-      },
-      "lecture": {
-        "en": {
-          "titre": "Tencent puts almost half a billion euros into Ubisoft",
-          "texte": "On 9 December, the French video game publisher Ubisoft announced a binding agreement with the Chinese tech giant Tencent. Tencent will invest about 448 million euros to support Ubisoft's strategic roadmap and strengthen its financial position.\nThe deal is split into three parts. Tencent will buy 175 million euros of new shares in Vantage Studios, the Ubisoft subsidiary that runs its biggest brands, and the same amount in convertible bonds issued by that subsidiary. It will also take 98 million euros of convertible or exchangeable bonds issued by Ubisoft itself.\nUbisoft's board approved the investment on 8 December, but the deal still requires regulatory approval. For a company that has struggled in recent years with delays, cost cuts and a falling share price, the money offers some breathing room. It does not mean Tencent is taking control, and no new game was announced alongside it.",
-          "vocab": [
-            {
-              "cible": "binding agreement",
-              "fr": "accord engageant",
-              "ex": "Ubisoft announced a binding agreement with the Chinese tech giant Tencent."
-            },
-            {
-              "cible": "strengthen",
-              "fr": "renforcer",
-              "ex": "…to support Ubisoft's strategic roadmap and strengthen its financial position."
-            },
-            {
-              "cible": "subsidiary",
-              "fr": "filiale",
-              "ex": "…new shares in Vantage Studios, the Ubisoft subsidiary that runs its biggest brands…"
-            },
-            {
-              "cible": "convertible bonds",
-              "fr": "obligations convertibles",
-              "ex": "…the same amount in convertible bonds issued by that subsidiary."
-            },
-            {
-              "cible": "requires",
-              "fr": "nécessite",
-              "ex": "…but the deal still requires regulatory approval."
-            },
-            {
-              "cible": "has struggled",
-              "fr": "a connu des difficultés",
-              "ex": "For a company that has struggled in recent years with delays, cost cuts and a falling share price…"
-            },
-            {
-              "cible": "breathing room",
-              "fr": "marge de manœuvre, répit",
-              "ex": "…the money offers some breathing room."
-            }
-          ],
-          "questions": [
-            {
-              "q": "How much will Tencent invest in total?",
-              "r": "About 448 million euros."
-            },
-            {
-              "q": "What must still happen before the deal is completed?",
-              "r": "It must receive regulatory approval."
-            }
-          ],
-          "src": "ABC Bourse",
-          "url": "https://www.abcbourse.com/marches/ubisoft-obtient-448-millions-d-euros-de-tencent-pour-financer-ses-prochains-jeux_707375"
-        }
       }
     }
   ]
