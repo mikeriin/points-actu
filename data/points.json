@@ -1,6 +1,53 @@
 {
-  "updatedAt": "2026-12-20T09:33:08Z",
+  "updatedAt": "2026-12-20T15:32:51Z",
   "points": [
+    {
+      "id": "2026-12-20-18",
+      "label": "Point de 18h",
+      "date": "2026-12-20",
+      "hour": 18,
+      "tz": "+1",
+      "publishedAt": "2026-12-20T17:00:00Z",
+      "sections": {
+        "france": [
+          {
+            "titre": "Présidentielle 2027 : Macron fixera les dates « dans les jours qui viennent »",
+            "resume": "Invité de France Inter ce dimanche 20 décembre, le ministre de l'Intérieur Laurent Nuñez a indiqué que le chef de l'État trancherait très prochainement sur le calendrier du scrutin.",
+            "details": "Le scrutin est pour l'instant envisagé les 18 avril et 2 mai, mais plusieurs candidats réclament de l'avancer aux 11 et 25 avril. Nuñez avait reçu les partis mardi à la demande de l'Élysée. Le décret de convocation des électeurs doit être publié au moins dix semaines avant le premier tour.",
+            "src": "Sud Radio",
+            "url": "https://www.sudradio.fr/societe/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-nunez",
+            "une": true
+          },
+          {
+            "titre": "Paris : la CRS 8 déployée aux Halles contre les appels au pillage",
+            "resume": "La préfecture de police a engagé dimanche 20 décembre, à partir de 14h, son unité spécialisée dans les violences urbaines dans le 1er arrondissement.",
+            "details": "La préfecture invoque de « nombreux appels aux pillages et à la violence » relayés sur les réseaux sociaux pour le week-end des 19 et 20 décembre. La veille au soir, le quartier des Halles avait connu des heurts sporadiques entre des groupes de jeunes très mobiles et les forces de l'ordre, en marge de l'acte X contre la vie chère. Objectif affiché : protéger les commerces à quelques jours de Noël.",
+            "src": "20 Minutes / BFMTV",
+            "url": "https://fr.headtopics.com/news/violences-urbaines-la-crs-8-mobilisee-dans-le-secteur-des-90902554"
+          }
+        ],
+        "occitanie": [
+          {
+            "titre": "Hérault : deux accidents près de Villeneuve-lès-Maguelone, six blessés",
+            "resume": "Ce dimanche 20 décembre, deux accidents survenus presque simultanément à quelques kilomètres l'un de l'autre ont fait six victimes, dont une en urgence absolue.",
+            "details": "Les sapeurs-pompiers de l'Hérault ont été mobilisés sur les deux sites, au sud de Montpellier, et la circulation a été interrompue le temps des secours. Les circonstances des deux collisions n'ont pas été précisées.",
+            "src": "Midi Libre",
+            "url": "https://www.titrespresse.com/33559322603/montpellier-dimanche-accidents"
+          },
+          {
+            "titre": "Gard : une dizaine de voitures incendiées en une semaine à Pont-Saint-Esprit",
+            "resume": "De nouveaux véhicules ont été retrouvés calcinés dimanche 20 décembre, portant à une dizaine le nombre de voitures brûlées en sept jours ; une enquête est ouverte.",
+            "details": "Les gendarmes de Bagnols-sur-Cèze et la police municipale sont mobilisés pour identifier le ou les auteurs. Les images de vidéosurveillance de la commune sont exploitées.",
+            "src": "ICI Gard Lozère",
+            "url": "https://www.ici.fr/occitanie/gard-30/pont-saint-esprit/une-dizaine-de-voitures-incendiees-en-une-semaine-a-pont-saint-esprit-une-enquete-est-ouverte-pour-retrouver-l-auteur-8465969"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Ferdinandea, l'île qui a vécu cinq mois",
+        "texte": "En juillet 1831, une île a surgi de la Méditerranée entre la Sicile et Pantelleria, et trois pays se sont disputé ce caillou fumant. Née d'une éruption volcanique sous-marine, elle atteint en quelques semaines environ 65 mètres de haut et près de 4 kilomètres de circonférence. Le 2 août 1831, le capitaine britannique Humphrey Senhouse y plante l'Union Jack et la baptise Graham ; le roi Ferdinand II des Deux-Siciles la revendique sous le nom de Ferdinandea, tandis que le géologue français Constant Prévost, venu l'étudier, la nomme Julia. Faite de cendres et de scories peu compactes, l'île est rongée par les vagues et disparaît dès décembre 1831. Son sommet repose aujourd'hui à quelques mètres sous la surface, et le banc volcanique reste surveillé : il pourrait un jour réapparaître."
+      }
+    },
     {
       "id": "2026-12-20-12",
       "label": "Point de 12h",
@@ -1774,57 +1821,6 @@
           "src": "Opex360",
           "url": "https://www.opex360.com/2026/12/10/la-marine-nationale-renforce-la-protection-de-ses-derniers-chasseurs-de-mines-tripartite-contre-les-drones/"
         }
-      }
-    },
-    {
-      "id": "2026-12-10-18",
-      "label": "Point de 18h",
-      "date": "2026-12-10",
-      "hour": 18,
-      "tz": "+1",
-      "publishedAt": "2026-12-10T17:00:00Z",
-      "sections": {
-        "defense": [
-          {
-            "titre": "Macron : l'IA ouvre le « cinquième âge de la guerre »",
-            "resume": "Devant l'École de guerre, qui fête ses 150 ans, Emmanuel Macron a appelé jeudi 10 décembre à un « effort existentiel de transformation des armées » face à l'IA et aux drones.",
-            "details": "Après le fer, le feu, la motorisation et l'atome, le chef de l'État estime que l'intelligence artificielle ouvre un nouvel âge stratégique. Il juge que le doublement du budget des armées, qu'il revendique, n'est « pas suffisant » pour suivre la course à l'IA menée par les États-Unis et la Chine. Il fixe une ligne rouge, un « contrôle humain approprié » des systèmes, et plaide pour une coopération européenne sur l'IA militaire.",
-            "src": "Franceinfo",
-            "url": "https://www.franceinfo.fr/societe/armee-securite-defense/emmanuel-macron-estime-que-l-ia-ouvre-un-nouvel-age-de-la-guerre-et-appelle-a-un-effort-existentiel-de-transformation-des-armees_8323404.html",
-            "une": true
-          }
-        ],
-        "france": [
-          {
-            "titre": "Budget de l'État : échec en CMP, retour à l'Assemblée vendredi",
-            "resume": "Adopté mercredi par le Sénat (188 voix contre 123), le projet de budget 2027 n'a pas trouvé de version commune en commission mixte paritaire et repart en seconde lecture devant les députés.",
-            "details": "Le texte revient à l'Assemblée dès vendredi 11 décembre, avec un probable nouveau recours au 49.3 par Sébastien Lecornu. Si le RN a écarté la censure sur le budget de la Sécu, Marine Le Pen laisse planer le doute sur celui de l'État tant que le gouvernement maintient le plafonnement de l'abattement fiscal des retraités.",
-            "src": "Franceinfo",
-            "url": "https://www.franceinfo.fr/economie/budget/direct-budget-la-commission-mixte-paritaire-n-a-pas-ete-conclusive-le-texte-va-etre-examine-en-seconde-lecture-a-l-assemblee-nationale_8323035.html"
-          }
-        ],
-        "occitanie": [
-          {
-            "titre": "Toulouse : tirs de mortiers devant des lycées, un agent blessé",
-            "resume": "Jeudi 10 décembre au matin, de nouvelles tentatives de blocus ont dégénéré devant plusieurs lycées de Toulouse et de l'agglomération.",
-            "details": "Au lycée Déodat-de-Séverac, un membre du personnel a été blessé par un tir de mortier d'artifice ; le proviseur dénonce une « mutation » violente du mouvement, imputée à des éléments extérieurs. Des feux ont été signalés devant d'autres établissements, le lycée de Tournefeuille a été évacué et le tramway a été temporairement interrompu. La contestation lycéenne se durcit malgré les annonces du gouvernement.",
-            "src": "France 3 Occitanie",
-            "url": "https://fr.headtopics.com/news/reportage-tensions-devant-le-lycee-deodat-de-severac-a-90619762"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Game Awards : Call of Duty MW4 et Resident Evil Veronica confirmés",
-            "resume": "La cérémonie des Game Awards, diffusée cette nuit à 1h30 heure française, accueillera la première mondiale de Call of Duty: Modern Warfare 4 et la présentation du remake de Resident Evil Veronica.",
-            "details": "Les organisateurs ont confirmé ces deux révélations en amont du show, où GTA VI part favori pour le titre de jeu de l'année. Le même jour sortent Professeur Layton et le Nouveau Monde à vapeur (PS5, PC, Switch, Switch 2) et Attack on Titan 3, qui clôturent un mois de décembre dominé par GTA VI.",
-            "src": "DLGaming",
-            "url": "https://dlgaming.fr/the-game-awards-2026-date-heure-francaise-diffusion-et-liste-des-jeux-confirmes-idA6127.html"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "La tour qu'on gravit à cheval",
-        "texte": "En 1716, le tsar Pierre le Grand serait monté à cheval jusqu'au sommet d'une tour de Copenhague, suivi de son épouse Catherine en carrosse. La Rundetaarn (« Tour ronde »), construite de 1637 à 1642 sur ordre du roi Christian IV, ne possède en effet presque aucune marche : on y monte par une rampe en spirale qui fait sept tours et demi autour d'un noyau central. Ce choix devait permettre de hisser en voiture les lourds instruments de l'observatoire astronomique installé au sommet, à près de 35 mètres de hauteur. Cet observatoire, toujours ouvert au public, est considéré comme le plus ancien d'Europe encore en fonctionnement. La tour servait aussi d'escalier d'accès à la bibliothèque de l'université, logée au-dessus de l'église de la Trinité qui lui est accolée."
       }
     }
   ]
