@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-21T03:33:11Z",
+  "updatedAt": "2026-12-21T09:32:55Z",
   "points": [
+    {
+      "id": "2026-12-21-12",
+      "label": "Point de 12h",
+      "date": "2026-12-21",
+      "hour": 12,
+      "tz": "+1",
+      "publishedAt": "2026-12-21T11:00:00Z",
+      "sections": {
+        "defense": [
+          {
+            "une": true,
+            "titre": "Macron au Liban pour un dernier Noël avec les soldats de la FINUL",
+            "resume": "Emmanuel Macron est attendu ce lundi 21 décembre au Sud-Liban auprès des militaires français de la FINUL.",
+            "details": "Selon l'AFP, le chef de l'État doit assister à des démonstrations militaires puis partager un dîner de Noël avec les soldats, sur la base de Deir Kifa d'après France Inter. Environ 700 militaires français servent dans cette force de l'ONU d'environ 7 500 hommes, dont le mandat arrive à son terme. La visite intervient dans un climat tendu entre le Hezbollah et les autorités libanaises, qui veulent le désarmer.",
+            "src": "ICI / AFP",
+            "url": "https://www.ici.fr/infos/international/emmanuel-macron-attendu-lundi-au-liban-aupres-des-troupes-francaises-de-la-finul-8148190"
+          }
+        ],
+        "france": [
+          {
+            "titre": "Projet d'attentat visant LFI : le Pnat juge l'attaque « pas imminente »",
+            "resume": "Invité de franceinfo ce lundi matin, le procureur antiterroriste Olivier Christen a estimé qu'un passage à l'acte n'était « pas imminent » mais « envisageable à relativement court terme ».",
+            "details": "Deux jeunes de 17 et 18 ans, interpellés le 18 novembre, sont mis en examen pour association de malfaiteurs terroriste et placés en détention provisoire ; l'affaire n'a été rendue publique que le 20 décembre. Selon Laurent Nuñez, les cibles incluaient des personnalités de LFI « et de tout autre bord politique » ainsi que des médias proches de l'extrême droite. Le Monde et TF1-LCI évoquent un projet d'envoi de courriers contenant de la ricine au siège de LFI ; les suspects nient.",
+            "src": "franceinfo",
+            "url": "https://www.franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html"
+          }
+        ]
+      },
+      "culture": {
+        "sujet": "Le Groenlandais qui rêvait de l'an 2000",
+        "texte": "Le premier roman jamais écrit en groenlandais imagine son pays… en l'an 2000. Publié en 1914 à Copenhague, « Singnagtugaq » (« Le Rêve ») est l'œuvre de Mathias Storch, un pasteur inuit né en 1883 à Qasigiannguit. Son héros, Pavia, jeune Groenlandais tiraillé entre tradition et société coloniale danoise, s'endort et découvre un Groenland futur, instruit et maître de son destin. Le livre critique ouvertement l'administration coloniale et la ségrégation entre Danois et Groenlandais, ce qui fit scandale. Traduit en danois dès 1915, il est aujourd'hui considéré comme l'acte de naissance de la littérature groenlandaise moderne."
+      }
+    },
     {
       "id": "2026-12-21-06",
       "label": "Point de 6h",
@@ -1767,46 +1800,6 @@
       "culture": {
         "sujet": "Treize tours pour lire le Soleil",
         "texte": "Sur une colline désertique du nord du Pérou, treize tours de pierre alignées forment le plus ancien calendrier solaire connu des Amériques. Construit à Chankillo vers le IVe siècle avant notre ère, l'ensemble s'étire sur environ 300 mètres le long d'une crête orientée nord-sud. Vu depuis deux points d'observation situés de part et d'autre, le Soleil se lève et se couche entre des tours différentes au fil de l'année, ce qui permettait de dater les jours à deux ou trois jours près. Les tours extrêmes correspondent aux solstices de juin et de décembre. Leur fonction astronomique n'a été démontrée qu'en 2007, dans la revue Science, par les archéologues Iván Ghezzi et Clive Ruggles. Le site est inscrit au patrimoine mondial de l'Unesco depuis 2021."
-      }
-    },
-    {
-      "id": "2026-12-11-12",
-      "label": "Point de 12h",
-      "date": "2026-12-11",
-      "hour": 12,
-      "tz": "+1",
-      "publishedAt": "2026-12-11T11:00:00Z",
-      "sections": {
-        "france": [
-          {
-            "titre": "Budget 2027 : Lecornu s'apprête à dégainer un nouveau 49.3",
-            "resume": "Après l'échec de la commission mixte paritaire mercredi, le budget de l'État revient ce vendredi 11 décembre à l'Assemblée, où le Premier ministre doit engager sa responsabilité dans l'après-midi.",
-            "details": "Faute de majorité, Sébastien Lecornu ne laissera pas les députés débattre du texte en nouvelle lecture. Les motions de censure déposées en réponse devraient être examinées lundi. Le gouvernement vise une adoption définitive les 18 ou 19 décembre, encore par 49.3, après un dernier passage au Sénat.",
-            "src": "LCP",
-            "url": "https://lcp.fr/actualites/budget-2027-vers-un-nouveau-493-apres-l-echec-des-negociations-entre-deputes-et",
-            "une": true
-          },
-          {
-            "titre": "Fonction publique : rendez-vous salarial décisif avec les syndicats",
-            "resume": "Le gouvernement reçoit ce vendredi 11 décembre les huit organisations syndicales de la fonction publique pour une nouvelle réunion sur les rémunérations.",
-            "details": "Les syndicats réclament le dégel et la revalorisation du point d'indice ainsi qu'une refonte des grilles, après la journée de grève du 1er décembre. Ils reprochent à l'exécutif de ne pas avoir fourni les chiffres promis lors de la réunion du 13 novembre. Le rendez-vous intervient au lendemain de la clôture des élections professionnelles, et à quelques jours de l'adoption du budget 2027 qui doit financer d'éventuelles mesures.",
-            "src": "Le Mag Finances",
-            "url": "https://www.lemagfinances.fr/greve-1er-decembre-2026-salaires-agents-publics/"
-          }
-        ],
-        "jeuvideo": [
-          {
-            "titre": "Game Awards : BioShock 4, The Witcher 4 et Ace Attorney volent la vedette",
-            "resume": "Au-delà du sacre de GTA VI, la cérémonie des Game Awards, achevée dans la nuit, a enchaîné les révélations de grosses licences.",
-            "details": "GTA VI repart avec huit trophées dont celui de jeu de l'année. Côté annonces, BioShock 4, un jeu Le Seigneur des anneaux centré sur Legolas et une nouvelle bande-annonce de The Witcher 4 ont été montrés, avant un « one more thing » final de Capcom : Ace Attorney: Next Chapter, retour de sa série d'avocats. Big Walk, du studio House House, a été sacré meilleur jeu multijoueur.",
-            "src": "Tom's Guide",
-            "url": "https://www.tomsguide.com/news/live/game-awards-2026-live-updates"
-          }
-        ]
-      },
-      "culture": {
-        "sujet": "La fillette de six ans envoyée apprendre l'Occident",
-        "texte": "En décembre 1871, le Japon envoie une fillette de six ans, Tsuda Umeko, de l'autre côté du Pacifique pour y grandir à l'américaine. Elle fait partie de la mission Iwakura, une ambassade de près de cinquante dignitaires et d'une soixantaine d'étudiants partie de Yokohama le 23 décembre 1871 pour étudier les États-Unis et l'Europe. Parmi eux, cinq filles seulement, choisies pour devenir les futures éducatrices d'un Japon en pleine ère Meiji. Hébergée à Washington, Umeko n'en revient qu'en 1882, ayant presque oublié le japonais. Elle repart étudier la biologie au Bryn Mawr College, puis fonde en 1900 à Tokyo une école d'anglais pour femmes, devenue l'université Tsuda. Depuis juillet 2024, son portrait orne le nouveau billet de 5 000 yens."
       }
     }
   ]
