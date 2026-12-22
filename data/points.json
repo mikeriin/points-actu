@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-22T03:32:29Z",
+ "updatedAt": "2026-12-22T09:32:29Z",
  "points": [
+  {
+   "id": "2026-12-22-12",
+   "label": "Point de 12h",
+   "date": "2026-12-22",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-22T11:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Après la FINUL, Macron va défendre son plan à Beyrouth",
+      "resume": "Au deuxième jour de sa visite au Liban, Emmanuel Macron est attendu ce mardi 22 décembre à Beyrouth auprès du président Joseph Aoun.",
+      "details": "L'entretien doit porter sur la suite de la FINUL, dont le mandat s'achève le 31 décembre, et sur le soutien à une armée libanaise à court de moyens. Lundi, le chef de l'État a posé trois conditions à une nouvelle mission multinationale : respect de la souveraineté du Liban, demande formelle de Beyrouth et mécanisme de coordination auquel Paris participerait. Aucun déploiement n'est décidé à ce stade.",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+      "une": true
+     }
+    ],
+    "france": [
+     {
+      "titre": "Canal+ menace de couper les vivres au cinéma français",
+      "resume": "Le cinéma français s'inquiète après le lancement par Canal+, lundi 21 décembre, d'une procédure pouvant mener à la résiliation de ses accords de financement.",
+      "details": "Le groupe réagit au budget 2027, qui fait passer la TVA sur la télévision payante de 10 % à 20 %. Rien n'est encore rompu : une concertation de 30 jours est obligatoire, et Canal+ propose de réunir la filière dans la seconde quinzaine de janvier. Le réalisateur Dominik Moll prévient sur franceinfo qu'il y aurait « beaucoup moins de films financés ».",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/culture/cinema/canal-menace-de-resilier-ses-accords-de-financement-du-cinema-il-y-aura-beaucoup-moins-de-films-finances-s-inquiete-le-realisateur-dominik-moll_8339672.html"
+     },
+     {
+      "titre": "Soldes d'hiver : une semaine de plus, jusqu'au 9 février",
+      "resume": "Les soldes d'hiver 2027 dureront cinq semaines au lieu de quatre, du 6 janvier au 9 février, selon l'annonce faite lundi par le Premier ministre Sébastien Lecornu.",
+      "details": "L'exécutif veut soutenir les commerçants après un automne difficile, marqué par la mobilisation sociale. L'arrêté reste à signer par le ministre du Commerce Serge Papin, en principe avant Noël. Il devra préciser le sort des départements à calendrier dérogatoire, dont ceux de Lorraine.",
+      "src": "TPE Actu",
+      "url": "https://tpeactu.fr/2026/12/22/soldes-hiver-2027-prolongation-9-fevrier/"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le navigateur polynésien caché derrière un pinceau anonyme",
+    "texte": "Pendant près de deux siècles, l'un des artistes du premier voyage de Cook n'a pas eu de nom : les spécialistes l'appelaient « l'Artiste du Chef du deuil ». Ses aquarelles, conservées à la British Library, étaient parfois attribuées au naturaliste Joseph Banks. Leur auteur était en réalité Tupaia, prêtre et navigateur originaire de Raiatea, embarqué sur l'Endeavour à Tahiti en 1769. Une lettre de Banks à son ami Dawson Turner a livré la clé, en évoquant un dessin fait par Tupaia. On y voit un Māori et un Européen, sans doute Banks lui-même, échanger une langouste contre un morceau d'étoffe. Tupaia, qui servit aussi d'interprète en Nouvelle-Zélande, mourut à Batavia, l'actuelle Jakarta, à la fin de 1770, sans avoir revu son île."
+   }
+  },
   {
    "id": "2026-12-22-06",
    "label": "Point de 6h",
@@ -1783,39 +1823,6 @@
    "culture": {
     "sujet": "Nüshu, l'écriture que seules les femmes savaient lire",
     "texte": "Dans le comté de Jiangyong, au sud du Hunan, des paysannes chinoises ont utilisé pendant des siècles une écriture secrète que les hommes ne savaient pas lire : le nüshu, littéralement « écriture des femmes ». Tenues à l'écart de l'apprentissage des caractères chinois, elles notaient le dialecte local avec des signes phonétiques fins et penchés, en forme de losanges, brodés sur des éventails ou des mouchoirs. On s'en servait notamment pour les « livres du troisième jour », des cahiers de chants offerts à une amie trois jours après son mariage, quand elle quittait son village. Le monde universitaire ne s'y intéresse qu'au début des années 1980, alors que les dernières lectrices vieillissent. Yang Huanyi, considérée comme la dernière à l'avoir apprise de manière traditionnelle, meurt en septembre 2004. En juin 2017, la version 10.0 d'Unicode intègre 396 caractères nüshu, ce qui permet désormais de l'écrire sur n'importe quel ordinateur."
-   }
-  },
-  {
-   "id": "2026-12-12-12",
-   "label": "Point de 12h",
-   "date": "2026-12-12",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-12T11:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Paris et Kinshasa dépoussièrent leur accord militaire de 1974",
-      "resume": "La ministre des Armées Catherine Vautrin et son homologue congolais Guy Kabombo Muadiamvita ont signé à l'hôtel de Brienne un accord de coopération et sur le statut des forces, annonce la presse congolaise ce samedi 12 décembre.",
-      "details": "Le texte remplace l'accord technique de 1974, socle historique de la coopération militaire franco-congolaise. Les deux ministres en avaient engagé la modernisation lors d'une rencontre à Paris en avril 2026, Kinshasa réclamant un partenariat axé sur la professionnalisation de ses forces armées. Un accord sur le statut des forces fixe le cadre juridique des militaires déployés ou en formation dans l'autre pays.",
-      "src": "actualite.cd",
-      "url": "https://actualite.cd/2026/12/12/rdc-france-kinshasa-et-paris-actualisent-leur-accord-de-cooperation-militaire-de-1974",
-      "une": true
-     }
-    ],
-    "france": [
-     {
-      "titre": "Budget de l'État : la censure se jouera lundi à l'Assemblée",
-      "resume": "Après le 49.3 de Sébastien Lecornu sur la partie recettes du budget de l'État, les motions de censure doivent être déposées avant ce samedi 16h30 et seront examinées lundi 14 décembre.",
-      "details": "Une motion doit réunir 288 voix pour faire tomber le gouvernement ; vendredi, celles de la gauche sur le budget de la Sécu n'en ont obtenu que 125 et 172. Le RN, arbitre du scrutin, souffle le chaud et le froid : Jean-Philippe Tanguy ne voit « pas de raison de censurer » tout en gardant l'option « sur la table ». L'exécutif vise une adoption définitive des textes budgétaires les 18 ou 19 décembre.",
-      "src": "France Info",
-      "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-declenche-le-49-3-sur-la-partie-recettes-du-projet-de-loi-de-finances-la-gauche-depose-deux-motions-de-censure-en-reaction_8325534.html"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le foie de chien qui empoisonna l'Antarctique",
-    "texte": "En janvier 1913, l'explorateur suisse Xavier Mertz est peut-être mort en Antarctique pour avoir trop bien mangé : le foie de ses chiens de traîneau. Le 14 décembre 1912, son compagnon Belgrave Ninnis avait disparu dans une crevasse avec l'attelage qui portait l'essentiel des vivres de l'expédition australasienne de Douglas Mawson. Pour survivre sur les quelque 500 km du retour, Mawson et Mertz abattirent un à un les chiens restants, sans rien gaspiller, foies compris. Or le foie de husky est si riche en vitamine A qu'une petite portion suffit à provoquer une intoxication : perte de peau, chute des cheveux, délire. Mertz mourut le 8 janvier 1913 ; l'hypothèse de l'hypervitaminose A fut avancée en 1969 dans le Medical Journal of Australia. Mawson, rescapé, atteignit seul sa base de Cap Denison le 8 février, quelques heures après le départ du navire Aurora, et dut y passer un deuxième hiver."
    }
   }
  ]
