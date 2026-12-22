@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-22T09:32:29Z",
+ "updatedAt": "2026-12-22T15:32:45Z",
  "points": [
+  {
+   "id": "2026-12-22-18",
+   "label": "Point de 18h",
+   "date": "2026-12-22",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2026-12-22T17:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "« Ne pas abandonner la FINUL » : Macron quitte Beyrouth sur un avertissement",
+      "resume": "Après son entretien avec le président Joseph Aoun, ce mardi 22 décembre au palais de Baabda, Emmanuel Macron a plaidé pour ne pas abandonner la FINUL juste avant de quitter le Liban.",
+      "details": "Le chef de l'État a aussi assuré que la France soutient la reconstruction du pays. Le retrait des Casques bleus doit débuter le 31 décembre, et Paris redoute un vide sécuritaire dans le Sud. Joseph Aoun est sous la pression du Hezbollah, qui refuse d'être désarmé, tandis qu'Israël lie son propre retrait à ce désarmement.",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
+      "une": true
+     }
+    ],
+    "jeuvideo": [
+     {
+      "titre": "Zelda au cinéma : Nintendo dévoile la première bande-annonce et Ganondorf",
+      "resume": "Nintendo a diffusé ce mardi 22 décembre, lors d'un Nintendo Direct dédié, la première bande-annonce du film The Legend of Zelda.",
+      "details": "Les images, en prises de vues réelles, montrent notamment le château d'Hyrule et le domaine des Zoras. Uli Latukefu incarne Ganondorf et Dichen Lachman joue Impa, face à Benjamin Evan Ainsworth (Link) et Bo Bragason (Zelda). Réalisé par Wes Ball, le film est attendu en salles le 30 avril 2027. Nintendo avait prévenu qu'aucun jeu ne serait annoncé.",
+      "src": "Game Informer",
+      "url": "https://gameinformer.com/nintendo-direct/2026/12/22/check-out-the-first-trailer-for-the-legend-of-zelda-movie"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "L'homme qui emporta 84 consonnes avec lui",
+    "texte": "Le 7 octobre 1992, une langue entière s'est éteinte en Turquie avec un seul homme, Tevfik Esenç. Il était le dernier à parler couramment l'oubykh, venu des rives caucasiennes de la mer Noire, d'où son peuple avait été chassé vers l'Empire ottoman en 1864. Cette langue comptait 84 consonnes selon le décompte courant, l'un des plus riches inventaires connus hors des langues à clics ; le français en a une vingtaine. À l'inverse, elle se contentait de deux ou trois voyelles, les linguistes en débattent encore. Le Français Georges Dumézil l'a décrite avec l'aide d'Esenç, qui apprit même à écrire sa langue dans la transcription du savant. Grâce à ce travail patient, l'oubykh survit dans des textes et des enregistrements, mais plus dans aucune conversation."
+   }
+  },
   {
    "id": "2026-12-22-12",
    "label": "Point de 12h",
@@ -1799,30 +1832,6 @@
      "src": "Nintendo Life",
      "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
     }
-   }
-  },
-  {
-   "id": "2026-12-12-18",
-   "label": "Point de 18h",
-   "date": "2026-12-12",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-12T17:00:00Z",
-   "sections": {
-    "occitanie": [
-     {
-      "une": true,
-      "titre": "Mort de Valentin à Nîmes : la préfecture interdit le rassemblement de dimanche",
-      "resume": "La préfecture du Gard a interdit un rassemblement non déclaré prévu dimanche 13 décembre à 15h sur l'esplanade Charles-de-Gaulle, à Nîmes, en mémoire de Valentin Rey.",
-      "details": "Cet employé municipal de 22 ans a été tué de plusieurs coups de couteau dans la nuit du 5 au 6 décembre en centre-ville. Les appels à manifester, relayés sur les réseaux sociaux notamment par des comptes d'extrême droite, n'avaient fait l'objet d'aucune déclaration. La préfète invoque aussi le risque de troubles à l'ordre public près du marché de Noël, très fréquenté. Un hommage officiel avec une marche avait déjà eu lieu vendredi à Langlade, son village.",
-      "src": "ICI Gard",
-      "url": "https://www.ici.fr/occitanie/gard-30/nimes/mort-de-valentin-un-rassemblement-prevu-mais-non-declare-est-interdit-par-la-prefecture-du-gard-8859317"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Nüshu, l'écriture que seules les femmes savaient lire",
-    "texte": "Dans le comté de Jiangyong, au sud du Hunan, des paysannes chinoises ont utilisé pendant des siècles une écriture secrète que les hommes ne savaient pas lire : le nüshu, littéralement « écriture des femmes ». Tenues à l'écart de l'apprentissage des caractères chinois, elles notaient le dialecte local avec des signes phonétiques fins et penchés, en forme de losanges, brodés sur des éventails ou des mouchoirs. On s'en servait notamment pour les « livres du troisième jour », des cahiers de chants offerts à une amie trois jours après son mariage, quand elle quittait son village. Le monde universitaire ne s'y intéresse qu'au début des années 1980, alors que les dernières lectrices vieillissent. Yang Huanyi, considérée comme la dernière à l'avoir apprise de manière traditionnelle, meurt en septembre 2004. En juin 2017, la version 10.0 d'Unicode intègre 396 caractères nüshu, ce qui permet désormais de l'écrire sur n'importe quel ordinateur."
    }
   }
  ]
