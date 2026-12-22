@@ -1,6 +1,103 @@
 {
- "updatedAt": "2026-12-21T15:33:10Z",
+ "updatedAt": "2026-12-22T03:32:29Z",
  "points": [
+  {
+   "id": "2026-12-22-06",
+   "label": "Point de 6h",
+   "date": "2026-12-22",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-22T05:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Liban : Macron veut une nouvelle force multinationale après la FINUL",
+      "resume": "Devant les soldats français de Deir Kifa, Emmanuel Macron a plaidé lundi 21 décembre pour une « nouvelle mission multinationale » en appui de l'armée libanaise.",
+      "details": "Le chef de l'État pose trois conditions : respecter la souveraineté du Liban, répondre à une demande de ses autorités et agir avec des partenaires. Il a aussi réclamé le retrait israélien du pays. Le mandat de la FINUL, où servent environ 700 Français, expire le 31 décembre, et ni les effectifs ni les pays contributeurs d'une éventuelle relève ne sont connus. Un entretien avec le président libanais Joseph Aoun est prévu ce mardi.",
+      "src": "Ouest-France",
+      "url": "https://www.ouest-france.fr/politique/emmanuel-macron/aux-cotes-des-soldats-francais-au-liban-emmanuel-macron-appelle-au-deploiement-dune-nouvelle-mission-multinationale-apres-la-finul-9b468796-fd64-11f1-ac39-07ca3283b1bc",
+      "une": true
+     }
+    ],
+    "france": [
+     {
+      "titre": "Budget 2027 : gauche et droite saisissent le Conseil constitutionnel",
+      "resume": "Plusieurs groupes parlementaires, de gauche comme de droite, ont annoncé lundi 21 décembre en fin de journée avoir saisi le Conseil constitutionnel sur le budget 2027.",
+      "details": "Les budgets de l'État et de la Sécurité sociale ont été définitivement adoptés le 18 décembre, par 49.3 et après le rejet des dernières motions de censure. Le Premier ministre Sébastien Lecornu avait lui-même annoncé une saisine, notamment sur des mesures à effet rétroactif. La décision des Sages est attendue avant la promulgation.",
+      "src": "Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/budget-2027-de-la-gauche-a-la-droite-les-recours-se-multiplient-devant-le-conseil-constitutionnel-0a1adb9fbf71b2036aba96c35dae8e3d"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Baccarat : l'État allège de 300 000 euros la facture de la cristallerie",
+      "resume": "En visite à Baccarat (Meurthe-et-Moselle) lundi 21 décembre, le ministre délégué à l'Industrie Sébastien Martin a annoncé 300 000 euros d'aide pour la cristallerie dès janvier 2027.",
+      "details": "Le dispositif compense les coûts indirects du carbone, qui renchérissent l'électricité des industriels exposés à la concurrence internationale ; environ 900 industries sont concernées en France. L'aide doit contribuer à rénover les fours et à porter la part d'équipements électriques de 30 à 53 %. Elle peut aussi financer les procédés destinés à retirer le plomb du cristal.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/en-visite-a-baccarat-le-ministre-de-l-industrie-annonce-300-000-euros-d-aides-pour-la-cristallerie-3469931.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Les mousses réveillées après 400 ans de glace",
+    "texte": "Sur l'île d'Ellesmere, dans l'Arctique canadien, des mousses ensevelies sous un glacier depuis environ 400 ans se sont remises à pousser. La biologiste Catherine La Farge, de l'université de l'Alberta, les a repérées au bord du glacier Teardrop, qui reculait alors de 3 à 4 mètres par an. La datation au carbone 14 situe leur enfouissement pendant le petit âge glaciaire, entre 1550 et 1850 environ. En laboratoire, des fragments broyés et posés sur du terreau ont donné de nouvelles pousses. L'étude, parue en 2013 dans la revue PNAS, s'explique par une particularité de ces plantes : beaucoup de leurs cellules peuvent se reprogrammer pour reconstruire un individu entier. Les glaciers ne libèrent donc pas seulement de la roche nue, mais parfois des végétaux capables de recoloniser le terrain."
+   },
+   "lecture": {
+    "en": {
+     "titre": "Macron Calls for a New Mission in Lebanon",
+     "texte": "French President Emmanuel Macron spent Monday evening with French peacekeepers in southern Lebanon, only ten days before their UN mission comes to an end. About 700 French soldiers serve in the force, known as UNIFIL, whose mandate expires on December 31.\nSpeaking at the Deir Kifa base, Macron called for a new multinational mission to support the Lebanese army. He wants to avoid a security vacuum in the south of the country once the peacekeepers leave. However, he set clear conditions: the mission must respect Lebanon's sovereignty, respond to a request from its authorities and involve several partners. He also called on Israel to withdraw from Lebanese territory.\nFor now, many questions remain unanswered. No detailed plan has been announced, and nobody knows how many troops would take part. Macron was due to discuss the issue with Lebanese President Joseph Aoun on Tuesday, before the withdrawal of the UN force changes the situation on the ground.",
+     "vocab": [
+      {
+       "cible": "peacekeeper",
+       "fr": "casque bleu, soldat de la paix",
+       "ex": "French President Emmanuel Macron spent Monday evening with French peacekeepers in southern Lebanon, only ten days before their UN mission comes to an end."
+      },
+      {
+       "cible": "to expire",
+       "fr": "expirer, arriver à échéance",
+       "ex": "About 700 French soldiers serve in the force, known as UNIFIL, whose mandate expires on December 31."
+      },
+      {
+       "cible": "to call for",
+       "fr": "appeler à, réclamer",
+       "ex": "Speaking at the Deir Kifa base, Macron called for a new multinational mission to support the Lebanese army."
+      },
+      {
+       "cible": "a security vacuum",
+       "fr": "un vide sécuritaire",
+       "ex": "He wants to avoid a security vacuum in the south of the country once the peacekeepers leave."
+      },
+      {
+       "cible": "to withdraw",
+       "fr": "se retirer",
+       "ex": "He also called on Israel to withdraw from Lebanese territory."
+      },
+      {
+       "cible": "to take part",
+       "fr": "participer",
+       "ex": "No detailed plan has been announced, and nobody knows how many troops would take part."
+      },
+      {
+       "cible": "to be due to",
+       "fr": "devoir (prévu), être censé",
+       "ex": "Macron was due to discuss the issue with Lebanese President Joseph Aoun on Tuesday, before the withdrawal of the UN force changes the situation on the ground."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Why does Macron want a new multinational mission in Lebanon?",
+       "r": "To support the Lebanese army and avoid a security vacuum when UNIFIL leaves."
+      },
+      {
+       "q": "What do we still not know about the possible mission?",
+       "r": "There is no detailed plan, and the number of troops is unknown."
+      }
+     ],
+     "src": "Euronews",
+     "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops"
+    }
+   }
+  },
   {
    "id": "2026-12-21-18",
    "label": "Point de 18h",
@@ -1719,101 +1816,6 @@
    "culture": {
     "sujet": "Le foie de chien qui empoisonna l'Antarctique",
     "texte": "En janvier 1913, l'explorateur suisse Xavier Mertz est peut-être mort en Antarctique pour avoir trop bien mangé : le foie de ses chiens de traîneau. Le 14 décembre 1912, son compagnon Belgrave Ninnis avait disparu dans une crevasse avec l'attelage qui portait l'essentiel des vivres de l'expédition australasienne de Douglas Mawson. Pour survivre sur les quelque 500 km du retour, Mawson et Mertz abattirent un à un les chiens restants, sans rien gaspiller, foies compris. Or le foie de husky est si riche en vitamine A qu'une petite portion suffit à provoquer une intoxication : perte de peau, chute des cheveux, délire. Mertz mourut le 8 janvier 1913 ; l'hypothèse de l'hypervitaminose A fut avancée en 1969 dans le Medical Journal of Australia. Mawson, rescapé, atteignit seul sa base de Cap Denison le 8 février, quelques heures après le départ du navire Aurora, et dut y passer un deuxième hiver."
-   }
-  },
-  {
-   "id": "2026-12-12-06",
-   "label": "Point de 6h",
-   "date": "2026-12-12",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-12T05:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "titre": "Budget de l'État : troisième 49.3 en une journée pour Lecornu",
-      "resume": "Vendredi 11 décembre après-midi, Sébastien Lecornu a engagé la responsabilité du gouvernement sur la partie recettes du budget de l'État 2027, après deux 49.3 sur le budget de la Sécurité sociale.",
-      "details": "Le texte revenait à l'Assemblée en nouvelle lecture après l'échec de la commission mixte paritaire. Le PS annonce une motion de censure, s'ajoutant à celles de LFI et des Écologistes, examinées en début de semaine prochaine. Sans les voix du RN, qui a refusé de censurer le matin même, elles ont peu de chances d'aboutir ; le Premier ministre juge que le risque de « crise financière » s'éloigne.",
-      "src": "France 24",
-      "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression",
-      "une": true
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Sortie de l'Alsace du Grand Est : Bierry dézingue le rapport de l'État",
-      "resume": "Le président de la Collectivité européenne d'Alsace, Frédéric Bierry, a répliqué vendredi 11 décembre au rapport des inspections générales défavorable à une sortie de l'Alsace de la région Grand Est.",
-      "details": "Il juge la méthode « pas sérieuse » et promet : « nous n'allons pas nous taire ». Le rapport chiffre le surcoût à au moins 200 millions d'euros et estime qu'un Grand Est sans l'Alsace perdrait près de 35 % de sa population et 39 % de sa richesse produite. Des élus alsaciens dénoncent un document « à charge », bâti sur les seules données de la Région ; l'Assemblée avait adopté la proposition de loi en première lecture en avril (131 voix contre 100).",
-      "src": "ICI Alsace",
-      "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-alsace/l-etat-n-a-t-il-pas-honte-frederic-bierry-repond-a-l-etude-d-impact-d-une-sortie-de-l-alsace-du-grand-est-4101085"
-     },
-     {
-      "titre": "Strasbourg se souvient de l'attentat du marché de Noël, huit ans après",
-      "resume": "Plusieurs cérémonies ont eu lieu vendredi 11 décembre à Strasbourg pour le huitième anniversaire de l'attaque du 11 décembre 2018.",
-      "details": "L'attentat, perpétré près du marché de Noël, avait fait cinq morts. Huit ans plus tard, de nombreuses victimes sont toujours engagées dans des procédures pour obtenir reconnaissance et indemnisation.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/alsace"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le roman en vers qui prédit l'avenir",
-    "texte": "Au Vietnam, on ouvre encore un poème de 3 254 vers au hasard pour savoir si l'on doit se marier ou partir en voyage. Ce poème, c'est Truyện Kiều (« Le Conte de Kiều »), écrit au début du XIXe siècle par le mandarin Nguyễn Du (1766-1820). Il est composé en lục bát, un mètre populaire qui alterne vers de six et de huit syllabes, et rédigé en chữ Nôm, l'écriture démotique vietnamienne dérivée des caractères chinois. L'intrigue reprend un roman chinois du XVIIe siècle : une jeune femme se vend pour sauver son père et traverse quinze ans de malheurs. Cette pratique divinatoire, le « bói Kiều », consiste à interpréter le vers sur lequel tombe le doigt, comme on le faisait en Europe avec Virgile."
-   },
-   "lecture": {
-    "en": {
-     "titre": "France's prime minister survives by skipping the vote",
-     "texte": "On Friday, French Prime Minister Sébastien Lecornu used a special constitutional tool, known as Article 49.3, three times in a single day. This article allows the government to pass a budget text without a vote in the National Assembly, unless MPs bring down the government with a motion of censure.\nIn the morning, two left-wing motions against the social security budget failed. They needed 288 votes but received only 125 and 172, because the far-right National Rally refused to support them. Lecornu then immediately triggered a new 49.3 on the social security budget, and later on the revenue part of the state budget for 2027.\nThe Socialists say they will file another motion, which MPs should debate early next week. However, without the National Rally, it is unlikely to succeed. The prime minister now believes that the risk of a financial crisis is fading, but the final budget still has to be adopted before the end of December.",
-     "vocab": [
-      {
-       "cible": "to bring down",
-       "fr": "faire tomber, renverser",
-       "ex": "unless MPs bring down the government with a motion of censure"
-      },
-      {
-       "cible": "to trigger",
-       "fr": "déclencher",
-       "ex": "Lecornu then immediately triggered a new 49.3"
-      },
-      {
-       "cible": "revenue",
-       "fr": "recettes",
-       "ex": "later on the revenue part of the state budget for 2027"
-      },
-      {
-       "cible": "to file",
-       "fr": "déposer (un texte officiel)",
-       "ex": "The Socialists say they will file another motion"
-      },
-      {
-       "cible": "to succeed",
-       "fr": "réussir, aboutir",
-       "ex": "it is unlikely to succeed"
-      },
-      {
-       "cible": "to fade",
-       "fr": "s'estomper, s'éloigner",
-       "ex": "the risk of a financial crisis is fading"
-      },
-      {
-       "cible": "to be adopted",
-       "fr": "être adopté",
-       "ex": "the final budget still has to be adopted before the end of December"
-      }
-     ],
-     "questions": [
-      {
-       "q": "Why did the two left-wing motions fail on Friday morning?",
-       "r": "Because the National Rally refused to vote for them, so they got far fewer than 288 votes."
-      },
-      {
-       "q": "What does Article 49.3 allow the government to do?",
-       "r": "Pass a budget text without a vote, unless a motion of censure brings it down."
-      }
-     ],
-     "src": "France 24",
-     "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression"
-    }
    }
   }
  ]
