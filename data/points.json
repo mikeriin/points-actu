@@ -1,6 +1,67 @@
 {
- "updatedAt": "2026-12-23T09:32:28Z",
+ "updatedAt": "2026-12-23T15:32:46Z",
  "points": [
+  {
+   "id": "2026-12-23-18",
+   "label": "Point de 18h",
+   "date": "2026-12-23",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2026-12-23T17:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Présidentielle avancée d'une semaine : on votera les 11 et 25 avril",
+      "resume": "L'Élysée a annoncé mercredi 23 décembre après-midi que le premier tour aura lieu le 11 avril 2027 et le second le 25 avril.",
+      "details": "Le calendrier initial, 18 avril et 2 mai, plaçait le second tour au lendemain des manifestations du 1er-Mai et faisait craindre des troubles à l'ordre public. Raphaël Glucksmann, Bruno Retailleau, Édouard Philippe et David Lisnard réclamaient ce changement. Revers de la médaille : le 25 avril tombe pendant les vacances de deux zones scolaires, contre une seule le 2 mai. Les candidats ont aussi une semaine de moins pour réunir leurs 500 parrainages.",
+      "src": "Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/le-premier-tour-de-la-presidentielle-avance-au-11-avril-le-second-tour-au-25-avril-annonce-l-elysee-a3f222443e48d5e1ba528f43678a772c",
+      "une": true
+     },
+     {
+      "titre": "Hôpital : le forfait journalier passerait à 26,50 euros en février",
+      "resume": "Le gouvernement prévoit de relever les forfaits hospitaliers au 1er février 2027, selon un courrier à la Cnam consulté mercredi 23 décembre par l'AFP.",
+      "details": "Le forfait journalier passerait de 23 à 26,50 euros, celui de psychiatrie de 17 à 18,50 euros et celui d'un passage aux urgences de 23 à 28,50 euros. La hausse reporterait une partie des dépenses vers les complémentaires santé, et les syndicats redoutent un effet sur les cotisations. La CGT dénonce un « passage en force ». Il ne s'agit encore que de projets d'arrêté et de décret.",
+      "src": "MoneyVox",
+      "url": "https://www.moneyvox.fr/votre-argent/actualites/111865/sante-augmentation-en-vue-pour-les-forfaits-hospitaliers-le-1er-fevrier"
+     },
+     {
+      "titre": "Budget 2027 : près de 2 milliards gelés en plus dans les ministères",
+      "resume": "Une circulaire de la direction du budget, consultée par France Inter, impose aux ministères un gel supplémentaire de près de deux milliards d'euros.",
+      "details": "La copie initiale du budget, adopté par 49.3, ne prévoyait pas un gel de cette ampleur. Après la présidentielle, ces crédits pourront être rendus aux ministères, reportés à l'année suivante ou supprimés. Le député Éric Coquerel dénonce « un coup de rabot dans le dos ».",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/economie/budget/dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de-deux-milliards-d-euros-supplementaires-aux-ministeres_8341271.html"
+     },
+     {
+      "titre": "Auchan : la CGT appelle à la grève juste avant le réveillon",
+      "resume": "La CGT Auchan appelle à la grève ou au débrayage dans toute la France les 23 et 24 décembre.",
+      "details": "Le syndicat dénonce l'absence de prime, les salaires et un accord sur le temps de travail qui permettrait, selon un délégué, plus de 12 semaines consécutives à 42 heures. Il rappelle aussi le plan social annoncé, avec 2 389 suppressions de postes. La mobilisation restait modeste mercredi à Noyelles-Godault (Pas-de-Calais), avec une quinzaine de personnes rassemblées. Aucun bilan national n'était disponible.",
+      "src": "France 3",
+      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/lens/au-reveillon-ce-sont-les-enfants-qui-vont-coucher-les-parents-a-la-veille-des-fetes-de-noel-une-greve-a-auchan-pour-denoncer-les-conditions-de-travail-3470666.html"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Toulouse : un os gravé en ibère, première découverte du genre en France",
+      "resume": "Un os de mouton d'environ 2 100 ans portant sept signes ibériques a été mis au jour à Pech David, à Toulouse, rapporte France 3 ce mercredi 23 décembre.",
+      "details": "Les objets comparables provenaient jusqu'ici d'Espagne. Le fragment, étudié par l'équipe d'archéologues d'Éveha, mesure environ 13 centimètres et est percé à chaque extrémité, ce qui évoque un pendentif ou une étiquette. Son propriétaire reste inconnu : commerçant ibère, voyageur ou habitant du lieu initié à cette écriture.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/grave-il-y-a-2-100-ans-dans-une-langue-presque-indechiffrable-cet-os-decouvert-a-toulouse-est-une-premiere-en-france-3470426.html"
+     },
+     {
+      "titre": "Andoccat : l'Occitanie s'allie à la Catalogne et à l'Andorre",
+      "resume": "Les trois territoires pyrénéens préparent une structure commune pour capter des fonds européens, détaille France 3 ce mercredi 23 décembre.",
+      "details": "Carole Delga, Salvador Illa et Xavier Espot ont signé la déclaration d'intention le 16 décembre. Le futur groupement européen de coopération territoriale, basé à La Seu d'Urgell, travaillera sur l'économie, la mobilité, le développement durable de la montagne et la culture. Il n'a pas encore d'existence juridique.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/occitanie-catalogne-et-andorre-preparent-andoccat-une-alliance-transfrontaliere-dans-les-pyrenees-pour-capter-des-fonds-europeens-3470567.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Trois balles de cuir dans des tombes de cavaliers",
+    "texte": "Il y a environ 3 000 ans, aux portes de l'Asie centrale, on enterrait déjà des morts avec leur balle. Trois exemplaires en cuir ont été retrouvés dans le cimetière de Yanghai, près de Turfan, dans le nord-ouest de la Chine. La datation au carbone 14 les situe entre 1189 et 911 avant notre ère, ce qui en fait les plus anciennes balles de cuir connues d'Eurasie. Elles mesurent de 7,4 à 9,2 centimètres de diamètre, à peu près la taille d'une balle de baseball ou un peu plus. Deux d'entre elles accompagnaient de probables cavaliers, ce qui a fait penser à un ancêtre du polo. Mais les chercheurs restent prudents : les bâtons courbes découverts sur le site sont plus récents, et la règle du jeu demeure inconnue."
+   }
+  },
   {
    "id": "2026-12-23-12",
    "label": "Point de 12h",
@@ -1783,46 +1844,6 @@
      "src": "Lyon Capitale",
      "url": "https://www.lyoncapitale.fr/actualite/presidentielle-2027-en-meeting-a-lyon-david-lisnard-lance-la-revolution-du-bon-sens-acclame-par-15-000-sympathisants"
     }
-   }
-  },
-  {
-   "id": "2026-12-13-18",
-   "label": "Point de 18h",
-   "date": "2026-12-13",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-13T17:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Drones intercepteurs : la DGA fait voler une pile thermique issue des missiles",
-      "resume": "La Direction générale de l'armement a présenté le 13 décembre les premiers vols du démonstrateur POWER, qui alimente un drone d'interception sans batterie lithium.",
-      "details": "Testée au centre DGA Techniques terrestres de Bourges, cette pile thermique développée avec ASB reprend une technologie employée sur les missiles. Inerte avant activation, elle se stocke très longtemps sans entretien et résiste au grand froid, deux faiblesses des batteries lithium-ion. La DGA juge la piste « prometteuse » et vise désormais une pré-série, alors que les premiers intercepteurs Gobi Zephyr d'Harmattan AI ont été livrés aux forces fin novembre.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/13/la-direction-generale-de-larmement-developpe-une-technologie-prometteuse-pour-les-drones-dinterception/"
-     },
-     {
-      "titre": "La Marine veut louer un navire pour mesurer le bruit de ses bâtiments",
-      "resume": "Le Service de soutien de la flotte a lancé une demande d'information pour louer, avec option d'achat, un navire d'essais et de mesures acoustiques.",
-      "details": "Il cherche un bâtiment de type océanographique, silencieux, capable d'embarquer hydrophones et capteurs pour contrôler la signature sonore des navires, un enjeu clé face aux sous-marins. Le seul bâtiment d'essais et de mesures de la flotte, le Monge, est accaparé par les essais de missiles de la dissuasion. Une procédure d'achat pourrait être lancée au premier semestre 2027.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/13/la-marine-nationale-veut-louer-un-navire-dessais-et-de-mesures-acoustiques-avec-une-option-dachat/"
-     }
-    ],
-    "france": [
-     {
-      "une": true,
-      "titre": "Depuis Mayotte, Marine Le Pen justifie la non-censure par des « avancées »",
-      "resume": "En déplacement à Mayotte ce dimanche 13 décembre, la candidate RN a défendu le refus de son parti de faire tomber le gouvernement Lecornu sur les budgets.",
-      "details": "Elle met en avant l'indexation de toutes les pensions de retraite sur l'inflation et le maintien de l'abattement de 10 % des retraités, qui éviterait l'impôt sur le revenu à environ 600 000 foyers. Elle invoque aussi les conséquences « cataclysmiques » qu'aurait une crise financière. Le RN ne compte pas voter les quatre nouvelles motions de censure débattues lundi sur les budgets de la Sécurité sociale et de l'État ; ces concessions restent présentées par elle seule.",
-      "src": "AFP / Boursorama",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/le-pen-justifie-la-non-censure-du-rn-par-des-avancees-sur-les-budgets-94b595ef72aff9a7142cc34e542a099a"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "L'orgue des pompiers d'Aquincum",
-    "texte": "Le plus vieil orgue d'Europe dont on ait retrouvé les pièces a été offert, en 228 de notre ère, à une confrérie de pompiers romains. Ses restes ont été exhumés en 1931 à Aquincum, l'ancêtre romain de Budapest, dans la cave du siège du collège des centonarii, une association d'artisans qui servait aussi de brigade anti-incendie. Une plaque de bronze indique que l'instrument a été donné par Caius Julius Viatorinus, et la mention des consuls de l'année permet de le dater de 228. Il comptait 52 tuyaux de bronze répartis en quatre rangées de 13, actionnés par un clavier. La même ville a livré l'épitaphe d'Aelia Sabina, épouse d'un organiste de la IIe légion Adiutrix, saluée comme joueuse d'hydraulis : l'orgue, inventé à Alexandrie au IIIe siècle avant notre ère, faisait déjà carrière en province danubienne."
    }
   }
  ]
