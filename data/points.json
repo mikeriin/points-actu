@@ -1,6 +1,112 @@
 {
- "updatedAt": "2026-12-22T15:32:45Z",
+ "updatedAt": "2026-12-23T03:32:50Z",
  "points": [
+  {
+   "id": "2026-12-23-06",
+   "label": "Point de 6h",
+   "date": "2026-12-23",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-23T05:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Sentinelle troque ses Kangoo contre 440 Dacia Bigster 4x4",
+      "resume": "L'armée de Terre remplace des Renault Kangoo de la force Sentinelle par des Dacia Bigster 4x4, détaille Opex360 dans un article du 22 décembre.",
+      "details": "Les premiers véhicules ont été livrés aux unités les 8 et 9 décembre, dans toutes les zones de défense et de sécurité. Selon le ministère des Armées, cette livraison ouvre le renouvellement de la moitié du parc automobile civil de Sentinelle. Les Kangoo étaient en service depuis 2016. Le modèle retenu, une version hybride de 150 ch à quatre roues motrices, est assemblé à Mioveni, en Roumanie.",
+      "src": "Opex360",
+      "url": "https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/"
+     }
+    ],
+    "france": [
+     {
+      "titre": "Présidentielle : Amine Kessaci quitte Les Écologistes et rallie Glucksmann",
+      "resume": "Le militant marseillais Amine Kessaci a annoncé mardi 22 décembre, à Marseille, son soutien à Raphaël Glucksmann pour la présidentielle de 2027.",
+      "details": "Figure de la lutte contre le narcotrafic, il avait abandonné la veille son rôle de porte-parole national des Écologistes. Il reproche au parti son alliance avec La France insoumise. Il voit en Raphaël Glucksmann celui qui « incarne le projet républicain » ; le candidat s'est dit honoré par ce ralliement, scellé dans les quartiers nord de la ville.",
+      "src": "LCP",
+      "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+      "une": true
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Strasbourg : la justice rend son orgue au musicien de Saint-Guillaume",
+      "resume": "Le juge des référés de Strasbourg a suspendu lundi 21 décembre l'éviction de l'organiste Cyril Pallaud, qui peut reprendre son poste, rapportait France 3 mardi.",
+      "details": "L'Union des églises protestantes d'Alsace et de Lorraine avait mis fin à la convention liant la paroisse à l'association culturelle Passions croisées, en invoquant des problèmes administratifs, juridiques et financiers. Cette convention s'applique de nouveau. Le juge a retenu l'urgence, l'organiste étant privé d'une grande partie de ses revenus. La décision est provisoire : le fond reste à trancher.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/alsace/c-est-un-grand-soulagement-l-organiste-de-l-eglise-saint-guillaume-de-strasbourg-va-pouvoir-retrouver-son-poste-apres-une-decision-de-justice-3470051.html"
+     }
+    ],
+    "jeuvideo": [
+     {
+      "titre": "Xbox coupé du monde six heures : Microsoft explique la panne",
+      "resume": "Les services Xbox sont rétablis après une panne d'environ six heures mardi 22 décembre, due selon Microsoft à une désynchronisation de serveurs.",
+      "details": "Les connexions ont lâché vers 11h30, heure de Paris, et le retour à la normale a été annoncé peu avant 18h. Le directeur technique de Xbox, Scott Van Vliet, explique que des serveurs cloud ne s'accordaient plus entre eux. Le correctif, trouvé rapidement, a dû être déployé service par service. L'élément déclencheur n'est pas précisé, et rien n'indique à ce stade une cyberattaque.",
+      "src": "Pure Xbox",
+      "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "L'alphabet sauvé par un faux saint patron",
+    "texte": "Au Moyen Âge, des prêtres croates ont protégé leur alphabet en l'attribuant à un saint mort plus de quatre siècles avant son invention. Le glagolitique, plus ancien alphabet slave connu, est généralement attribué à Constantin-Cyrille, vers 863. Or le clergé de la côte adriatique affirmait le tenir de saint Jérôme, traducteur latin de la Bible, mort vers 420. Le 29 mars 1248, le pape Innocent IV autorisa l'évêque Philippe de Senj à célébrer la liturgie en slavon, avec ces livres, là où la coutume existait déjà. Sa lettre est le plus ancien texte connu à relier Jérôme à cette écriture, et l'idée a gardé des partisans jusqu'au XIXe siècle. En 1483, c'est en glagolitique que fut imprimé le premier livre croate, un missel."
+   },
+   "lecture": {
+    "en": {
+     "titre": "Why Xbox Went Dark for Six Hours",
+     "texte": "Three days before Christmas, many Xbox players were unable to get online. On December 22, a major outage prevented people from signing in and disrupted online play. It lasted for around six hours before Microsoft announced that the problem was over.\nAccording to Scott Van Vliet, the chief technology officer of Xbox, some of the cloud servers that run the service fell out of sync with each other. Engineers quickly found the fault and built a fix. However, they had to roll it out to each affected service separately, so the recovery was slow.\nMicrosoft has not yet explained what triggered the error. So far, there is no evidence of a cyberattack. Still, the incident is a useful reminder: modern consoles rely on distant servers, even for simple tasks such as signing in. When those servers fail, players can do little except wait, or choose a game that works offline.",
+     "vocab": [
+      {
+       "cible": "outage",
+       "fr": "panne, coupure de service",
+       "ex": "a major outage prevented people from signing in and disrupted online play"
+      },
+      {
+       "cible": "to disrupt",
+       "fr": "perturber",
+       "ex": "a major outage prevented people from signing in and disrupted online play"
+      },
+      {
+       "cible": "to fall out of sync",
+       "fr": "se désynchroniser",
+       "ex": "some of the cloud servers that run the service fell out of sync with each other"
+      },
+      {
+       "cible": "to roll out",
+       "fr": "déployer",
+       "ex": "they had to roll it out to each affected service separately"
+      },
+      {
+       "cible": "to trigger",
+       "fr": "déclencher",
+       "ex": "Microsoft has not yet explained what triggered the error"
+      },
+      {
+       "cible": "evidence",
+       "fr": "preuve(s), éléments probants",
+       "ex": "there is no evidence of a cyberattack"
+      },
+      {
+       "cible": "to rely on",
+       "fr": "dépendre de, compter sur",
+       "ex": "modern consoles rely on distant servers"
+      }
+     ],
+     "questions": [
+      {
+       "q": "Why did the recovery take so long?",
+       "r": "Because the fix had to be rolled out to each affected service separately."
+      },
+      {
+       "q": "Was the outage caused by a cyberattack?",
+       "r": "There is no evidence of one; Microsoft blames servers that fell out of sync."
+      }
+     ],
+     "src": "Pure Xbox",
+     "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
+    }
+   }
+  },
   {
    "id": "2026-12-22-18",
    "label": "Point de 18h",
@@ -1717,121 +1823,6 @@
    "culture": {
     "sujet": "Le roi qui frappait les genoux",
     "texte": "Pour ne pas être poignardé, un roi des Tonga du XIIIe siècle tenait ses nobles à distance… à coups de bâton dans les genoux. Tuʻitātui, onzième Tuʻi Tonga, régnait vers 1200 sur un pouvoir maritime qui étendait son influence vers les Samoa et Fidji, et son nom signifie précisément « le roi qui frappe le genou ». La même méfiance se lit dans son grand chantier : le Haʻamonga ʻa Maui, un trilithe de corail de près de 5 mètres de haut, dont chaque pilier pèse plusieurs dizaines de tonnes. La tradition y voit le symbole de ses deux fils, unis sous le linteau pour éviter les rivalités de succession. En 1967, le roi Tāufaʻāhau Tupou IV a proposé une autre lecture : des entailles gravées sur le linteau s'alignent sur le lever du soleil aux solstices, ce qui ferait du monument un calendrier de pierre."
-   }
-  },
-  {
-   "id": "2026-12-13-06",
-   "label": "Point de 6h",
-   "date": "2026-12-13",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-13T05:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Tigre Mk III : premier vol réussi, mais pas en service avant 2034",
-      "resume": "Le premier prototype de l'hélicoptère d'attaque Tigre rénové a volé à Marignane, mais l'ALAT n'en disposera pas en capacité opérationnelle avant 2034, rapporte Opex360 le 12 décembre.",
-      "details": "Le vol inaugural, annoncé par Airbus Helicopters, intervient avec environ un an de retard sur le calendrier initial qui visait 2025. Trois prototypes doivent mener la campagne d'essais, notamment dans les centres de la DGA. Le standard Mk III refond le cockpit, l'avionique et l'armement (dont le futur missile de MBDA) sans toucher à la cellule ni aux moteurs, et doit permettre de travailler avec des drones.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/12/venant-deffectuer-son-premier-vol-lhelicoptere-tigre-renove-ne-sera-pas-operationnel-au-sein-de-lalat-avant-2034/"
-     }
-    ],
-    "france": [
-     {
-      "une": true,
-      "titre": "Ligne L : grève illimitée le jour du changement d'exploitant",
-      "resume": "Les cheminots de la ligne L du Transilien (Paris-Saint-Lazare) entament ce dimanche 13 décembre une grève sans date de fin, le jour où la ligne passe sous l'exploitation d'une filiale de SNCF Voyageurs.",
-      "details": "Île-de-France Mobilités a confié la ligne à SNCF Voyageurs Cœur Ouest Île-de-France, une société de droit privé créée pour l'ouverture à la concurrence ; les syndicats dénoncent des journées plus longues et des roulements dégradés. Un seul train par heure est garanti en moyenne dimanche sur la L, un sur deux sur la J. Le mouvement doit se poursuivre lundi 14 décembre et pourrait toucher aussi le RER A.",
-      "src": "CNews",
-      "url": "https://www.cnews.fr/france/2026-12-12/transilien-de-grosses-perturbations-attendues-des-ce-dimanche-premier-jour-dun"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Crypto-rapt : jusqu'à 14 ans de prison pour trois ravisseurs à Nancy",
-      "resume": "La juridiction interrégionale spécialisée de Nancy a condamné vendredi trois hommes de 22 à 27 ans à 10 et 14 ans de prison pour l'enlèvement de proches d'un influenceur.",
-      "details": "En janvier 2024, ils avaient enlevé une femme et son enfant de 11 ans à Chalon-sur-Saône, les avaient séquestrés à Dijon et réclamé un million d'euros en cryptomonnaies au beau-fils de la victime, créateur de contenus. La peine la plus lourde vise un récidiviste. Les trois condamnés ont annoncé leur intention de faire appel.",
-      "src": "ICI Lorraine",
-      "url": "https://www.ici.fr/grand-est/meurthe-et-moselle-54/nancy/nancy-condamnes-pour-enlevement-et-sequestration-trois-hommes-ciblaient-des-influenceurs-dans-toute-la-france-9259035"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Nîmes : la justice confirme l'interdiction du rassemblement pour Valentin",
-      "resume": "Le tribunal administratif a rejeté le recours contre l'interdiction, par la préfecture du Gard, du rassemblement non déclaré prévu ce dimanche à 15h à Nîmes en hommage à Valentin Rey.",
-      "details": "L'appel, relayé par des comptes d'ultradroite, visait l'esplanade Charles-de-Gaulle, près du marché de Noël ; la préfecture invoque un risque de troubles à l'ordre public. La procureure a indiqué qu'à ce stade rien ne permet d'attribuer un caractère raciste au meurtre de l'employé municipal de 22 ans, et a ouvert une enquête pour violation du secret de l'enquête après la fuite de procès-verbaux.",
-      "src": "ICI Occitanie",
-      "url": "https://www.ici.fr/occitanie/gard-30/nimes/mort-de-valentin-un-rassemblement-prevu-mais-non-declare-est-interdit-par-la-prefecture-du-gard-8859317"
-     }
-    ],
-    "jeuvideo": [
-     {
-      "titre": "007 First Light franchit les 5 millions de ventes",
-      "resume": "IO Interactive et Amazon MGM Studios ont annoncé le 11 décembre que 007 First Light a dépassé 5 millions d'exemplaires vendus depuis sa sortie en mai.",
-      "details": "Le jeu, déjà le plus rapide à se vendre de l'histoire du studio danois (1,5 million en 24 heures), était à 4 millions en août. IO Interactive annonce aussi un DLC gratuit et une première « mission 00 » pour février 2027. La version Switch 2 est attendue le 18 mars 2027.",
-      "src": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le binaire des Gambier",
-    "texte": "Bien avant que Leibniz ne publie son arithmétique binaire en 1703, les habitants de Mangareva, en Polynésie française, calculaient déjà par doublements. Leur numération traditionnelle comptait les unités de 1 à 9, puis utilisait des mots dédiés pour 10 (takau), 20 (paua), 40 (tataua) et 80 (varu). Un nombre comme 70 se disait donc « tataua paua takau », soit 40 + 20 + 10, une décomposition en puissances de deux appliquée aux dizaines. Les chercheurs Andrea Bender et Sieghard Beller ont décrit ce système hybride, décimal et binaire, dans la revue PNAS fin 2013. Selon eux, il facilitait le calcul mental des tributs de poissons, de noix de coco ou de fruits à pain dus aux chefs."
-   },
-   "lecture": {
-    "en": {
-     "titre": "James Bond's new game passes five million sales",
-     "texte": "The video game 007 First Light has now sold more than five million copies around the world, its developer IO Interactive announced on 11 December. The Danish studio, best known for the Hitman series, released its James Bond adventure in May, and it quickly became the fastest-selling game in the company's history, with 1.5 million copies sold in the first 24 hours.\nThe game tells the story of a young Bond before he earns his famous licence to kill. Instead of copying the films, the developers created an original story, which helped the game stand out in a crowded market.\nThe success is not slowing down. IO Interactive plans to release a free update and a first \"00 mission\" in February 2027, and a version for Nintendo's Switch 2 is due on 18 March 2027. For a studio that bet its future on a new licence, the gamble seems to have paid off.",
-     "vocab": [
-      {
-       "cible": "copies",
-       "fr": "exemplaires",
-       "ex": "has now sold more than five million copies around the world"
-      },
-      {
-       "cible": "best known for",
-       "fr": "surtout connu pour",
-       "ex": "The Danish studio, best known for the Hitman series"
-      },
-      {
-       "cible": "fastest-selling",
-       "fr": "qui s'est vendu le plus rapidement",
-       "ex": "it quickly became the fastest-selling game in the company's history"
-      },
-      {
-       "cible": "stand out",
-       "fr": "se démarquer",
-       "ex": "which helped the game stand out in a crowded market"
-      },
-      {
-       "cible": "crowded market",
-       "fr": "marché saturé",
-       "ex": "which helped the game stand out in a crowded market"
-      },
-      {
-       "cible": "is due on",
-       "fr": "est prévu le",
-       "ex": "a version for Nintendo's Switch 2 is due on 18 March 2027"
-      },
-      {
-       "cible": "the gamble seems to have paid off",
-       "fr": "le pari semble avoir payé",
-       "ex": "the gamble seems to have paid off"
-      }
-     ],
-     "questions": [
-      {
-       "q": "How many copies did the game sell in its first 24 hours?",
-       "r": "1.5 million copies."
-      },
-      {
-       "q": "What is coming to the game in February 2027?",
-       "r": "A free update and a first \"00 mission\"."
-      }
-     ],
-     "src": "Nintendo Life",
-     "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
-    }
    }
   }
  ]
