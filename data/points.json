@@ -1,6 +1,64 @@
 {
- "updatedAt": "2026-12-23T03:32:50Z",
+ "updatedAt": "2026-12-23T09:32:28Z",
  "points": [
+  {
+   "id": "2026-12-23-12",
+   "label": "Point de 12h",
+   "date": "2026-12-23",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-23T11:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Ukraine : Vautrin écarte à ce stade l'envoi de troupes au combat",
+      "resume": "Invitée de BFMTV ce mercredi 23 décembre, la ministre des Armées Catherine Vautrin a affirmé qu'un engagement de troupes françaises en Ukraine n'était pas un sujet pour l'instant.",
+      "details": "Elle reconnaît en revanche la présence ponctuelle de militaires français pour la prise en main et la maintenance des matériels livrés, citant les Mirage. Elle avait déjà décrit ces missions au Sénat le 18 novembre, en les situant hors des zones de combat. La ministre a aussi appelé les entreprises qui travaillent pour l'industrie militaire à être « extrêmement vigilantes » face à la menace russe.",
+      "src": "PolitiqueMatin",
+      "url": "https://www.politiquematin.fr/catherine-vautrin-bfmtv-ukraine-troupes-francaises-23-decembre-2026",
+      "une": true
+     }
+    ],
+    "france": [
+     {
+      "titre": "Budget 2027 : Hervé Marseille prédit un texte jamais appliqué",
+      "resume": "Le président du groupe Union centriste au Sénat, Hervé Marseille, a estimé mercredi 23 décembre dans « Les 4 Vérités » que le budget 2027 ne serait jamais appliqué.",
+      "details": "Selon lui, l'Assemblée reprendra tout en mai, après la présidentielle, pour écrire un véritable budget. Le sénateur regrette « 27 milliards d'impôts et de taxes » dans le texte. Il cite aussi le passage de la TVA sur la télévision payante de 10 à 20 %, que Canal+ devrait selon lui répercuter sur ses abonnés.",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/politique/budget-2027-il-y-a-quand-meme-27-milliards-d-impots-et-de-taxes-regrette-le-senateur-herve-marseille_8341148.html"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Aube : hospitalisés en psychiatrie depuis quinze ans, faute de place ailleurs",
+      "resume": "Dix patients de l'établissement public de santé mentale de l'Aube restent hospitalisés faute de structures adaptées, certains depuis plus de quinze ans, rapporte France 3 ce mercredi 23 décembre.",
+      "details": "Le constat vient d'une enquête de la chambre régionale des comptes sur la psychiatrie dans le Grand Est. L'Aube compte environ 8 psychiatres pour 100 000 habitants, contre plus du double dans la Marne. Hors urgence, un adulte attend de deux à quatre mois une première consultation.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/champagne-ardenne/psychiatrie-dans-l-aube-des-patients-hospitalises-depuis-plus-de-quinze-ans-faute-de-structures-adaptees-3470303.html"
+     },
+     {
+      "titre": "Metz : mort après un appel au 15, sa mère témoigne",
+      "resume": "La mère d'un Messin de 23 ans, mort en avril 2025 environ deux heures après avoir appelé le 15, livre son témoignage à France 3 ce mercredi 23 décembre.",
+      "details": "Sur l'enregistrement de l'appel, le jeune homme décrit ses difficultés respiratoires et le médecin régulateur lui suggère de se rendre lui-même chez un médecin. Sa mère a porté plainte en 2025 contre le CHR Metz-Thionville. Une enquête est ouverte, selon franceinfo.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/mon-fils-appelle-il-etouffe-le-medecin-n-a-pas-ecoute-le-temoignage-d-une-mere-qui-a-perdu-son-fils-apres-avoir-appele-le-15-a-metz-3470213.html"
+     }
+    ],
+    "jeuvideo": [
+     {
+      "titre": "Roblox attaqué par l'État fédéral américain sur la sécurité des enfants",
+      "resume": "La FTC, l'Utah et la Pennsylvanie poursuivent Roblox, accusé d'avoir trompé les parents sur la sécurité de sa plateforme, selon une action rendue publique mardi 22 décembre aux États-Unis.",
+      "details": "Les plaignants dénoncent des « promesses vides » et reprochent à l'entreprise de ne pas protéger les mineurs contre des prédateurs sexuels. Roblox juge ces accusations erronées. Le Montana a de son côté annoncé un accord de 11 millions de dollars avec l'éditeur, qui doit encore être validé par un tribunal.",
+      "src": "AZFamily",
+      "url": "https://www.azfamily.com/2026/12/23/feds-2-states-sue-roblox-accuse-popular-game-deceiving-parents-that-it-is-safe-kids/?outputType=amp"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Shushtar, la ville perse qui dompta son fleuve",
+    "texte": "Dans le sud-ouest de l'Iran, la ville de Shushtar fait travailler son fleuve depuis l'Antiquité. Son système hydraulique compte 13 ouvrages : barrages, ponts, canaux et autres structures conçus pour fonctionner ensemble. Sa forme actuelle remonte au IIIe siècle, sous les Sassanides, mais ses bases dateraient du Ve siècle avant notre ère. Le même réseau alimentait la ville en eau, irriguait les champs, faisait tourner des moulins et servait à la navigation comme à la défense. L'Unesco y voit aussi des influences venues de Pétra et du génie civil romain. Le site est inscrit au patrimoine mondial depuis 2009."
+   }
+  },
   {
    "id": "2026-12-23-06",
    "label": "Point de 6h",
@@ -1765,64 +1823,6 @@
    "culture": {
     "sujet": "L'orgue des pompiers d'Aquincum",
     "texte": "Le plus vieil orgue d'Europe dont on ait retrouvé les pièces a été offert, en 228 de notre ère, à une confrérie de pompiers romains. Ses restes ont été exhumés en 1931 à Aquincum, l'ancêtre romain de Budapest, dans la cave du siège du collège des centonarii, une association d'artisans qui servait aussi de brigade anti-incendie. Une plaque de bronze indique que l'instrument a été donné par Caius Julius Viatorinus, et la mention des consuls de l'année permet de le dater de 228. Il comptait 52 tuyaux de bronze répartis en quatre rangées de 13, actionnés par un clavier. La même ville a livré l'épitaphe d'Aelia Sabina, épouse d'un organiste de la IIe légion Adiutrix, saluée comme joueuse d'hydraulis : l'orgue, inventé à Alexandrie au IIIe siècle avant notre ère, faisait déjà carrière en province danubienne."
-   }
-  },
-  {
-   "id": "2026-12-13-12",
-   "label": "Point de 12h",
-   "date": "2026-12-13",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-13T11:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Anciens combattants : une délégation unique prend la main au 1er janvier",
-      "resume": "Un décret du 11 décembre, publié au Journal officiel du 13 décembre, confie la coordination de la politique du monde combattant à une nouvelle délégation du ministère des Armées.",
-      "details": "La délégation au monde combattant, à la mémoire et à la culture remplacera dès le 1er janvier 2027 la direction de la mémoire, de la culture et des archives. Elle pilotera la reconnaissance et la réparation, contribuera à la tutelle de l'ONaCVG et organisera le calendrier commémoratif et les cérémonies nationales. Le Service historique de la Défense instruira les demandes d'accès dérogatoire aux archives, la décision finale revenant à la délégation.",
-      "src": "Armees.com",
-      "url": "https://armees.com/delegation-monde-combattant-memoire-culture-2026/"
-     }
-    ],
-    "france": [
-     {
-      "titre": "Présidentielle : les Écologistes se rangent derrière Mélenchon à 67 %",
-      "resume": "Les adhérents des Écologistes ont approuvé ce dimanche matin, à environ 67 %, l'accord de coalition avec LFI pour la présidentielle 2027, ce qui met fin à la candidature de Marine Tondelier.",
-      "details": "Le vote électronique, ouvert jeudi 10 décembre à 9h, s'est clos dimanche à la même heure ; un peu plus de 12 000 adhérents étaient appelés à se prononcer. L'accord prévoit une participation au gouvernement en cas de victoire et 95 circonscriptions réservées aux écologistes aux législatives. Le scrutin s'est tenu en pleine polémique sur des messages attribués à Jean-Luc Mélenchon révélés par Mediapart, et Yannick Jadot a quitté le parti.",
-      "src": "Public Sénat",
-      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
-      "une": true
-     },
-     {
-      "titre": "Changement d'horaires SNCF : de nouvelles règles pour les vélos à bord",
-      "resume": "Depuis ce dimanche 13 décembre, jour du changement de service annuel, plusieurs catégories de deux-roues ne sont plus admises à bord des TGV Inoui et des Intercités.",
-      "details": "Le nouveau service, valable jusqu'en juillet 2027, modifie aussi l'offre : nouveaux Ouigo et grilles TER révisées dans les régions. En Île-de-France, la journée est perturbée : grève illimitée sur la ligne L pour son changement d'exploitant et un train sur deux seulement sur la ligne J.",
-      "src": "CNews",
-      "url": "https://www.cnews.fr/france/2026-12-13/velos-dans-les-trains-sncf-attention-ces-nouvelles-regles-qui-sappliquent-des-ce"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Un Ouigo Strasbourg–Marseille dès 19 € et un Paris–Strasbourg de plus",
-      "resume": "Le service SNCF entré en vigueur ce dimanche 13 décembre ajoute une liaison Ouigo directe Strasbourg–Marseille et un troisième aller-retour Ouigo Paris–Strasbourg.",
-      "details": "Ce nouvel aller-retour Paris–Strasbourg dessert aussi Champagne-Ardenne TGV et Nancy. Les nouveaux horaires TER Grand Est s'appliquent jusqu'au 3 juillet 2027 sur la plupart des lignes ; certaines fiches, dont Sarreguemines–Sarrebruck et Thionville–Longwy, étaient publiées tardivement : à vérifier avant de partir.",
-      "src": "iTransports",
-      "url": "https://www.itransports.fr/changement-service-sncf-13-decembre-2026-ouigo-ter-velos/"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Toulouse : l'hôpital Gérard-Marchant abandonne la contention mécanique",
-      "resume": "Le centre hospitalier psychiatrique Gérard-Marchant de Toulouse renonce définitivement à attacher ses patients, une première en Occitanie, rapporte France 3 Occitanie le 13 décembre.",
-      "details": "L'établissement a acté début décembre l'arrêt de cette pratique jugée « d'un autre siècle » ; en 2026, 2 % de ses patients y avaient encore été soumis. La présidente de la commission médicale, Anne-Hélène Moncany, évoque plusieurs années de réflexion. L'Unafam 31 salue la décision ; le contrôleur des lieux de privation de liberté relevait toutefois en 2024 un recours encore élevé à l'isolement.",
-      "src": "France 3 Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/une-pratique-d-un-autre-siecle-l-hopital-psychiatrique-g-marchant-de-toulouse-renonce-definitivement-a-la-contention-mecanique-3464738.html"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le roi qui frappait les genoux",
-    "texte": "Pour ne pas être poignardé, un roi des Tonga du XIIIe siècle tenait ses nobles à distance… à coups de bâton dans les genoux. Tuʻitātui, onzième Tuʻi Tonga, régnait vers 1200 sur un pouvoir maritime qui étendait son influence vers les Samoa et Fidji, et son nom signifie précisément « le roi qui frappe le genou ». La même méfiance se lit dans son grand chantier : le Haʻamonga ʻa Maui, un trilithe de corail de près de 5 mètres de haut, dont chaque pilier pèse plusieurs dizaines de tonnes. La tradition y voit le symbole de ses deux fils, unis sous le linteau pour éviter les rivalités de succession. En 1967, le roi Tāufaʻāhau Tupou IV a proposé une autre lecture : des entailles gravées sur le linteau s'alignent sur le lever du soleil aux solstices, ce qui ferait du monument un calendrier de pierre."
    }
   }
  ]
