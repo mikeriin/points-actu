@@ -1,6 +1,55 @@
 {
- "updatedAt": "2026-12-24T03:32:45Z",
+ "updatedAt": "2026-12-24T09:32:36Z",
  "points": [
+  {
+   "id": "2026-12-24-12",
+   "label": "Point de 12h",
+   "date": "2026-12-24",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-24T11:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Noël : Sentinelle en renfort autour des lieux de culte",
+      "resume": "Les militaires de l'opération Sentinelle sont mobilisés ce 24 décembre pour sécuriser les lieux de culte et les rassemblements de Noël.",
+      "details": "Le ministre de l'Intérieur Laurent Nuñez avait adressé le 22 décembre un télégramme aux préfets pour demander un renforcement de la sécurité autour des églises et des rassemblements de fin d'année. Le recours aux soldats de Sentinelle en appui des policiers et gendarmes y était envisagé. Le volume exact de militaires engagés n'a pas été rendu public.",
+      "src": "CNews",
+      "url": "https://www.cnews.fr/france/2026-12-24/noel-2026-les-lieux-de-culte-sous-haute-surveillance-les-militaires-de-la-force",
+      "une": true
+     }
+    ],
+    "france": [
+     {
+      "titre": "Pantin : une des jumelles défenestrées est morte, un suspect en garde à vue",
+      "resume": "L'une des deux fillettes de trois mois jetées d'un immeuble à Pantin (Seine-Saint-Denis) est décédée, rapporte franceinfo ce jeudi matin.",
+      "details": "Un homme de 48 ans, ex-compagnon de la mère, a été placé en garde à vue. Il est soupçonné d'avoir jeté les deux nourrissons depuis le troisième étage. La seconde fillette est toujours en soins intensifs.",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/la-matinale-info-du-jeudi-24-decembre-2026_8313477.html"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Toulouse : un tireur à trottinette ouvre le feu en plein jour à Empalot",
+      "resume": "Des tirs ont visé un homme en début d'après-midi près de l'avenue Jean-Moulin, dans le quartier Empalot, rapporte France 3 Occitanie ce jeudi.",
+      "details": "La cible a pris la fuite sans être blessée. Des commerces ont baissé le rideau et les enfants d'une crèche ont été confinés. La BAC a retrouvé une douille de 9 mm et plusieurs suspects ont été interpellés ; la piste d'une guerre de territoire est évoquée.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/guerre-de-territoire-commerces-fermes-et-tirs-un-homme-a-trottinette-ouvre-le-feu-en-plein-jour-a-toulouse-plusieurs-suspects-interpelles-3470969.html"
+     },
+     {
+      "titre": "La Région débloque 17 millions pour la Haute-Garonne, dont 10 pour le métro",
+      "resume": "La Région Occitanie annonce 17 millions d'euros d'aides pour 414 projets en Haute-Garonne, selon Le Journal Toulousain ce 24 décembre.",
+      "details": "Dix millions supplémentaires vont à la troisième ligne de métro de Toulouse, dont la livraison est désormais repoussée à 2030 d'après le journal. Le reste finance notamment des lycées et des équipements sportifs.",
+      "src": "Le Journal Toulousain",
+      "url": "https://www.lejournaltoulousain.fr/occitanie/haute-garonne/actualites-haute-garonne/metro-lycees-equipements-sportifs-ou-vont-ces-17-millions-deuros-de-la-region-occitanie-408020/"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Oman, le trône caché dans une enveloppe",
+    "texte": "Jusqu'en 2021, la loi d'Oman prévoyait que le nom du futur sultan pouvait dormir dans une lettre scellée. La Loi fondamentale de 1996 donnait trois jours à la famille royale pour s'accorder sur un successeur ; à défaut, le Conseil de défense devait ouvrir le pli laissé par le souverain. Quand Qabous ben Saïd meurt le 10 janvier 2020, sans enfant et après près de cinquante ans de règne (il avait pris le pouvoir le 23 juillet 1970), la famille renonce à délibérer et fait ouvrir la lettre aussitôt. Elle désigne son cousin Haïtham ben Tariq, qui prête serment dès le 11 janvier. Un an plus tard jour pour jour, le 11 janvier 2021, le nouveau sultan promulgue une Loi fondamentale qui crée pour la première fois un poste de prince héritier, dévolu à son fils aîné Theyazin : l'enveloppe ne servira plus."
+   }
+  },
   {
    "id": "2026-12-24-06",
    "label": "Point de 6h",
@@ -1829,30 +1878,6 @@
    "culture": {
     "sujet": "Le gâteau qui voulait survivre sans frigo",
     "texte": "En 1885, un pâtissier de Budapest a inventé un gâteau conçu avant tout pour résister au temps. József C. Dobos le présente cette année-là à l'Exposition nationale hongroise : cinq fines couches de génoise, une crème au beurre chocolatée, alors une nouveauté, et un couvercle de caramel dur. Ce glaçage n'est pas qu'un ornement : il ralentit le dessèchement et permet au gâteau de voyager, ce qui le rend célèbre bien au-delà de la Hongrie. Dobos l'expédie dans des boîtes en bois qu'il a lui-même conçues. Pendant deux décennies, il garde la recette secrète, alors que les imitations se multiplient. En 1906, au moment de prendre sa retraite, il la donne à la corporation des pâtissiers et des confiseurs de Budapest, pour que chacun puisse la réaliser."
-   }
-  },
-  {
-   "id": "2026-12-14-12",
-   "label": "Point de 12h",
-   "date": "2026-12-14",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-14T11:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "titre": "Budget de la Sécu : Lecornu de nouveau face à la censure ce matin",
-      "resume": "L'Assemblée nationale examine depuis 9 h, ce lundi 14 décembre, deux motions de censure de la gauche déposées après le 49.3 engagé vendredi sur la seconde partie du budget 2027 de la Sécurité sociale.",
-      "details": "L'une est portée par les socialistes (Boris Vallaud et 60 députés), l'autre par LFI, les écologistes et les communistes. Le RN, qui revendique des « avancées » comme la réindexation de toutes les retraites sur l'inflation, a annoncé qu'il ne les voterait pas, ce qui rend leur adoption très improbable : vendredi, les deux premières motions n'avaient recueilli que 125 et 172 voix. Deux autres motions, visant le 49.3 sur la partie recettes du budget de l'État, doivent suivre ; le gouvernement vise une adoption définitive des budgets les 18 ou 19 décembre.",
-      "src": "Assemblée nationale",
-      "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/examen-de-deux-motions-de-censure-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-la-2eme-partie-et-l-article-liminaire-co",
-      "une": true
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Les sept ibis de Palmyre",
-    "texte": "En 2002, dans le désert syrien près de Palmyre, des ornithologues ont retrouvé sept ibis chauves, un oiseau que l'on croyait disparu du Moyen-Orient depuis des décennies. L'ibis chauve (Geronticus eremita), au crâne nu et rouge et à la crête hirsute, nichait autrefois des falaises du Maroc jusqu'à l'Irak. Ces quelques individus constituaient la dernière colonie sauvage de la population orientale de l'espèce. En les équipant de balises satellites, les chercheurs ont découvert qu'ils passaient l'hiver sur les hauts plateaux d'Éthiopie, à des milliers de kilomètres. Malgré une protection rapprochée par des gardes bédouins, la colonie s'est éteinte au fil des années 2010, guerre aidant. L'espèce survit aujourd'hui surtout au Maroc et grâce à des programmes de réintroduction en Turquie et en Europe."
    }
   }
  ]
