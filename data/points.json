@@ -1,6 +1,71 @@
 {
- "updatedAt": "2026-12-24T09:32:36Z",
+ "updatedAt": "2026-12-24T15:32:52Z",
  "points": [
+  {
+   "id": "2026-12-24-18",
+   "label": "Point de 18h",
+   "date": "2026-12-24",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2026-12-24T17:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Réveillon : environ 8 500 militaires français passent Noël hors du territoire",
+      "resume": "Ce 24 décembre, quelque 8 500 militaires français sont déployés loin de leurs familles pour les fêtes, selon un décompte publié par Le JDD.",
+      "details": "Sur ce total, 4 500 à 5 000 sont engagés en opérations extérieures, du Liban au flanc oriental de l'OTAN, auxquels s'ajoutent les équipages de la Marine. En métropole, les soldats de Sentinelle restent mobilisés pendant les fêtes. Au Liban, environ 700 Casques bleus français servent encore au sein de la Finul, dont le retrait progressif doit débuter le 31 décembre.",
+      "src": "Le JDD",
+      "url": "https://www.lejdd.fr/Societe/noel-ces-milliers-de-militaires-francais-qui-reveillonnent-loin-de-leur-famille-192138"
+     }
+    ],
+    "france": [
+     {
+      "titre": "Huit lois promulguées d'un coup au Journal officiel la veille de Noël",
+      "resume": "Le Journal officiel de ce jeudi 24 décembre publie huit nouveaux textes législatifs promulgués par Emmanuel Macron.",
+      "details": "Deux de ces lois portent sur la lutte contre les violences sexuelles et sexistes. Deux autres concernent la coopération entre la France et la Moldavie. Cette salve de fin d'année clôt une partie des travaux parlementaires de l'automne.",
+      "src": "CNews",
+      "url": "https://cnews.fr/france/2026-12-24/quelles-sont-les-8-lois-publiees-par-emmanuel-macron-au-journal-officiel-ce-jeudi"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Cinéma : la filière du Grand Est redoute un « effondrement » après les coupes",
+      "resume": "Les professionnels du cinéma et de l'audiovisuel du Grand Est demandent à la Région de revoir son budget culture, voté le 17 décembre avec 10 millions d'euros en moins.",
+      "details": "Les aides au cinéma et à l'audiovisuel reculeraient de 42,5 %, après une précédente baisse de 25 %. L'APAGE, la Fédération des métiers du cinéma, la Safire et le Collectif du 19 février craignent moins de tournages pour les quelque 500 techniciens de la région. La présidente de la commission culture, Martine Lizola, récuse cette lecture et invoque la baisse des dotations de l'État.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/les-acteurs-du-cinema-inquiets-apres-la-baisse-des-subventions-de-la-region-grand-est-le-risque-d-un-effondrement-de-la-filiere-regionale-est-reel-3470684.html"
+     }
+    ],
+    "occitanie": [
+     {
+      "une": true,
+      "titre": "Paris-Toulouse : les trains roulent de nouveau entre Cahors et Montauban",
+      "resume": "La circulation ferroviaire reprend ce 24 décembre entre Cahors et Montauban, sur la ligne Paris-Orléans-Limoges-Toulouse (POLT), coupée depuis le 10 décembre.",
+      "details": "La section était fermée depuis le déraillement d'un train d'essai. La SNCF rouvre la voie cinq jours plus tôt que prévu, juste à temps pour les départs de Noël. Près de 3 000 places supplémentaires ont été mises en vente pour la journée du 24.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/economie/transports/le-trafic-sur-la-ligne-intercites-paris-toulouse-polt-reprendra-le-24-decembre_8339174.html"
+     },
+     {
+      "titre": "Tarn : six jeunes blessés dans un choc frontal sur la RN 126",
+      "resume": "Deux voitures se sont percutées de face ce jeudi vers 6h20 entre Cuq-Toulza et Puylaurens, sur l'axe Castres-Toulouse, faisant six blessés dont deux graves.",
+      "details": "Les victimes ont entre 18 et 30 ans. Une femme, touchée aux membres inférieurs, a dû être désincarcérée par les pompiers ; un autre occupant est blessé à la tête. Selon les premières constatations, l'un des conducteurs se serait déporté sur la voie d'en face. Une enquête est ouverte.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/tarn/albi/accident-sur-la-rn-126-entre-castres-et-toulouse-six-blesses-de-18-a-30-ans-dont-deux-graves-dans-un-choc-frontal-3471176.html"
+     },
+     {
+      "titre": "Nîmes : émeute au centre de rétention, les policiers réclament des renforts",
+      "resume": "Une violente émeute a éclaté au centre de rétention administrative de Nîmes, où des retenus ont dégradé les locaux, rapporte France 3 Occitanie.",
+      "details": "Le centre est presque plein : 122 personnes retenues pour 124 places. Les syndicats de police demandent des renforts en urgence et préviennent qu'il est « hors de question d'attendre un drame ». L'établissement a déjà connu plusieurs incidents de ce type.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/il-est-hors-de-question-d-attendre-un-drame-violente-emeute-au-centre-de-retention-de-nimes-les-policiers-reclament-des-renforts-urgents-3471119.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le fossile de 550 millions d'années qui était une ruche",
+    "texte": "En 2021, des géologues ont cru découvrir en Inde l'un des plus vieux animaux du monde… avant de s'apercevoir que c'était un reste de nid d'abeilles. L'empreinte ovale et striée ornait le plafond de l'Auditorium Cave, dans les abris-sous-roche de Bhimbetka (Madhya Pradesh), site d'art rupestre préhistorique classé par l'Unesco en 2003. Publiée dans la revue Gondwana Research, elle fut attribuée à Dickinsonia, organisme de l'Édiacarien vieux d'environ 550 millions d'années, jamais trouvé jusque-là en Inde. Mais en 2022, le géologue Joseph Meert, de l'université de Floride, retourne sur place : la « trace » s'est en partie décollée de la paroi. C'était la cire laissée par une ruche d'abeilles géantes, Apis dorsata, dont des colonies occupaient encore la falaise. La correction paraît en 2023 dans la même revue, et Gregory Retallack, auteur principal de l'annonce initiale, reconnaît l'erreur."
+   }
+  },
   {
    "id": "2026-12-24-12",
    "label": "Point de 12h",
@@ -1836,48 +1901,6 @@
      "src": "AFP / Boursorama",
      "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6"
     }
-   }
-  },
-  {
-   "id": "2026-12-14-18",
-   "label": "Point de 18h",
-   "date": "2026-12-14",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-14T17:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "une": true,
-      "titre": "Budget de la Sécu : Lecornu échappe encore à la censure",
-      "resume": "Lundi 14 décembre, l'Assemblée nationale a rejeté les deux motions de censure de LFI et du PS visant la partie « recettes » du PLFSS 2027, qui est ainsi considérée comme adoptée.",
-      "details": "Les motions ont recueilli 125 et 166 voix, loin des 288 nécessaires, le RN ayant refusé de les voter. Selon Reuters, le Premier ministre a aussitôt engagé de nouveau la responsabilité du gouvernement (49.3) sur la troisième partie du texte, consacrée aux dépenses, ce qui ouvre la voie à de nouvelles motions. L'exécutif vise une adoption définitive du PLFSS et du budget de l'État autour du 19 décembre, après passage au Sénat.",
-      "src": "Boursorama / Reuters",
-      "url": "https://www.boursorama.com/impots/actualites/france-echec-des-motions-de-censure-contre-le-gouvernement-sur-le-plfss-cda69652f466dd39f25dfb209aee4cee"
-     }
-    ],
-    "defense": [
-     {
-      "titre": "Drones de contact : l'armée de Terre en équipe tous ses régiments de mêlée",
-      "resume": "Le chef d'état-major de l'armée de Terre, le général Jacques de Montgros, a annoncé le 14 décembre la généralisation des unités de drones de contact dans les régiments d'infanterie et de cavalerie.",
-      "details": "L'armée de Terre ne compte aujourd'hui que six unités de drones de combat, un format expérimenté notamment par le 1er régiment d'infanterie de marine. Elle veut aussi se doter de « petites usines » capables de produire des drones FPV au plus près des forces. Cette montée en puissance s'inscrit dans l'adaptation au combat de haute intensité, nourrie par les retours d'expérience ukrainiens.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/14/larmee-de-terre-va-generaliser-les-unites-de-drones-de-contact-au-sein-des-regiments-de-cavalerie-et-dinfanterie/"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Toulouse : les lycées toujours bloqués à cinq jours des vacances",
-      "resume": "Le lycée Saint-Sernin de Toulouse était de nouveau bloqué lundi 14 décembre, avec cours en présentiel annulés, et le lycée Ozenne également visé.",
-      "details": "La veille, des représentants lycéens de toute l'Occitanie ont créé à Toulouse une coordination régionale pour faire durer le mouvement. Un nouvel appel à mobilisation est lancé pour le samedi 19 décembre, premier jour des vacances. Le mouvement national, né fin septembre, dénonce le manque de professeurs, les classes surchargées et l'état des bâtiments.",
-      "src": "France 3 Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/blocages-des-lycees-a-toulouse-la-mobilisation-ne-faiblit-pas-avant-les-vacances-de-noel-3465776.html"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le gâteau qui voulait survivre sans frigo",
-    "texte": "En 1885, un pâtissier de Budapest a inventé un gâteau conçu avant tout pour résister au temps. József C. Dobos le présente cette année-là à l'Exposition nationale hongroise : cinq fines couches de génoise, une crème au beurre chocolatée, alors une nouveauté, et un couvercle de caramel dur. Ce glaçage n'est pas qu'un ornement : il ralentit le dessèchement et permet au gâteau de voyager, ce qui le rend célèbre bien au-delà de la Hongrie. Dobos l'expédie dans des boîtes en bois qu'il a lui-même conçues. Pendant deux décennies, il garde la recette secrète, alors que les imitations se multiplient. En 1906, au moment de prendre sa retraite, il la donne à la corporation des pâtissiers et des confiseurs de Budapest, pour que chacun puisse la réaliser."
    }
   }
  ]
