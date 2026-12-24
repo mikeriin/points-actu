@@ -1,6 +1,94 @@
 {
- "updatedAt": "2026-12-23T15:32:46Z",
+ "updatedAt": "2026-12-24T03:32:45Z",
  "points": [
+  {
+   "id": "2026-12-24-06",
+   "label": "Point de 6h",
+   "date": "2026-12-24",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-24T05:00:00Z",
+   "sections": {
+    "grandest": [
+     {
+      "titre": "L'illustrateur Georges Ratkoff meurt dans un accident près de Colmar",
+      "resume": "Le peintre et aquarelliste, âgé de 84 ans, a perdu la vie mercredi 23 décembre sur la RD 417, à hauteur de Wihr-au-Val (Haut-Rhin).",
+      "details": "La voiture, un modèle électrique, a quitté sa trajectoire, détruit un muret puis percuté un arbre. L'accident a aussi fait un blessé grave. Les causes de la perte de contrôle ne sont pas précisées à ce stade.",
+      "src": "L'Alsace via Titres Presse",
+      "url": "https://www.titrespresse.com/33939482603/wihr-val-georges"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Toulouse-Matabiau : un projectile perce le réservoir d'un train",
+      "resume": "Une importante fuite de gazole a été repérée mercredi 23 décembre, peu avant 14 h, sur une voie de la gare ; la SNCF l'attribue à un projectile.",
+      "details": "Une enquête interne doit dire s'il s'agit d'un accident ou d'un acte de vandalisme. Les pompiers ont installé un périmètre de sécurité, recherché des vapeurs inflammables et pris des mesures antipollution. L'effet sur la circulation est resté limité, avec peu de retards constatés à l'avant-veille de Noël.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/une-fuite-de-gazole-sur-les-voies-de-la-gare-de-toulouse-matabiau-les-pompiers-interviennent-3470936.html",
+      "une": true
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le théodolite qui s'écrasa contre un temple",
+    "texte": "En 1808, l'instrument qui devait mesurer l'Inde se fracassa contre la tour d'un temple millénaire. Ce grand théodolite d'environ une demi-tonne, fabriqué à Londres par William Cary, servait au Britannique William Lambton, qui avait lancé son relevé en avril 1802 près de Madras. L'appareil avait déjà connu une aventure : capturé en mer par les Français pendant son transport, il fut débarqué à l'île Maurice, puis restitué par courtoisie scientifique. À Tanjore, dans le sud du pays, les hommes de Lambton le hissaient au sommet du temple pour y faire leurs visées quand un cordage céda. Le cercle gradué, dont dépendait toute la précision des angles, fut déformé. Lambton s'enferma environ six semaines avec l'instrument et le remit en forme à la main ; il servit encore des années à ce chantier, qui se poursuivit bien après sa mort en 1823."
+   },
+   "lecture": {
+    "en": {
+     "titre": "A Mysterious Fuel Leak at Toulouse Station",
+     "texte": "A train station is a bad place for a fuel leak, especially two days before Christmas. On Wednesday, December 23, shortly before 2 p.m., railway staff at Toulouse-Matabiau station noticed a large amount of diesel on one of the tracks and raised the alarm.\nFirefighters quickly set up a safety zone around the area. They checked the air for gas and flammable vapours, and took steps to prevent pollution. Thanks to their fast response, the impact on traffic was limited and only a few trains were delayed.\nAccording to SNCF, the French national railway company, a projectile had damaged the fuel tank of a train. However, nobody knows yet how it happened. The company has launched an internal investigation to find out whether it was an accident or an act of vandalism. Until the results are known, it is too early to blame anyone.",
+     "vocab": [
+      {
+       "cible": "leak",
+       "fr": "fuite",
+       "ex": "A train station is a bad place for a fuel leak, especially two days before Christmas."
+      },
+      {
+       "cible": "to raise the alarm",
+       "fr": "donner l'alerte",
+       "ex": "railway staff at Toulouse-Matabiau station noticed a large amount of diesel on one of the tracks and raised the alarm."
+      },
+      {
+       "cible": "to set up",
+       "fr": "mettre en place, installer",
+       "ex": "Firefighters quickly set up a safety zone around the area."
+      },
+      {
+       "cible": "flammable",
+       "fr": "inflammable",
+       "ex": "They checked the air for gas and flammable vapours, and took steps to prevent pollution."
+      },
+      {
+       "cible": "to take steps",
+       "fr": "prendre des mesures",
+       "ex": "They checked the air for gas and flammable vapours, and took steps to prevent pollution."
+      },
+      {
+       "cible": "to launch an investigation",
+       "fr": "ouvrir une enquête",
+       "ex": "The company has launched an internal investigation to find out whether it was an accident or an act of vandalism."
+      },
+      {
+       "cible": "to blame",
+       "fr": "accuser, rejeter la faute sur",
+       "ex": "Until the results are known, it is too early to blame anyone."
+      }
+     ],
+     "questions": [
+      {
+       "q": "What caused the leak, according to SNCF?",
+       "r": "A projectile damaged the fuel tank of a train."
+      },
+      {
+       "q": "What does the internal investigation need to find out?",
+       "r": "Whether it was an accident or an act of vandalism."
+      }
+     ],
+     "src": "France 3 Occitanie",
+     "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/une-fuite-de-gazole-sur-les-voies-de-la-gare-de-toulouse-matabiau-les-pompiers-interviennent-3470936.html"
+    }
+   }
+  },
   {
    "id": "2026-12-23-18",
    "label": "Point de 18h",
@@ -1765,85 +1853,6 @@
    "culture": {
     "sujet": "Les sept ibis de Palmyre",
     "texte": "En 2002, dans le désert syrien près de Palmyre, des ornithologues ont retrouvé sept ibis chauves, un oiseau que l'on croyait disparu du Moyen-Orient depuis des décennies. L'ibis chauve (Geronticus eremita), au crâne nu et rouge et à la crête hirsute, nichait autrefois des falaises du Maroc jusqu'à l'Irak. Ces quelques individus constituaient la dernière colonie sauvage de la population orientale de l'espèce. En les équipant de balises satellites, les chercheurs ont découvert qu'ils passaient l'hiver sur les hauts plateaux d'Éthiopie, à des milliers de kilomètres. Malgré une protection rapprochée par des gardes bédouins, la colonie s'est éteinte au fil des années 2010, guerre aidant. L'espèce survit aujourd'hui surtout au Maroc et grâce à des programmes de réintroduction en Turquie et en Europe."
-   }
-  },
-  {
-   "id": "2026-12-14-06",
-   "label": "Point de 6h",
-   "date": "2026-12-14",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-14T05:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "une": true,
-      "titre": "À Lyon, Lisnard lance sa « révolution du bon sens » devant 15 000 personnes",
-      "resume": "David Lisnard, maire de Cannes et candidat Nouvelle Énergie à la présidentielle 2027, a tenu dimanche 13 décembre à Eurexpo (Chassieu) son premier grand meeting de campagne.",
-      "details": "Les organisateurs revendiquent 15 000 participants, au-delà des 10 000 annoncés, un chiffre sans comptage indépendant. Pendant deux heures, il a dénoncé « l'addiction » de la classe politique à la dépense publique et aux normes, promis davantage de décentralisation et proposé d'abaisser la majorité pénale à 16 ans. Hervé Morin, Hervé Novelli et Alain Madelin étaient dans la salle.",
-      "src": "Lyon Capitale",
-      "url": "https://www.lyoncapitale.fr/actualite/presidentielle-2027-en-meeting-a-lyon-david-lisnard-lance-la-revolution-du-bon-sens-acclame-par-15-000-sympathisants"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le secret de Méchain, l'astronome qui fit le mètre",
-    "texte": "Le mètre a été défini en partie grâce à une erreur qu'un de ses deux pères a cachée jusqu'à sa mort. En 1792, l'Académie des sciences charge Jean-Baptiste Delambre et Pierre Méchain de mesurer le méridien de Dunkerque à Barcelone, base de la nouvelle unité. À Barcelone, en 1793, Méchain trouve un écart d'environ trois secondes d'arc entre deux mesures de latitude, celle du fort de Montjuïc et celle de l'auberge de la Fontana de Oro, soit une centaine de mètres sur le terrain. Incapable de l'expliquer, il ne publie que les valeurs qui l'arrangent et garde ses carnets sous clé. Le mètre étalon en platine est déposé aux Archives en juin 1799, et Méchain meurt de la fièvre jaune à Castellón en septembre 1804, en tentant de prolonger la mesure vers les Baléares. Delambre découvre l'anomalie en dépouillant ses notes, et l'historien Ken Alder a reconstitué toute l'affaire en 2002."
-   },
-   "lecture": {
-    "en": {
-     "titre": "A packed hall in Lyon for an outsider candidate",
-     "texte": "On Sunday, David Lisnard, the mayor of Cannes, held the first big rally of his campaign for the 2027 French presidential election. The event took place at Eurexpo, a huge exhibition centre near Lyon, and organisers claimed that around 15,000 supporters turned up, far more than the 10,000 they had expected. Those figures have not been independently checked.\nFor two hours, Lisnard laid out the main lines of his programme. He attacked what he called the political class's long addiction to public spending and red tape, and he called for more power to be handed to local authorities. On security, he proposed that young people be tried as adults from the age of 16.\nSeveral former ministers sat in the audience. For a candidate who started as an outsider, the size of the crowd was a way to show that his campaign is gaining momentum, even as rivals question his rise in the polls.",
-     "vocab": [
-      {
-       "cible": "rally",
-       "fr": "meeting, rassemblement",
-       "ex": "held the first big rally of his campaign"
-      },
-      {
-       "cible": "turned up",
-       "fr": "sont venus, se sont présentés",
-       "ex": "around 15,000 supporters turned up"
-      },
-      {
-       "cible": "independently checked",
-       "fr": "vérifié de façon indépendante",
-       "ex": "Those figures have not been independently checked."
-      },
-      {
-       "cible": "laid out",
-       "fr": "a exposé, a présenté",
-       "ex": "Lisnard laid out the main lines of his programme"
-      },
-      {
-       "cible": "red tape",
-       "fr": "paperasserie, excès de normes",
-       "ex": "addiction to public spending and red tape"
-      },
-      {
-       "cible": "gaining momentum",
-       "fr": "prendre de l'élan, progresser",
-       "ex": "his campaign is gaining momentum"
-      },
-      {
-       "cible": "question",
-       "fr": "mettre en doute",
-       "ex": "even as rivals question his rise in the polls"
-      }
-     ],
-     "questions": [
-      {
-       "q": "Where exactly did the rally take place?",
-       "r": "At Eurexpo, an exhibition centre near Lyon."
-      },
-      {
-       "q": "What did Lisnard propose about young offenders?",
-       "r": "That they be tried as adults from 16."
-      }
-     ],
-     "src": "Lyon Capitale",
-     "url": "https://www.lyoncapitale.fr/actualite/presidentielle-2027-en-meeting-a-lyon-david-lisnard-lance-la-revolution-du-bon-sens-acclame-par-15-000-sympathisants"
-    }
    }
   }
  ]
