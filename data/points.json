@@ -1,6 +1,105 @@
 {
- "updatedAt": "2026-12-24T15:32:52Z",
+ "updatedAt": "2026-12-25T03:32:59Z",
  "points": [
+  {
+   "id": "2026-12-25-06",
+   "label": "Point de 6h",
+   "date": "2026-12-25",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-25T05:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Pilotes d'hélicoptère : les Armées préparent l'après-HeliDax à Dax",
+      "resume": "Le ministère des Armées a lancé le 23 décembre une demande d'information pour un nouvel hélicoptère de formation initiale, révèle Opex360 le 24 décembre.",
+      "details": "Émise par la Direction de la maintenance aéronautique, la consultation vise des appareils de 4 ou 5 places certifiés EASA et des heures de simulateur pour l'école de l'ALAT de Dax. Le futur prestataire devrait fournir 20 000 à 25 000 heures de vol par an, soit au moins 30 machines disponibles chaque jour. Le ministère anticipe ainsi la fin du partenariat noué en 2008 avec HeliDax, propriétaire des 36 H120 Calliope actuels. Réponses attendues d'ici au 30 mars.",
+      "src": "Opex360",
+      "url": "https://www.opex360.com/2026/12/24/le-ministere-des-armees-se-met-en-quete-dun-nouvel-helicoptere-pour-la-formation-initiale-des-pilotes-militaires/"
+     },
+     {
+      "titre": "Le drone Reaper apprend à repartir d'un terrain sans station au sol",
+      "resume": "L'armée de l'Air et de l'Espace a validé une nouvelle capacité pour le MQ-9A Reaper, rapporte Opex360 le 24 décembre.",
+      "details": "Une expérimentation du Centre d'expertise aérienne militaire a permis de remettre en condition un Reaper sur un terrain dépourvu de station de contrôle au sol, grâce à un équipement mobile baptisé RAMTS. L'enjeu : pouvoir accueillir et faire redécoller le drone loin de sa base d'attache, sans infrastructure permanente dédiée, et donc le disperser plus facilement.",
+      "src": "Opex360",
+      "url": "https://www.opex360.com/2026/12/24/larmee-de-lair-de-lespace-valide-une-nouvelle-capacite-pour-le-drone-mq-9a-reaper/"
+     }
+    ],
+    "france": [
+     {
+      "titre": "Cancer du pancréas : le laboratoire du Rasonque cède, accès espéré en janvier",
+      "resume": "Sous la pression de l'exécutif, l'américain Revolution Medicines s'est engagé le 24 décembre à ouvrir un « accès accéléré » à son traitement en France.",
+      "details": "Plus tôt dans la journée, la ministre de la Santé avait annoncé avoir relancé le laboratoire, qui refusait jusque-là de demander l'accès précoce pour le Rasonque (daraxonrasib). Emmanuel Macron a salué l'engagement, estimant que tout est réuni pour que cet espoir se concrétise en janvier. Le médicament est très attendu par les malades atteints d'un cancer métastatique : il a doublé la survie médiane lors des essais cliniques.",
+      "src": "France 24",
+      "url": "https://www.france24.com/fr/france/20261224-cancer-du-pancr%C3%A9as-le-labo-revolution-medicines-s-engage-%C3%A0-un-acc%C3%A8s-acc%C3%A9l%C3%A9r%C3%A9-%C3%A0-son-m%C3%A9dicament-rasonque",
+      "une": true
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Perpignan attend 24 °C ce vendredi, record de Noël menacé",
+      "resume": "Météo-France prévoit jusqu'à 24 °C ce 25 décembre à Perpignan et à Thuir, ce qui en ferait le Noël le plus chaud jamais mesuré dans la ville.",
+      "details": "Le record perpignanais pour un 25 décembre est de 21,2 °C, atteint en 2019 puis en 2023. Cette douceur est attribuée à la tramontane et à son effet de foehn. Il s'agit de prévisions : le record ne sera confirmé qu'avec les relevés de l'après-midi. Une dégradation pluvieuse et un retour aux normales sont annoncés pour les 26 et 27 décembre.",
+      "src": "ICI Roussillon",
+      "url": "https://www.ici.fr/occitanie/pyrenees-orientales-66/perpignan/vers-le-noel-le-plus-chaud-de-l-histoire-jusqu-a-24-degres-annonces-vendredi-dans-les-pyrenees-orientales-8458236"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le peintre entré au musée que son pays poussa à l'exil",
+    "texte": "En 1940, la Johannesburg Art Gallery achète « Yellow Houses. A Street in Sophiatown » : c'est la première toile d'un artiste noir à entrer dans la collection d'un musée sud-africain. Son auteur, Gerard Sekoto, est né en 1913 dans la mission luthérienne de Botshabelo et a d'abord été instituteur. Il peint la vie des townships, Sophiatown à Johannesburg puis District Six au Cap, avec des couleurs franches qui tranchent avec l'art officiel de l'époque. En 1947, un an avant l'instauration de l'apartheid, il part pour Paris, où il joue du piano dans les bars pour payer ses cours de dessin. Il ne reverra jamais l'Afrique du Sud : il meurt en 1993 dans une maison de retraite pour artistes à Nogent-sur-Marne, quatre ans après avoir été fait docteur honoris causa de l'université du Witwatersrand."
+   },
+   "lecture": {
+    "en": {
+     "titre": "France looks for a new helicopter to train its military pilots",
+     "texte": "The French Ministry of Armed Forces has started looking for a new helicopter to train its future military pilots. On 23 December, the agency in charge of aircraft maintenance issued a request for information to the industry. Companies have until 30 March to reply.\nSince 2008, basic helicopter training has been outsourced to a private company, HeliDax, at the army aviation school in Dax, in south-west France. The company owns the 36 light helicopters used by the students and is paid for the flight hours it provides. The ministry now expects this partnership to come to an end and wants to be ready.\nThe requirements are clear. The new aircraft must have four or five seats and be certified by the European aviation safety agency. The future contractor will have to deliver between 20,000 and 25,000 flight hours a year, as well as simulator sessions. In practice, this means keeping at least 30 helicopters available every day. No decision has been made yet: the request is only a first step before a possible call for tenders.",
+     "vocab": [
+      {
+       "cible": "to outsource",
+       "fr": "externaliser, sous-traiter",
+       "ex": "Since 2008, basic helicopter training has been outsourced to a private company, HeliDax, at the army aviation school in Dax, in south-west France."
+      },
+      {
+       "cible": "to issue",
+       "fr": "émettre, publier",
+       "ex": "On 23 December, the agency in charge of aircraft maintenance issued a request for information to the industry."
+      },
+      {
+       "cible": "to come to an end",
+       "fr": "prendre fin",
+       "ex": "The ministry now expects this partnership to come to an end and wants to be ready."
+      },
+      {
+       "cible": "requirements",
+       "fr": "exigences, besoins",
+       "ex": "The requirements are clear."
+      },
+      {
+       "cible": "contractor",
+       "fr": "prestataire, titulaire du marché",
+       "ex": "The future contractor will have to deliver between 20,000 and 25,000 flight hours a year, as well as simulator sessions."
+      },
+      {
+       "cible": "call for tenders",
+       "fr": "appel d'offres",
+       "ex": "No decision has been made yet: the request is only a first step before a possible call for tenders."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Who has been providing basic helicopter training in Dax since 2008?",
+       "r": "A private company called HeliDax, which owns the 36 helicopters."
+      },
+      {
+       "q": "How many flight hours a year will the future contractor have to deliver?",
+       "r": "Between 20,000 and 25,000 flight hours."
+      }
+     ],
+     "src": "Opex360",
+     "url": "https://www.opex360.com/2026/12/24/le-ministere-des-armees-se-met-en-quete-dun-nouvel-helicoptere-pour-la-formation-initiale-des-pilotes-militaires/"
+    }
+   }
+  },
   {
    "id": "2026-12-24-18",
    "label": "Point de 18h",
@@ -1822,85 +1921,6 @@
    "culture": {
     "sujet": "La nonne éthiopienne qui jouait du piano comme personne",
     "texte": "Une religieuse orthodoxe éthiopienne, cloîtrée une partie de sa vie, a composé l'une des musiques pour piano les plus singulières du XXe siècle. Née Yewubdar Guèbrou le 12 décembre 1923 à Addis-Abeba, Emahoy Tsegué-Maryam Guèbrou part étudier en Suisse dès l'âge de 10 ans, où elle apprend le violon et le piano. Après l'invasion italienne de 1936, elle se retire dans un monastère et y devient religieuse, avant de revenir à la musique en mêlant gammes pentatoniques éthiopiennes, blues et romantisme européen. Ses premiers disques, enregistrés en Allemagne en 1967, servent à financer des œuvres pour les orphelins. Redécouverte en 2006 grâce au volume 21 de la collection « Éthiopiques », elle meurt à Jérusalem le 26 mars 2023, à 99 ans."
-   }
-  },
-  {
-   "id": "2026-12-15-06",
-   "label": "Point de 6h",
-   "date": "2026-12-15",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-15T05:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "une": true,
-      "titre": "Budget 2027 : Lecornu passe en force sur les dépenses de l'État",
-      "resume": "Lundi 14 décembre, après le rejet de quatre motions de censure, Sébastien Lecornu a de nouveau engagé le 49.3, cette fois sur les volets dépenses des budgets de l'État et de la Sécurité sociale.",
-      "details": "Les motions déposées par la gauche ont plafonné autour de 170 voix, loin des 288 nécessaires pour renverser le gouvernement, ce qui vaut adoption des volets recettes. La gauche doit répliquer par de nouvelles motions mercredi 16 décembre, avant une adoption définitive visée pour le 18, après un aller-retour au Sénat. Pour s'assurer la neutralité des socialistes, le Premier ministre a concédé la réindexation des pensions sur l'inflation et reporté la fiscalisation des jeunes retraités.",
-      "src": "AFP / Boursorama",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le courrier ailé des sultans",
-    "texte": "Au XIIe siècle, un message pouvait traverser la Syrie plus vite qu'un cavalier, porté par un pigeon. Vers 1171, le souverain Nur ad-Din organisa un réseau officiel de pigeons voyageurs reliant les villes et forteresses de son domaine, pour être averti des mouvements des Croisés. Les Mamelouks d'Égypte, notamment sous Baybars (1260-1277), le combinèrent avec le barid, une poste à relais de chevaux reliant Le Caire à Damas, où les montures étaient changées à chaque station. Les dépêches confiées aux oiseaux étaient écrites sur un papier extrêmement fin, appelé « papier des oiseaux », et souvent envoyées en double par deux pigeons pour parer aux pertes. Les colombiers de la citadelle du Caire servaient de terminus à ce réseau, qui resta en usage jusqu'aux destructions de l'invasion de Tamerlan en Syrie en 1400-1401."
-   },
-   "lecture": {
-    "en": {
-     "titre": "France's prime minister forces his budget through again",
-     "texte": "On Monday, French Prime Minister Sébastien Lecornu survived four no-confidence motions in the National Assembly. The motions, filed by left-wing parties, won around 170 votes at most, far below the 288 needed to bring down the government. As a result, the revenue side of the 2027 budget is now considered adopted.\nLecornu then used Article 49.3 of the Constitution once more. This controversial tool allows the government to pass a bill without a vote, unless MPs topple it. This time, it covered public spending for both the state and the social security system.\nTo avoid defeat, the prime minister made concessions to the Socialists: pensions will keep rising with inflation. The left plans to strike back on Wednesday, while the government hopes the budget will be finally approved by 18 December, just before Christmas.",
-     "vocab": [
-      {
-       "cible": "to survive",
-       "fr": "survivre, résister à",
-       "ex": "Sébastien Lecornu survived four no-confidence motions in the National Assembly."
-      },
-      {
-       "cible": "no-confidence motion",
-       "fr": "motion de censure",
-       "ex": "Sébastien Lecornu survived four no-confidence motions in the National Assembly."
-      },
-      {
-       "cible": "far below",
-       "fr": "bien en dessous de",
-       "ex": "far below the 288 needed to bring down the government."
-      },
-      {
-       "cible": "to bring down",
-       "fr": "renverser, faire tomber",
-       "ex": "far below the 288 needed to bring down the government."
-      },
-      {
-       "cible": "to topple",
-       "fr": "renverser",
-       "ex": "unless MPs topple it."
-      },
-      {
-       "cible": "concessions",
-       "fr": "concessions",
-       "ex": "the prime minister made concessions to the Socialists"
-      },
-      {
-       "cible": "to strike back",
-       "fr": "riposter",
-       "ex": "The left plans to strike back on Wednesday"
-      }
-     ],
-     "questions": [
-      {
-       "q": "How many votes were needed to bring down the government?",
-       "r": "288 votes."
-      },
-      {
-       "q": "What concession did Lecornu make to the Socialists?",
-       "r": "Pensions will keep rising with inflation."
-      }
-     ],
-     "src": "AFP / Boursorama",
-     "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6"
-    }
    }
   }
  ]
