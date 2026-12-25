@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-25T09:32:41Z",
+ "updatedAt": "2026-12-25T15:33:28Z",
  "points": [
+  {
+   "id": "2026-12-25-18",
+   "label": "Point de 18h",
+   "date": "2026-12-25",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2026-12-25T17:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Menace d'attentat à Brest pour Noël : une plainte pour usurpation d'identité",
+      "resume": "Une habitante du Finistère, dont le nom figure sur l'adresse du courriel annonçant un attentat à Brest ce 25 décembre, a porté plainte pour usurpation d'identité, rapportait Ouest-France jeudi 24 en fin d'après-midi.",
+      "details": "Le message, intitulé « Allah u Akbar » et signé « Yannis », avait été adressé à des mairies et institutions du département et promettait un attentat pour le jour de Noël. Le parquet de Brest a ouvert une enquête. Aucun élément rendu public n'établit la réalité d'un projet. L'affaire survient alors que la protection des lieux de culte et des marchés de Noël est renforcée jusqu'à début janvier.",
+      "src": "Ouest-France",
+      "url": "https://www.ouest-france.fr/societe/faits-divers/menaces-dun-attentat-a-brest-pour-noel-une-plainte-pour-usurpation-didentite-deposee-b499223a-ffb7-11f1-941a-fad2d65d6924",
+      "une": true
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "La médaille Fields reçue en maillot des All Blacks",
+    "texte": "En 1990, à Kyoto, le Néo-Zélandais Vaughan Jones a reçu la médaille Fields vêtu du maillot de rugby des All Blacks. Né à Gisborne le 31 décembre 1952, il ne travaillait pourtant pas sur les nœuds, mais sur les algèbres de von Neumann, un domaine de l'analyse né de la physique quantique. En 1984, une discussion avec la topologue Joan Birman, à l'université Columbia, lui fait comprendre que ses calculs fournissent un moyen inédit de distinguer les nœuds. Le « polynôme de Jones » est le premier invariant de ce type depuis celui d'Alexander, publié en 1928, soit 56 ans plus tôt. Il sait notamment différencier le nœud de trèfle de son image dans un miroir, ce dont le polynôme d'Alexander est incapable. Vaughan Jones est mort le 6 septembre 2020."
+   }
+  },
   {
    "id": "2026-12-25-12",
    "label": "Point de 12h",
@@ -1886,57 +1910,6 @@
      "src": "Opex360",
      "url": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/"
     }
-   }
-  },
-  {
-   "id": "2026-12-15-18",
-   "label": "Point de 18h",
-   "date": "2026-12-15",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-15T17:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Steadfast Pioneer 26 : 700 soldats français et belges manœuvrent à La Courtine",
-      "resume": "L'armée de Terre a rendu compte le 15 décembre de l'exercice franco-belge Steadfast Pioneer 26, mené par le 1er bataillon de chasseurs à pied au camp de La Courtine.",
-      "details": "Près de 700 militaires y ont participé, dont environ 300 Belges. L'exercice, inscrit dans le cycle d'entraînement OTAN « Steadfast », vise l'interopérabilité entre les deux armées de Terre, liées par le partenariat CaMo qui aligne la composante motorisée belge sur le système Scorpion français.",
-      "src": "Ministère des Armées",
-      "url": "https://www.defense.gouv.fr/terre/actualites"
-     }
-    ],
-    "france": [
-     {
-      "titre": "Après 126 ans, le ticket de métro en carton refusé aux portiques",
-      "resume": "Depuis ce mardi 15 décembre, les tickets t+ en carton ne permettent plus d'entrer dans le métro et le RER franciliens.",
-      "details": "Les bus et tramways les refusaient déjà depuis mai 2026, et la vente avait cessé fin 2025. Aucun remboursement n'est prévu, mais les tickets restants peuvent être échangés, au même tarif, contre des titres dématérialisés jusqu'au 14 janvier 2027. Le passage au tout-numérique intervient à quelques semaines d'une nouvelle hausse des tarifs.",
-      "src": "France 3 Paris IDF",
-      "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/le-15-decembre-c-est-la-fin-definitive-du-ticket-de-metro-en-carton-3417047.html"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Budget 2027 : l'État retire 40 millions d'euros à la Région Occitanie",
-      "resume": "Carole Delga dénonce un « acharnement » après la suppression d'une dotation annuelle de 40 M€ dans le projet de budget 2027.",
-      "details": "La somme compensait la réforme de la taxe professionnelle, dont seules trois régions bénéficiaient encore. Avec les présidents des Hauts-de-France et de Normandie, elle a écrit à Sébastien Lecornu pour réclamer un retrait ou une compensation. La Région évoque des répercussions sur la rénovation des lycées, les transports et le soutien aux acteurs locaux.",
-      "src": "France 3 Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/l-etat-coupe-40-millions-d-euros-supplementaires-a-la-region-occitanie-carole-delga-denonce-un-acharnement-3466088.html"
-     }
-    ],
-    "jeuvideo": [
-     {
-      "une": true,
-      "titre": "Nintendo ouvre 2027 avec un Direct entièrement consacré à Metroid Ravenous",
-      "resume": "Nintendo a annoncé le 15 décembre un Nintendo Direct dédié à Metroid Ravenous, diffusé le 7 janvier 2027 à 15h (heure de Paris).",
-      "details": "La présentation durera environ 15 minutes et sera la première de l'année pour Nintendo. Ce nouvel épisode 2D de la saga, exclusif à la Switch 2, sort le 28 janvier 2027 ; il avait été révélé lors du Direct du 9 septembre. Une édition spéciale et des amiibo sont prévus le même jour.",
-      "src": "Gematsu",
-      "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Cap Sabine, 1884 : six survivants sur vingt-cinq",
-    "texte": "Le 22 juin 1884, les sauveteurs de l'US Navy trouvent sous une tente effondrée, au cap Sabine (Arctique canadien), sept hommes squelettiques : tout ce qui reste des 25 membres de l'expédition Greely. Partis en 1881 pour la baie Lady Franklin dans le cadre de la première Année polaire internationale, ils devaient être ravitaillés par bateau, mais les navires de 1882 et 1883 n'arrivèrent jamais. Réfugiés au cap Sabine pour un troisième hiver, ils survécurent de lichens, de crevettes et de cuir bouilli de leurs bottes. Le scorbut, la faim et les gelures firent des ravages : le soldat Joseph Elison, amputé des mains et des pieds, mangeait avec une cuillère attachée à son moignon, et mourut peu après le sauvetage. Seuls six hommes, dont le lieutenant Adolphus Greely, rentrèrent vivants."
    }
   }
  ]
