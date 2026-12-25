@@ -1,6 +1,55 @@
 {
- "updatedAt": "2026-12-25T03:32:59Z",
+ "updatedAt": "2026-12-25T09:32:41Z",
  "points": [
+  {
+   "id": "2026-12-25-12",
+   "label": "Point de 12h",
+   "date": "2026-12-25",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-25T11:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Amendes : le paiement en ligne coupé après une cyberattaque présumée",
+      "resume": "Le ministère de l'Intérieur a suspendu « à titre conservatoire », depuis le soir du 24 décembre, le télépaiement des contraventions après une suspicion de fuite de données à l'ANTAI ; le site amendes.gouv.fr reste en maintenance ce 25 décembre.",
+      "details": "Selon le site spécialisé FrenchBreaches, un pirate revendique sur un forum cybercriminel le vol de 2,7 millions de références d'amendes, avec des informations bancaires partielles et plus de vingt ans d'historique ; ces chiffres ne sont pas confirmés. Des investigations techniques sont en cours et, d'après ICI, le parquet de Paris a ouvert une enquête. En attendant, les automobilistes sont invités à régler par chèque ; aucune date de rétablissement n'est donnée.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/suspicion-de-cyberattaque-du-systeme-de-traitement-des-contraventions-le-paiement-en-ligne-des-contraventions-suspendu-a-titre-conservatoire_8343449.html",
+      "une": true
+     },
+     {
+      "titre": "Opéra de Paris : rideau baissé à Garnier et Bastille le jour de Noël",
+      "resume": "La grève d'une partie du personnel de l'Opéra de Paris entraîne l'annulation des deux représentations de ce 25 décembre, « Rituels » à Bastille (14h30) et « La Clémence de Titus » à Garnier (19h30).",
+      "details": "Les deux spectacles du 24 décembre, « Turandot » et « Pulsations », avaient déjà été supprimés. Le mouvement, engagé le 27 novembre sur fond de revendications salariales, porte à 16 le nombre de représentations annulées selon le décompte de ResMusica. Le préavis court jusqu'au 31 décembre : d'autres soirées des fêtes restent menacées.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/economie/greve/a-cause-d-une-greve-a-l-opera-de-paris-les-representations-des-24-et-25-decembre-annulees_8342819.html"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Illzach : une femme de 71 ans meurt dans l'incendie de son appartement",
+      "resume": "Une habitante de 71 ans a péri dans la nuit de Noël dans le feu de son logement, au troisième étage d'un immeuble d'Illzach (Haut-Rhin), près de Mulhouse.",
+      "details": "Les secours ont été alertés vers 4h18 ce 25 décembre et une vingtaine de pompiers ont été engagés pour circonscrire le sinistre. La victime était l'occupante de l'appartement. Selon les gendarmes, l'origine du feu semble accidentelle à ce stade.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/une-femme-de-71-ans-est-morte-dans-l-incendie-de-son-appartement-a-illzach-3471419.html"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Gard : une maison de 200 m² part en fumée le soir du réveillon",
+      "resume": "Une habitation de 200 m² a été détruite par un incendie le 24 décembre vers 20 heures au lieu-dit la Malgue, à Vauvert (Gard), sans faire de victime.",
+      "details": "La maison était vide au moment du départ de feu. Les pompiers ont dû intervenir dans une zone isolée et difficile d'accès, ce qui a compliqué la lutte contre les flammes.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/une-maison-de-200-m-detruite-par-les-flammes-le-soir-du-reveillon-de-noel-dans-une-zone-isolee-et-difficile-d-acces-3471416.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le tanneur de Boston qui retarda son recueil pour du papier américain",
+    "texte": "Le premier recueil de musique entièrement composé par un natif des colonies américaines est l'œuvre d'un tanneur autodidacte de 24 ans. William Billings, né à Boston le 7 octobre 1746, publie en 1770 « The New-England Psalm-Singer », soit 127 pièces chorales de sa main, à une époque où les colonies ne chantaient guère que des psaumes importés d'Angleterre. Le frontispice est gravé par un orfèvre local promis à une autre célébrité : Paul Revere. Dans sa préface, Billings explique avoir retardé la parution de plus d'un an, faute de papier fabriqué en Amérique, plutôt que d'imprimer sur du papier britannique. Son hymne « Chester », présent dans le recueil puis doté de paroles guerrières en 1778, devint l'un des chants les plus populaires de la guerre d'Indépendance. Il mourut pourtant dans la pauvreté le 26 septembre 1800 et repose dans une tombe anonyme du Boston Common."
+   }
+  },
   {
    "id": "2026-12-25-06",
    "label": "Point de 6h",
@@ -1888,39 +1937,6 @@
    "culture": {
     "sujet": "Cap Sabine, 1884 : six survivants sur vingt-cinq",
     "texte": "Le 22 juin 1884, les sauveteurs de l'US Navy trouvent sous une tente effondrée, au cap Sabine (Arctique canadien), sept hommes squelettiques : tout ce qui reste des 25 membres de l'expédition Greely. Partis en 1881 pour la baie Lady Franklin dans le cadre de la première Année polaire internationale, ils devaient être ravitaillés par bateau, mais les navires de 1882 et 1883 n'arrivèrent jamais. Réfugiés au cap Sabine pour un troisième hiver, ils survécurent de lichens, de crevettes et de cuir bouilli de leurs bottes. Le scorbut, la faim et les gelures firent des ravages : le soldat Joseph Elison, amputé des mains et des pieds, mangeait avec une cuillère attachée à son moignon, et mourut peu après le sauvetage. Seuls six hommes, dont le lieutenant Adolphus Greely, rentrèrent vivants."
-   }
-  },
-  {
-   "id": "2026-12-15-12",
-   "label": "Point de 12h",
-   "date": "2026-12-15",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-15T11:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Tchad : avions français et troupes tchadiennes s'entraînent jusqu'à Abéché",
-      "resume": "L'état-major des armées a fait état lundi 14 décembre d'un exercice aéroterrestre conjoint franco-tchadien, relayé ce mardi par la presse tchadienne.",
-      "details": "Des moyens aériens français ont opéré depuis N'Djamena jusqu'à la région d'Abéché, dans le Ouaddaï, aux côtés de forces terrestres tchadiennes, pour travailler la coordination face aux groupes armés. C'est un signal fort : N'Djamena avait rompu ses accords de défense avec Paris fin 2024 et récupéré la base d'Abéché en janvier 2025. Le retour de deux Mirage 2000 et d'un C-130 à N'Djamena le 19 novembre avait amorcé ce dégel, dans le cadre d'un « partenariat militaire opérationnel ».",
-      "src": "Le Pays (Tchad)",
-      "url": "https://www.lepaystchad.com/exercice-aeroterrestre-conjoint-franco-tchadien-dans-le-cadre-du-partenariat-militaire-operationnel/",
-      "une": true
-     }
-    ],
-    "jeuvideo": [
-     {
-      "titre": "Halo : Campaign Evolved lance ce soir son mode Firefight gratuit",
-      "resume": "La mise à jour Firefight du remake de Halo sort ce mardi 15 décembre à 19h (heure de Paris), gratuitement pour tous les possesseurs du jeu.",
-      "details": "Ce mode de survie en coopération jusqu'à quatre joueurs propose 10 cartes, 9 variantes et trois nouveaux types d'ennemis, avec matchmaking croisé Xbox, PS5 et PC. La mise à jour ajoute aussi le mode Cinéma et le score de campagne. Une variante « Classic » reprend la formule de Halo 3: ODST, avec 15 vagues réparties en trois manches.",
-      "src": "GameRiv",
-      "url": "https://gameriv.com/halo-campaign-evolved-firefight-update/"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "La nonne éthiopienne qui jouait du piano comme personne",
-    "texte": "Une religieuse orthodoxe éthiopienne, cloîtrée une partie de sa vie, a composé l'une des musiques pour piano les plus singulières du XXe siècle. Née Yewubdar Guèbrou le 12 décembre 1923 à Addis-Abeba, Emahoy Tsegué-Maryam Guèbrou part étudier en Suisse dès l'âge de 10 ans, où elle apprend le violon et le piano. Après l'invasion italienne de 1936, elle se retire dans un monastère et y devient religieuse, avant de revenir à la musique en mêlant gammes pentatoniques éthiopiennes, blues et romantisme européen. Ses premiers disques, enregistrés en Allemagne en 1967, servent à financer des œuvres pour les orphelins. Redécouverte en 2006 grâce au volume 21 de la collection « Éthiopiques », elle meurt à Jérusalem le 26 mars 2023, à 99 ans."
    }
   }
  ]
