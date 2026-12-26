@@ -1,6 +1,101 @@
 {
- "updatedAt": "2026-12-25T15:33:28Z",
+ "updatedAt": "2026-12-26T03:33:00Z",
  "points": [
+  {
+   "id": "2026-12-26-06",
+   "label": "Point de 6h",
+   "date": "2026-12-26",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-26T05:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Neige, lacets, tirs en altitude : le Jaguar validé en montagne",
+      "resume": "La Section technique de l'armée de Terre a conclu que le blindé Jaguar pouvait évoluer et combattre en milieu montagnard, après l'avoir évalué lors de l'exercice Cerces 2026, rapporte Opex360 le 25 décembre.",
+      "details": "L'engin de reconnaissance et de combat, un 6x6 d'environ 25 tonnes, a franchi des routes sinueuses et enneigées, à condition d'être équipé de chaînes. La précision du canon de 40 mm CT40 et de la mitrailleuse de 7,62 mm du tourelleau téléopéré est jugée comparable à celle obtenue en plaine. La STAT a rendu ses conclusions le 22 décembre sur LinkedIn. Le Jaguar entre progressivement en dotation dans la cavalerie et doit aussi recevoir bientôt une capacité antidrone.",
+      "src": "Opex360",
+      "url": "https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard/",
+      "une": true
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Sète : un magasin d'informatique brûle à Noël, vingt habitants évacués",
+      "resume": "Un incendie a pris le 25 décembre vers midi dans un commerce de matériel informatique au pied d'un immeuble de cinq étages, boulevard Danielle-Casanova à Sète.",
+      "details": "Une vingtaine d'occupants de l'immeuble ont été évacués et des riverains ont décrit des bruits d'explosion. Selon le maire, cité par France 3, trois personnes ont été hospitalisées après avoir inhalé des fumées ; aucun blessé grave n'est signalé. Le feu a été maîtrisé par les pompiers et son origine n'est pas connue.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/sete/video-il-y-avait-des-bruits-d-explosion-comme-des-tirs-un-commerce-au-pied-d-un-immeuble-prend-feu-20-personnes-evacuees-3471599.html"
+     },
+     {
+      "titre": "Hérault : des achats suspects font venir les démineurs le soir du réveillon",
+      "resume": "Gendarmes, démineurs et pompiers sont intervenus le 24 décembre au soir chez un particulier à Laroque, près de Ganges, après un signalement sur ses achats de produits pouvant servir à fabriquer des explosifs.",
+      "details": "Ces produits ont des usages courants : c'est la quantité achetée qui a déclenché l'alerte. Ils ont été saisis par précaution et doivent être analysés. Aucune mise en cause ni poursuite n'est annoncée à ce stade.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/il-achete-une-grande-quantite-de-produits-pouvant-servir-a-la-confection-d-explosifs-les-gendarmes-demineurs-et-sapeurs-pompiers-alertes-3471530.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "La loterie de Noël née dans une ville assiégée",
+    "texte": "La plus célèbre loterie d'Espagne a été tirée pour la première fois le 18 décembre 1812 à Cadix, dans une ville encerclée par les troupes napoléoniennes. Le ministre Ciriaco González Carvajal cherchait alors à financer la guerre d'indépendance « sans peser sur les contribuables ». Le billet coûtait 40 réaux et le gros lot, 8 000 pesos forts, échut au numéro 03604. Le tirage ne prit le nom officiel de « Sorteo de Navidad » qu'en 1892, mention imprimée sur les billets à partir de 1897. Les numéros sont toujours chantés par les élèves du collège San Ildefonso de Madrid, une institution d'orphelins dont les enfants tiraient déjà les lots de la loterie royale au XVIIIe siècle."
+   },
+   "lecture": {
+    "en": {
+     "titre": "France's Jaguar armoured vehicle proves itself in the mountains",
+     "texte": "The French Army's new Jaguar armoured vehicle has passed an important test: it can operate in the mountains. The Army's technical section, known as STAT, assessed the vehicle during Cerces 2026, a mountain exercise held in the Alps, and shared its findings on 22 December.\nThe Jaguar is a six-wheeled reconnaissance and combat vehicle that weighs about 25 tonnes. During the trial, it managed to drive along narrow, winding roads covered in snow, provided that its wheels were fitted with chains. The crew also fired its weapons at high altitude: the 40 mm cannon and the remotely operated 7.62 mm machine gun. According to the testers, their accuracy was comparable to the results usually obtained on flat ground.\nThis matters because the Jaguar is gradually replacing older vehicles in French cavalry regiments, including units that may have to fight in cold and steep terrain. The vehicle is also due to receive a counter-drone capability soon.",
+     "vocab": [
+      {
+       "cible": "to assess",
+       "fr": "évaluer",
+       "ex": "The Army's technical section, known as STAT, assessed the vehicle during Cerces 2026."
+      },
+      {
+       "cible": "findings",
+       "fr": "conclusions, résultats",
+       "ex": "It shared its findings on 22 December."
+      },
+      {
+       "cible": "winding",
+       "fr": "sinueux",
+       "ex": "It managed to drive along narrow, winding roads covered in snow."
+      },
+      {
+       "cible": "provided that",
+       "fr": "à condition que",
+       "ex": "Provided that its wheels were fitted with chains."
+      },
+      {
+       "cible": "accuracy",
+       "fr": "précision",
+       "ex": "Their accuracy was comparable to the results usually obtained on flat ground."
+      },
+      {
+       "cible": "gradually",
+       "fr": "progressivement",
+       "ex": "The Jaguar is gradually replacing older vehicles in French cavalry regiments."
+      },
+      {
+       "cible": "steep",
+       "fr": "escarpé, raide",
+       "ex": "Units that may have to fight in cold and steep terrain."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Under what condition could the Jaguar drive on snowy mountain roads?",
+       "r": "Its wheels had to be fitted with chains."
+      },
+      {
+       "q": "What did the testers say about the weapons at high altitude?",
+       "r": "Their accuracy was comparable to results on flat ground."
+      }
+     ],
+     "src": "Opex360",
+     "url": "https://www.opex360.com/2026/12/25/le-blinde-jaguar-a-demontre-sa-capacite-a-evoluer-en-milieu-montagnard/"
+    }
+   }
+  },
   {
    "id": "2026-12-25-18",
    "label": "Point de 18h",
@@ -1797,119 +1892,6 @@
    "culture": {
     "sujet": "Le premier roman d'Amérique latine, amputé par la censure",
     "texte": "Le premier roman d'Amérique latine a été publié sans sa fin : la censure espagnole en avait interdit le dernier tome. El Periquillo Sarniento, de José Joaquín Fernández de Lizardi, paraît à Mexico en 1816, en livraisons, alors que la Nouvelle-Espagne est en pleine guerre d'indépendance. Le récit suit un vaurien qui traverse toutes les couches de la société coloniale, du couvent à la prison, et en dresse une satire mordante. Le quatrième volume, qui contenait notamment une charge contre l'esclavage, fut bloqué par les autorités. Lizardi, surnommé « El Pensador Mexicano » d'après le journal qu'il avait fondé en 1812, mourut de la tuberculose en 1827 sans voir son œuvre complète, publiée seulement en 1830-1831."
-   }
-  },
-  {
-   "id": "2026-12-16-06",
-   "label": "Point de 6h",
-   "date": "2026-12-16",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-16T05:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Drone intercepteur : huit industriels en compétition pour les armées",
-      "resume": "Le ministère des Armées a retenu huit entreprises, dont cinq françaises, pour développer un drone intercepteur, selon Opex360 (14 décembre).",
-      "details": "Certains candidats concourent en consortium. Le besoin vise à abattre à moindre coût les drones d'attaque, dont l'usage massif en Ukraine a montré qu'ils saturent les défenses classiques. La mise en concurrence doit déboucher sur une sélection resserrée avant d'éventuelles commandes.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/",
-      "une": true
-     }
-    ],
-    "france": [
-     {
-      "titre": "Budget 2027 : course contre la montre avant l'échéance du 17 décembre",
-      "resume": "Après le rejet de quatre motions de censure lundi, le gouvernement Lecornu vise une adoption définitive du budget vendredi 18 décembre.",
-      "details": "Les recettes du budget de l'État sont considérées comme adoptées ; un nouveau 49.3 a été engagé sur les dépenses et le budget de la Sécurité sociale. Les motions de la gauche ont plafonné à 172 voix, loin des 288 requises, faute de soutien du RN. Le délai constitutionnel de 70 jours expire le 17 décembre, ouvrant en théorie la voie aux ordonnances.",
-      "src": "NosParlementaires",
-      "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Culture : les acteurs du Grand Est redoutent un « plan social massif »",
-      "resume": "Réunis à Nancy mardi 15 décembre, des acteurs culturels de la région ont dit leur crainte de nouvelles coupes dans le budget régional de la culture.",
-      "details": "Ils estiment subir déjà depuis l'an dernier une vague de suppressions d'emplois et de projets. Le budget régional 2027 doit être arbitré dans un contexte de baisse des dotations de l'État aux collectivités.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/"
-     },
-     {
-      "titre": "Reims : la violence recule dans la rue, pas au domicile",
-      "resume": "Le bilan de la sécurité présenté le 15 décembre aux élus rémois fait du domicile le lieu le plus dangereux de la ville.",
-      "details": "Le constat pointe le poids des violences intrafamiliales dans la délinquance enregistrée, alors que les violences sur la voie publique reculent. Il alimente le débat sur les moyens d'accompagnement des victimes.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Noël sans train entre Toulouse et Cahors : la ligne POLT coupée",
-      "resume": "La ligne Paris-Orléans-Limoges-Toulouse est interrompue jusqu'au 29 décembre après le déraillement d'un nouvel Intercités en essai, annonce France 3 Occitanie le 15 décembre.",
-      "details": "Plus aucun train ne circule entre Toulouse et Cahors pendant les fêtes. Les nouvelles rames Intercités doivent remplacer la flotte actuelle de la POLT au cours de 2027, une ligne régulièrement critiquée pour ses pannes et retards.",
-      "src": "France 3 Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "L'enclave dans l'enclave dans l'enclave",
-    "texte": "Jusqu'en 2015, un champ de jute de moins d'un hectare était le seul territoire au monde enclavé sur trois niveaux. Dahala Khagrabari, parcelle indienne, se trouvait au cœur d'une enclave bangladaise, elle-même logée dans une enclave indienne, le tout entouré par le Bangladesh. Ce casse-tête frontalier, hérité des principautés de Cooch Behar et de Rangpur, comptait au total 162 enclaves : 111 indiennes au Bangladesh et 51 bangladaises en Inde. Signé en 1974, l'accord frontalier ne fut ratifié par l'Inde qu'en 2015, via le 100e amendement de sa Constitution. Dans la nuit du 31 juillet au 1er août 2015, les enclaves furent échangées et quelque 51 000 habitants, jusque-là quasi apatrides, purent choisir leur nationalité."
-   },
-   "lecture": {
-    "en": {
-     "titre": "France puts eight companies in the race for an interceptor drone",
-     "texte": "France's Ministry of the Armed Forces has selected eight companies to develop an interceptor drone, a small aircraft designed to hunt down and destroy enemy drones. Five of the competitors are French, and some of them have teamed up in consortiums to strengthen their bids.\nThe need is urgent. The war in Ukraine has shown that cheap attack drones can overwhelm traditional air defences. Firing an expensive missile at a drone that costs only a few thousand euros is simply not sustainable in the long run. An interceptor drone offers a cheaper answer: it can be launched quickly, chase its target and bring it down.\nBy putting several manufacturers in competition, the ministry hopes to speed up development and keep costs under control. The best projects should then be shortlisted before any large orders are placed.",
-     "vocab": [
-      {
-       "cible": "to hunt down",
-       "fr": "traquer",
-       "ex": "a small aircraft designed to hunt down and destroy enemy drones"
-      },
-      {
-       "cible": "teamed up",
-       "fr": "se sont associés",
-       "ex": "some of them have teamed up in consortiums to strengthen their bids"
-      },
-      {
-       "cible": "bids",
-       "fr": "offres, candidatures",
-       "ex": "some of them have teamed up in consortiums to strengthen their bids"
-      },
-      {
-       "cible": "overwhelm",
-       "fr": "submerger, saturer",
-       "ex": "cheap attack drones can overwhelm traditional air defences"
-      },
-      {
-       "cible": "sustainable",
-       "fr": "tenable, soutenable",
-       "ex": "is simply not sustainable in the long run"
-      },
-      {
-       "cible": "keep costs under control",
-       "fr": "maîtriser les coûts",
-       "ex": "the ministry hopes to speed up development and keep costs under control"
-      },
-      {
-       "cible": "shortlisted",
-       "fr": "présélectionnés",
-       "ex": "The best projects should then be shortlisted before any large orders are placed."
-      }
-     ],
-     "questions": [
-      {
-       "q": "How many of the eight selected companies are French?",
-       "r": "Five of them."
-      },
-      {
-       "q": "Why is an interceptor drone better than a missile against cheap drones?",
-       "r": "Because it is much cheaper, so it is more sustainable."
-      }
-     ],
-     "src": "Opex360",
-     "url": "https://www.opex360.com/2026/12/14/le-ministere-des-armees-met-huit-industriels-en-concurrence-pour-developper-un-drone-intercepteur/"
-    }
    }
   }
  ]
