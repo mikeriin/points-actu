@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-26T03:33:00Z",
+ "updatedAt": "2026-12-26T09:32:56Z",
  "points": [
+  {
+   "id": "2026-12-26-12",
+   "label": "Point de 12h",
+   "date": "2026-12-26",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-26T11:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Retours de Noël : trois régions en orange, l'A7 à éviter",
+      "resume": "Bison Futé classe ce samedi 26 décembre vert au niveau national mais orange dans le Grand-Ouest, le Nord et en Auvergne-Rhône-Alpes.",
+      "details": "L'A7 entre Lyon et Orange est déconseillée de 10 h à 18 h dans le sens des départs, et de 11 h à 16 h dans le sens des retours. L'A62 entre Bordeaux et Toulouse et l'A40 entre Mâcon et Passy figurent aussi parmi les axes à éviter. Dimanche 27 restera vert au niveau national, avec de l'orange en Île-de-France et en Auvergne-Rhône-Alpes pour les retours.",
+      "src": "Bison Futé",
+      "url": "https://www.ecologie.gouv.fr/presse/bison-fute-previsions-nationales-circulation-du-23-27-decembre-2026"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Toulouse : centre-ville interdit aux rassemblements non déclarés jusqu'à dimanche 2 h",
+      "resume": "Depuis 7 h ce samedi 26 décembre, un arrêté du préfet de la Haute-Garonne interdit tout rassemblement revendicatif non déclaré dans le centre de Toulouse.",
+      "details": "Aucune manifestation n'a été déclarée, mais des appels à se retrouver à 14 h à Esquirol et place Jeanne-d'Arc circulent sur les réseaux sociaux. Pétards, fumigènes et transport de carburant en bidon sont aussi interdits ; les organisateurs risquent six mois de prison et 7 500 euros d'amende. Tisséo dévie une quinzaine de lignes de bus et la navette aéroport à partir de 13 h 30 ; le métro doit circuler normalement, avec des fermetures de stations possibles.",
+      "src": "Préfecture de la Haute-Garonne",
+      "url": "https://www.haute-garonne.gouv.fr/actualites/securite/mesures-dencadrement-du-week-end-des-26-et-27-decembre-2026",
+      "une": true
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "L'hymne des indépendances africaines composé dans un hôtel de Bruxelles",
+    "texte": "Le tube qui a fait danser l'Afrique des indépendances n'est pas né à Léopoldville mais à Bruxelles, en marge d'une négociation politique. Du 20 janvier au 20 février 1960, la Table ronde belgo-congolaise y fixe l'avenir du Congo belge, et l'orchestre African Jazz de Joseph Kabasele, dit « Grand Kallé », a fait le voyage pour distraire les délégués. Le 27 janvier, la date de l'indépendance est arrêtée au 30 juin 1960 : Kabasele écrit aussitôt « Indépendance Cha Cha », sur un rythme venu de Cuba. La chanson, portée par la guitare de Nico Kasanda, mêle lingala, kikongo et tshiluba, et égrène les noms des négociateurs, de Kasa-Vubu à Lumumba en passant par Tshombe et Bolikango. Enregistrée sur place, elle est diffusée bien au-delà du Congo et accompagne les 17 pays africains devenus indépendants cette année-là."
+   }
+  },
   {
    "id": "2026-12-26-06",
    "label": "Point de 6h",
@@ -1859,39 +1892,6 @@
    "culture": {
     "sujet": "Le sextant géant de Samarcande",
     "texte": "Au XVe siècle, le meilleur observatoire du monde ne se trouvait ni en Europe ni en Chine, mais à Samarcande, dans l'actuel Ouzbékistan. Le prince timouride Ulugh Beg, petit-fils de Tamerlan, le fait bâtir vers 1424-1429 autour d'un immense arc méridien creusé dans la colline, d'environ 40 mètres de rayon. Son équipe y dresse le Zij-i Sultani, un catalogue de plus de 1 000 étoiles, le premier de cette ampleur depuis Ptolémée. Elle mesure aussi la durée de l'année sidérale à moins d'une minute près de la valeur moderne. Ulugh Beg est assassiné en 1449 sur ordre de son propre fils, et l'observatoire est démantelé puis oublié. Ses ruines ne sont retrouvées qu'en 1908 par l'archéologue russe Vassili Viatkine."
-   }
-  },
-  {
-   "id": "2026-12-16-12",
-   "label": "Point de 12h",
-   "date": "2026-12-16",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-16T11:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Immobilier militaire : naissance de la D2ID, l'externalisation en ligne de mire",
-      "resume": "Un décret publié au Journal officiel du 16 décembre crée la Direction de l'immobilier et de l'infrastructure de défense (D2ID), rattachée au secrétariat général pour l'administration.",
-      "details": "Le texte (décret n° 2026-1178 du 11 décembre) fusionne deux services et confie aussi à la nouvelle direction le logement, l'environnement et la transition énergétique du ministère. La réforme prévoit des transferts d'effectifs et un recours accru à des prestataires privés, ce qui inquiète déjà une partie des militaires, très attentifs à l'état des casernes et des logements.",
-      "src": "Armées.com",
-      "url": "https://armees.com/immobilier-militaire-armees-creation-d2id-externalisation/",
-      "une": true
-     }
-    ],
-    "france": [
-     {
-      "titre": "Hommage à Ginette Kolinka : le grand rabbin presse le RN de s'effacer",
-      "resume": "Invité de franceinfo ce mercredi matin, le grand rabbin Haïm Korsia a estimé que le RN « devrait faire un pas de retrait » lors de l'hommage national de jeudi.",
-      "details": "La rescapée d'Auschwitz-Birkenau, morte le 9 décembre à 101 ans, sera honorée jeudi 17 décembre aux Invalides en présence d'Emmanuel Macron. Sa famille a fait savoir lundi à l'AFP qu'elle s'opposait à la présence de représentants du RN, qui avait annoncé vouloir y assister. En juin, le parti avait respecté une demande similaire de la famille de Marc Bloch.",
-      "src": "franceinfo / AFP",
-      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/14/hommage-a-ginette-kolinka-la-famille-soppose-a-la-presence-de-representants-du-rn-PQGUAGSWWRDXBFMOVDJYDX5ASQ/"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le premier roman d'Amérique latine, amputé par la censure",
-    "texte": "Le premier roman d'Amérique latine a été publié sans sa fin : la censure espagnole en avait interdit le dernier tome. El Periquillo Sarniento, de José Joaquín Fernández de Lizardi, paraît à Mexico en 1816, en livraisons, alors que la Nouvelle-Espagne est en pleine guerre d'indépendance. Le récit suit un vaurien qui traverse toutes les couches de la société coloniale, du couvent à la prison, et en dresse une satire mordante. Le quatrième volume, qui contenait notamment une charge contre l'esclavage, fut bloqué par les autorités. Lizardi, surnommé « El Pensador Mexicano » d'après le journal qu'il avait fondé en 1812, mourut de la tuberculose en 1827 sans voir son œuvre complète, publiée seulement en 1830-1831."
    }
   }
  ]
