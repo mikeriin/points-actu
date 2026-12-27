@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-27T03:32:59Z",
+ "updatedAt": "2026-12-27T09:32:46Z",
  "points": [
+  {
+   "id": "2026-12-27-12",
+   "label": "Point de 12h",
+   "date": "2026-12-27",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-27T11:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Riner lance sa campagne en Guadeloupe devant 400 personnes",
+      "resume": "Teddy Riner a tenu samedi soir 26 décembre (nuit de samedi à dimanche à Paris) en Guadeloupe le premier meeting de sa campagne présidentielle.",
+      "details": "Devant un peu plus de 400 personnes, l'ancien judoka a défendu « une France qui n'oublie aucun de ses territoires ». Il a évoqué un plan d'accès à l'eau outre-mer et un plafonnement des prix des produits essentiels, sans chiffrage ni calendrier. À moins de quatre mois du premier tour, il reste sous les 2 % d'intentions de vote et doit encore réunir ses 500 parrainages, après une série de départs dans son équipe.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html",
+      "une": true
+     },
+     {
+      "titre": "Lecornu sonderait ses ministres en vue d'un gouvernement resserré",
+      "resume": "Selon le JDD de ce dimanche 27 décembre, Sébastien Lecornu appelle ses ministres un à un pour connaître leurs intentions avant un possible remaniement.",
+      "details": "L'objectif prêté au Premier ministre serait de réduire la taille de l'équipe pour les derniers mois du quinquennat, en laissant partir ceux qui veulent s'engager dans la campagne présidentielle. Le journal évoque une perspective de rentrée, sans calendrier ni liste de départs. Matignon répond que « rien n'est arrêté ».",
+      "src": "Entrevue (d'après le JDD)",
+      "url": "https://entrevue.fr/politique/lecornu-sonderait-ses-ministres-avant-un-remaniement-matignon-affirme/"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Disparition de Joy : la piste de l'accident privilégiée",
+      "resume": "Les enquêteurs privilégient ce dimanche 27 décembre la thèse accidentelle dans la disparition de Joy Valentin, 15 ans, à Bauzemont (Meurthe-et-Moselle).",
+      "details": "La vidange du canal de la Marne au Rhin, où la trottinette et le téléphone de l'adolescente ont été retrouvés, doit débuter ce dimanche et durer plusieurs jours. Les abords sont interdits au public et à la presse. Les autres hypothèses ne sont pas écartées : une information judiciaire reste ouverte à Nancy.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-quinze-ans-la-piste-accidentelle-privilegiee_8345864.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le musée du désert qui cacha l'avant-garde interdite",
+    "texte": "À Noukous, au fin fond de l'Ouzbékistan, un musée perdu dans le désert abrite l'une des plus grandes collections d'avant-garde russe au monde, souvent classée deuxième derrière celle du Musée russe de Saint-Pétersbourg. On la doit à Igor Savitsky, né à Kiev en 1915, arrivé en Karakalpakie en 1950 comme dessinateur d'une expédition archéologique. Il y ouvre un musée en 1966 et profite de l'éloignement de Moscou pour acheter, souvent à crédit auprès des veuves et des héritiers, des toiles de peintres censurés ou morts au goulag. L'art officiel n'admettait alors que le réalisme socialiste, et ces œuvres dormaient dans des greniers. À sa mort, en 1984, Savitsky laisse des dizaines de milliers de pièces, mêlant tableaux, dessins, bijoux et textiles karakalpaks. Le fonds dépasse aujourd'hui 80 000 objets."
+   }
+  },
   {
    "id": "2026-12-27-06",
    "label": "Point de 6h",
@@ -1866,53 +1906,6 @@
    "culture": {
     "sujet": "Vienne, 1881 : le premier estomac qui a survécu au bistouri",
     "texte": "Le 29 janvier 1881 à Vienne, le chirurgien Theodor Billroth retira une partie de l'estomac d'une femme de 43 ans, Therese Heller, atteinte d'un cancer du pylore, et elle se réveilla. Avant lui, deux tentatives avaient échoué : Jules Péan à Paris en 1879, dont la patiente mourut au bout de quelques jours, puis Ludwik Rydygier en Pologne en 1880, dont le patient ne survécut que quelques heures. Billroth, aidé de ses assistants, raccorda directement le reste de l'estomac au duodénum, montage qui porte encore aujourd'hui le nom de « Billroth I ». Sa patiente vécut environ quatre mois avant de succomber à des métastases au foie, mais l'opération avait prouvé qu'on pouvait ôter une partie du tube digestif et survivre. En 1885, Billroth mit au point une seconde technique, la « Billroth II », qui relie l'estomac directement au jéjunum et reste enseignée aujourd'hui."
-   }
-  },
-  {
-   "id": "2026-12-17-12",
-   "label": "Point de 12h",
-   "date": "2026-12-17",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-17T11:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Fin de la FINUL : l'ONU vote le plan français pour le Sud-Liban",
-      "resume": "Le Conseil de sécurité doit se prononcer ce jeudi 17 décembre sur le projet de résolution français encadrant l'après-FINUL, dont le mandat expire le 31 décembre.",
-      "details": "Le texte ne prolonge pas la mission mais maintient certaines tâches pendant le retrait, comme l'observation des violations du cessez-le-feu et l'escorte de convois humanitaires, et donne au Conseil jusqu'au 31 mars 2027 pour décider de la suite. Environ 600 militaires français servent encore parmi quelque 7 500 Casques bleus. Israël s'est opposé fin novembre à un déploiement de soldats français au Sud-Liban après la FINUL.",
-      "src": "Libnanews",
-      "url": "https://libnanews.com/lessentiel-du-17-decembre-a-minuit-lapres-finul/",
-      "une": true
-     },
-     {
-      "titre": "Ukraine : la coalition antibalistique accélère le système Freyja",
-      "resume": "Coprésidée par la ministre déléguée Alice Rufo et l'Ukrainien David Aloian, la coalition antibalistique a annoncé le 17 décembre une accélération du développement du système Freyja.",
-      "details": "La réunion a acté la création d'un siège opérationnel au Danemark pour faciliter l'intégration industrielle de Freyja. Les participants se sont aussi engagés à accélérer les livraisons de matériel à Kyiv, toujours visée par des frappes de missiles balistiques.",
-      "src": "Ministère des Armées",
-      "url": "https://www.defense.gouv.fr/actualites/soutien-lukraine-coalition-antibalistique-accelere-developpement-du-systeme-freyja"
-     }
-    ],
-    "france": [
-     {
-      "titre": "Hommage à Ginette Kolinka : Dupond-Moretti fustige la présence du RN",
-      "resume": "Invité de franceinfo ce jeudi matin, l'ancien garde des Sceaux Éric Dupond-Moretti a jugé « totalement indigne » la présence du Rassemblement national à l'hommage national rendu à la rescapée d'Auschwitz.",
-      "details": "La famille de Ginette Kolinka s'était opposée à la venue du RN. La polémique intervient à quelques mois de la présidentielle, alors que Marine Le Pen reste sous pression judiciaire.",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/replay-radio/les-informes-du-matin/les-informes-du-matin-du-jeudi-17-decembre-2026_8311971.html"
-     },
-     {
-      "titre": "Rodéo urbain près de Toulon : deux blessés graves après un refus d'obtempérer",
-      "resume": "Dans la nuit du 16 au 17 décembre, deux personnes ont été grièvement blessées par la police près de Toulon après avoir refusé de s'arrêter lors d'un rodéo urbain.",
-      "details": "L'affaire a été rapportée par le journal de 8h de France 2. Les circonstances exactes de l'intervention policière restent à établir ; ce type d'incident donne généralement lieu à une enquête de l'IGPN.",
-      "src": "France 2",
-      "url": "https://www.franceinfo.fr/replay-jt/france-2/8-heures/jt-de-8h-du-jeudi-17-decembre-2026_8302311.html"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Vegemite, la pâte qui a failli s'appeler Parwill",
-    "texte": "Pour concurrencer la Marmite britannique, une marque australienne a un jour rebaptisé sa pâte à tartiner « Parwill », d'après le slogan « If Ma might, Pa will ». La Vegemite avait été mise au point en 1922 à Melbourne par le chimiste Cyril Callister, chargé par l'industriel Fred Walker de valoriser la levure de bière usagée des brasseries. Lancée en 1923, elle se vendait mal face à sa rivale anglaise, d'où ce changement de nom en 1928, abandonné quelques années plus tard. Le succès ne vint qu'avec les années 1930-1940, quand ses vitamines B furent mises en avant et qu'elle entra dans les rations de l'armée australienne. Passée sous pavillon américain avec Kraft, la marque est redevenue australienne en 2017, rachetée par Bega Cheese dans un accord d'environ 460 millions de dollars australiens."
    }
   }
  ]
