@@ -1,6 +1,117 @@
 {
- "updatedAt": "2026-12-26T15:32:21Z",
+ "updatedAt": "2026-12-27T03:32:59Z",
  "points": [
+  {
+   "id": "2026-12-27-06",
+   "label": "Point de 6h",
+   "date": "2026-12-27",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-27T05:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Blessés en masse : le Service de santé veut réquisitionner bus et trains",
+      "resume": "Le Service de santé des armées a lancé le 24 décembre un appel d'offres pour 200 modules d'évacuation médicale adaptables à des bus et des trains civils, rapporte Opex360 le 26 décembre.",
+      "details": "Baptisés Unikit, ces modules sont conçus comme un « moyen d'opportunité » à monter sur des véhicules de la gamme civile : transports collectifs, rames de train, utilitaires. Le médecin général des armées Jacques Margery invoque les enseignements de l'Europe de l'Est : fronts figés, frappes répétées, blessés par centaines. L'objectif affiché reste de pouvoir prendre en charge cent blessés par jour. Le Centre de développement opérationnel santé de Fleury-les-Aubrais (Loiret) doit contribuer au projet.",
+      "src": "Opex360",
+      "url": "https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/",
+      "une": true
+     },
+     {
+      "titre": "Antidrone : un intercepteur tiré depuis l'arme du fantassin à l'essai",
+      "resume": "L'Agence de l'innovation de défense va tester un drone intercepteur pouvant être lancé « depuis une arme du fantassin », indique Opex360 le 26 décembre.",
+      "details": "L'essai s'inscrit dans l'effort de lutte antidrone au profit des combattants débarqués, pour lesquels l'agence avait ouvert l'appel à projets Épervier à l'automne 2025. En parallèle, la DGA et l'AID ont retenu mi-décembre huit industriels français et européens dans le partenariat d'innovation ELISA, consacré aux drones intercepteurs capables de neutraliser leur cible par impact ou par charge embarquée.",
+      "src": "Opex360 (repris par Spécial Défense)",
+      "url": "https://specialdefense.over-blog.com/2026/12/l-agence-de-l-innovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin.html"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Disparition de Joy : téléphone repêché, le canal va être vidé",
+      "resume": "Le parquet de Nancy a annoncé samedi 26 décembre que le téléphone de Joy Valentin, 15 ans, a été retrouvé dans le canal de la Marne au Rhin, près de sa trottinette électrique.",
+      "details": "Après ces découvertes, il a été décidé de vider entièrement le canal à hauteur de Bauzemont, dont l'accès est interdit. Une dizaine d'auditions ont été menées et les objets doivent faire l'objet d'analyses numériques. La gendarmerie continue d'étudier en priorité l'hypothèse d'un accident, sans exclure les autres. L'adolescente a quitté son domicile dans la nuit du 23 au 24 décembre.",
+      "src": "CNews",
+      "url": "https://www.cnews.fr/france/2026-12-26/partie-en-pleine-nuit-un-telephone-portable-retrouve-ce-que-lon-sait-de"
+     },
+     {
+      "titre": "Alsace : Christian Hahn quitte l'antenne après 52 ans de télévision",
+      "resume": "L'animateur alsacien Christian Hahn, 70 ans, a fait ses adieux au petit écran samedi 26 décembre dans une émission jubilé diffusée sur ICI Alsace.",
+      "details": "Apparu pour la première fois à la télévision à 18 ans, en 1974 à l'ORTF, il a été tour à tour producteur, présentateur et comédien, en français comme en alsacien. Il a notamment animé pendant dix-huit ans l'émission GsunTheim, rendez-vous de la culture régionale.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/alsace/apres-52-ans-de-carriere-christian-hahn-fait-ses-adieux-a-la-television-en-alsace-3469997.html"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Cyberattaque contre Suez : le portail d'assainissement de Toulouse coupé",
+      "resume": "L'accès en ligne au service d'assainissement de Toulouse Métropole est suspendu par mesure de sécurité après une cyberattaque visant Suez, rapporte France 3 Occitanie le 26 décembre.",
+      "details": "Le site toulousain fait partie de 27 portails du groupe rendus indisponibles, avec l'application « Tout sur mon eau » ; les factures ne sont plus consultables en ligne. Toulouse Métropole assure que la collecte et le traitement des eaux ne sont pas touchés, et seule la partie assainissement est concernée dans l'agglomération. Aucun vol de données n'est confirmé à ce stade, mais les usagers sont appelés à se méfier des tentatives d'hameçonnage.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/cyberattaque-de-suez-l-acces-en-ligne-au-service-d-assainissement-de-toulouse-coupe-3471881.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le dessert né d'une pénurie d'ananas",
+    "texte": "La nata de coco, ces cubes translucides et élastiques qu'on trouve dans les desserts asiatiques, n'est ni un fruit ni une gelée : c'est de la cellulose fabriquée par des bactéries. Elle a été mise au point aux Philippines en 1949 par la chimiste Teódula Kalaw África, qui cherchait un substitut à la nata de piña, une spécialité obtenue à partir de jus d'ananas et donc disponible seulement en saison. En faisant fermenter de l'eau de coco, abondante toute l'année, la bactérie Komagataeibacter xylinus tisse en surface une épaisse pellicule de fibres, que l'on découpe ensuite en dés. Dans les années 1970, une équipe menée par la microbiologiste Priscilla Sanchez a optimisé le procédé pour la production commerciale. En 1993, un engouement soudain au Japon, où elle était vendue comme aliment minceur, a fait exploser les exportations philippines. La même cellulose bactérienne est aujourd'hui étudiée pour fabriquer des pansements."
+   },
+   "lecture": {
+    "en": {
+     "titre": "Buses and trains to carry wounded soldiers",
+     "texte": "The French military medical service, known as the SSA, is preparing for a kind of war it has not seen for decades. On 24 December, it launched a call for tenders to buy 200 medical evacuation kits called \"Unikit\". Each kit is designed to turn an ordinary bus or train carriage into a vehicle that can carry wounded soldiers.\nThe reason is simple. In recent operations, French doctors treated small groups of casualties and could rely on helicopters and military ambulances. A high-intensity conflict would be very different. According to the head of the service, General Jacques Margery, the fighting in Eastern Europe shows frozen front lines, repeated strikes and wounded soldiers arriving by the hundreds. The SSA aims to handle about one hundred casualties a day.\nDedicated military vehicles would quickly be overwhelmed. The kits are therefore described as a makeshift solution: they can be fitted to civilian buses, trains or vans whenever they are available. A military health centre near Orléans is expected to help develop the project.",
+     "vocab": [
+      {
+       "cible": "call for tenders",
+       "fr": "appel d'offres",
+       "ex": "On 24 December, it launched a call for tenders to buy 200 medical evacuation kits called \"Unikit\"."
+      },
+      {
+       "cible": "wounded",
+       "fr": "blessé(s)",
+       "ex": "Each kit is designed to turn an ordinary bus or train carriage into a vehicle that can carry wounded soldiers."
+      },
+      {
+       "cible": "casualties",
+       "fr": "victimes, blessés (pertes)",
+       "ex": "In recent operations, French doctors treated small groups of casualties and could rely on helicopters and military ambulances."
+      },
+      {
+       "cible": "rely on",
+       "fr": "compter sur, s'appuyer sur",
+       "ex": "In recent operations, French doctors treated small groups of casualties and could rely on helicopters and military ambulances."
+      },
+      {
+       "cible": "overwhelmed",
+       "fr": "débordé, submergé",
+       "ex": "Dedicated military vehicles would quickly be overwhelmed."
+      },
+      {
+       "cible": "makeshift",
+       "fr": "de fortune, improvisé",
+       "ex": "The kits are therefore described as a makeshift solution: they can be fitted to civilian buses, trains or vans whenever they are available."
+      },
+      {
+       "cible": "fitted to",
+       "fr": "installé sur, monté sur",
+       "ex": "The kits are therefore described as a makeshift solution: they can be fitted to civilian buses, trains or vans whenever they are available."
+      }
+     ],
+     "questions": [
+      {
+       "q": "What is the purpose of the Unikit modules?",
+       "r": "To turn civilian buses or trains into vehicles that can transport wounded soldiers."
+      },
+      {
+       "q": "Why does the SSA think its usual vehicles would not be enough?",
+       "r": "Because a high-intensity war could produce hundreds of casualties, about one hundred a day."
+      }
+     ],
+     "src": "Opex360",
+     "url": "https://www.opex360.com/2026/12/26/le-service-de-sante-des-armees-veut-pouvoir-utiliser-des-bus-et-des-trains-civils-pour-faire-face-un-afflux-massif-de-blesses/"
+    }
+   }
+  },
   {
    "id": "2026-12-26-18",
    "label": "Point de 18h",
@@ -1802,103 +1913,6 @@
    "culture": {
     "sujet": "Vegemite, la pâte qui a failli s'appeler Parwill",
     "texte": "Pour concurrencer la Marmite britannique, une marque australienne a un jour rebaptisé sa pâte à tartiner « Parwill », d'après le slogan « If Ma might, Pa will ». La Vegemite avait été mise au point en 1922 à Melbourne par le chimiste Cyril Callister, chargé par l'industriel Fred Walker de valoriser la levure de bière usagée des brasseries. Lancée en 1923, elle se vendait mal face à sa rivale anglaise, d'où ce changement de nom en 1928, abandonné quelques années plus tard. Le succès ne vint qu'avec les années 1930-1940, quand ses vitamines B furent mises en avant et qu'elle entra dans les rations de l'armée australienne. Passée sous pavillon américain avec Kraft, la marque est redevenue australienne en 2017, rachetée par Bega Cheese dans un accord d'environ 460 millions de dollars australiens."
-   }
-  },
-  {
-   "id": "2026-12-17-06",
-   "label": "Point de 6h",
-   "date": "2026-12-17",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-17T05:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "titre": "Jeudi de grèves : aéroports parisiens, France Télévisions et RER perturbés",
-      "resume": "Plusieurs mouvements sociaux convergent ce jeudi 17 décembre, des aéroports de Roissy et Orly aux antennes de France Télévisions.",
-      "details": "La CGT et FO du groupe ADP ont déposé un préavis couvrant Roissy et Orly du 17 au 20 décembre, à l'approche des départs en vacances ; les pilotes d'Air France ont en revanche levé le leur, qui courait jusqu'au 26. À France Télévisions, la CGT, la CFDT, FO et le SNJ appellent à 24 heures de grève. En Île-de-France, la grève sur la ligne L du Transilien continue de perturber le RER A dans l'ouest.",
-      "src": "Ma vigilance",
-      "url": "https://mavigilance.fr/jour/2026-12-17"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Épidémies hivernales : l'hôpital d'Épinal déclenche son plan blanc",
-      "resume": "L'hôpital Émile-Durkheim d'Épinal a activé mercredi 16 décembre son plan blanc face à l'afflux de patients lié à la situation épidémique.",
-      "details": "Le dispositif permet de rappeler du personnel, de déprogrammer des interventions et de réorganiser les lits. Selon Santé publique France, le Grand Est figure parmi les trois régions les plus touchées par le Covid, alors que la France est entrée en phase épidémique pour la grippe.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/"
-     }
-    ],
-    "jeuvideo": [
-     {
-      "titre": "EA fusionne avec le saoudien Savvy pour créer un géant du jeu vidéo",
-      "resume": "Le fonds souverain saoudien PIF a annoncé le 16 décembre la fusion d'Electronic Arts et de Savvy Games Group au sein d'une nouvelle entité, Savvy Entertainment.",
-      "details": "Andrew Wilson dirigera l'ensemble tout en restant patron d'EA, qui continuera d'exister comme marque et société distincte ; son directeur financier Stuart Canfield occupera le même poste dans le nouveau groupe. Savvy Entertainment réunira EA et les autres actifs du PIF, dont Scopely (Monopoly Go) et ESL FACEIT Group. L'opération, qui prolonge le rachat d'EA par un consortium mené par le PIF, reste soumise à l'approbation des régulateurs selon plusieurs médias.",
-      "src": "PC Gamer",
-      "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
-      "une": true
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Une pluie d'étoiles de 7 500 tonnes",
-    "texte": "Le dôme du Louvre Abu Dhabi pèse environ 7 500 tonnes, soit à peu près le poids de la tour Eiffel, et semble pourtant flotter au-dessus de l'eau. Conçu par Jean Nouvel et inauguré le 8 novembre 2017, il mesure 180 mètres de diamètre et ne repose que sur quatre piliers dissimulés dans les bâtiments. Sa structure est faite de huit couches superposées, quatre d'acier inoxydable et quatre d'aluminium, percées de 7 850 « étoiles » géométriques toutes différentes. La lumière qui les traverse produit au sol une « pluie de lumière », inspirée des rais de soleil filtrant à travers les palmes des oasis et les toits des souks. Le musée, posé sur l'île de Saadiyat, est le fruit d'un accord intergouvernemental signé en 2007 entre la France et les Émirats arabes unis."
-   },
-   "lecture": {
-    "en": {
-     "titre": "EA and Saudi-backed Savvy join forces to build a gaming giant",
-     "texte": "Electronic Arts, the American publisher behind EA Sports FC and The Sims, is merging with Savvy Games Group, a company owned by Saudi Arabia's Public Investment Fund. Together they will form a new group called Savvy Entertainment, which will also include the mobile studio Scopely and the esports organiser ESL FACEIT Group.\nAndrew Wilson, EA's long-time boss, will run the combined company while remaining in charge of EA. According to the announcement, EA will keep operating as a separate brand, so players should not expect their favourite franchises to change their names overnight.\nThe deal is a major step in Saudi Arabia's strategy to diversify its economy beyond oil and become a key player in entertainment. However, the merger still has to be approved by regulators, and critics are concerned about the growing influence of a state fund over one of the world's biggest game companies.",
-     "vocab": [
-      {
-       "cible": "to merge with",
-       "fr": "fusionner avec",
-       "ex": "Electronic Arts [...] is merging with Savvy Games Group"
-      },
-      {
-       "cible": "to join forces",
-       "fr": "unir ses forces",
-       "ex": "EA and Saudi-backed Savvy join forces to build a gaming giant"
-      },
-      {
-       "cible": "to remain in charge of",
-       "fr": "rester à la tête de",
-       "ex": "will run the combined company while remaining in charge of EA"
-      },
-      {
-       "cible": "overnight",
-       "fr": "du jour au lendemain",
-       "ex": "players should not expect their favourite franchises to change their names overnight"
-      },
-      {
-       "cible": "to diversify",
-       "fr": "diversifier",
-       "ex": "Saudi Arabia's strategy to diversify its economy beyond oil"
-      },
-      {
-       "cible": "to be approved by regulators",
-       "fr": "être autorisé par les autorités de régulation",
-       "ex": "the merger still has to be approved by regulators"
-      },
-      {
-       "cible": "to be concerned about",
-       "fr": "s'inquiéter de",
-       "ex": "critics are concerned about the growing influence of a state fund"
-      }
-     ],
-     "questions": [
-      {
-       "q": "Who will lead Savvy Entertainment?",
-       "r": "Andrew Wilson, who will also stay CEO of EA."
-      },
-      {
-       "q": "What must happen before the merger is complete?",
-       "r": "Regulators have to approve it."
-      }
-     ],
-     "src": "PC Gamer",
-     "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/"
-    }
    }
   }
  ]
