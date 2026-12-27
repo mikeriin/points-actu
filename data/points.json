@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-27T09:32:46Z",
+ "updatedAt": "2026-12-27T15:32:37Z",
  "points": [
+  {
+   "id": "2026-12-27-18",
+   "label": "Point de 18h",
+   "date": "2026-12-27",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2026-12-27T17:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Présidentielle : 120 personnalités signent pour une victoire de Villepin",
+      "resume": "Dans une tribune parue ce dimanche 27 décembre dans La Tribune Dimanche, 120 élus et figures de la société civile appellent à faire gagner Dominique de Villepin en 2027.",
+      "details": "Le texte réunit 63 élus, dont 29 maires, et 57 personnalités civiles, parmi lesquelles le double médaillé olympique de taekwondo Pascal Gentil et l'historien Michel Fourcade. Les signataires présentent l'ancien Premier ministre comme « le seul à pouvoir incarner une alternative » et invitent les maires à lui accorder leur parrainage. Villepin s'est déclaré candidat le 20 novembre sous la bannière de son parti, La France humaniste.",
+      "src": "BFMTV via Yahoo Actualités",
+      "url": "https://fr.news.yahoo.com/seul-%C3%A0-pouvoir-incarner-alternative-090531865.html",
+      "une": true
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Disparition de Joy : la vidange du canal a commencé à Bauzemont",
+      "resume": "Les recherches ont repris ce dimanche 27 décembre en Meurthe-et-Moselle, où les enquêteurs vident progressivement le canal de la Marne au Rhin pour retrouver l'adolescente de 15 ans.",
+      "details": "Selon le procureur adjoint de Nancy, Amaury Lacôte, l'opération doit faciliter les fouilles et pourrait durer plusieurs jours. Le bief concerné s'étend sur environ quatre kilomètres entre deux écluses, et ses abords sont interdits au public comme à la presse. La trottinette et le téléphone de Joy y ont été repêchés ; la piste accidentelle reste privilégiée.",
+      "src": "L'essentiel",
+      "url": "https://www.lessentiel.lu/fr/story/ado-disparue-le-canal-progressivement-vide-pour-tenter-de-retrouver-joy-103692215"
+     },
+     {
+      "titre": "Hœnheim : un piéton tué par un TER, la ligne de Lauterbourg coupée",
+      "resume": "Un homme a été mortellement percuté par un train ce dimanche 27 décembre en fin de matinée au passage à niveau de Hœnheim, au nord de Strasbourg.",
+      "details": "La cinquantaine de passagers du TER est indemne et douze pompiers ont été engagés. La circulation a été interrompue dans les deux sens sur la ligne Strasbourg-Lauterbourg avant de reprendre en début d'après-midi. Les circonstances n'étaient pas établies dimanche après-midi, et les sources divergent sur l'âge de la victime.",
+      "src": "ICI Alsace",
+      "url": "https://www.ici.fr/grand-est/alsace-cea/hoenheim/hoenheim-un-accident-de-personne-sur-la-ligne-ter-strasbourg-lauterbourg-un-homme-de-60-ans-decede-8151122"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "La tour de bois qui tient debout sans un clou depuis 1056",
+    "texte": "Dans le nord de la Chine, une pagode de 67 mètres entièrement en bois résiste aux séismes depuis près de mille ans sans un seul clou. Élevée en 1056 sous la dynastie Liao, dans l'actuel district de Ying (Shanxi), la pagode Sakyamuni du temple Fogong est la plus haute et la plus ancienne tour tout en bois encore debout en Chine. De l'extérieur, elle montre cinq étages ; elle en compte en réalité neuf, quatre niveaux intermédiaires aveugles servant de ceintures de rigidité. Sa souplesse vient de ses consoles à emboîtement, les dougong : on en dénombre 54 types différents, qui dissipent les secousses comme autant d'articulations. Octogonale, posée sur un socle de pierre de quatre mètres, elle a aussi encaissé plus de 200 obus lors des combats entre seigneurs de la guerre en 1926. Son principal ennemi est aujourd'hui son propre poids : ses niveaux inférieurs s'inclinent, et les ingénieurs débattent depuis les années 1990 de la manière de la redresser."
+   }
+  },
   {
    "id": "2026-12-27-12",
    "label": "Point de 12h",
@@ -1857,55 +1897,6 @@
      "src": "Opex360",
      "url": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/"
     }
-   }
-  },
-  {
-   "id": "2026-12-17-18",
-   "label": "Point de 18h",
-   "date": "2026-12-17",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-17T17:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Un plongeur de la Marine nationale meurt à l'entraînement au large de la Corse",
-      "resume": "Un plongeur de la Marine nationale âgé de 29 ans a perdu la vie lors d'un entraînement au large de la Corse, selon Opex360 ce 17 décembre.",
-      "details": "Le marin avait rejoint la Marine par l'École de maistrance de Saint-Mandrier, qui forme les futurs officiers mariniers. Les circonstances exactes de l'accident doivent encore être établies. Ce décès intervient après celui de deux sapeurs de l'armée de Terre, morts lors d'un exercice en mai.",
-      "src": "Opex360",
-      "url": "https://opex360.com/2026/12/17/un-plongeur-de-la-marine-nationale-a-accidentellement-perdu-la-vie-lors-dun-entrainement-au-large-de-la-corse"
-     },
-     {
-      "titre": "Armée de Terre : un marché de plus de 500 M€ pour des véhicules tout-terrain",
-      "resume": "L'armée de Terre a lancé un appel à candidatures pour un nouveau marché de véhicules tout-terrain légers, dont certains chenillés, rapporte Forces Operations Blog le 17 décembre.",
-      "details": "Le montant global du marché est estimé à plus de 500 millions d'euros. Il doit renouveler la mobilité légère des unités de l'armée de Terre, avec des véhicules capables d'évoluer hors des routes, y compris sur chenilles.",
-      "src": "FOB",
-      "url": "https://forcesoperations.com/la-mobilite-legere-sous-le-sapin-de-larmee-de-terre"
-     }
-    ],
-    "france": [
-     {
-      "titre": "Hommage à Ginette Kolinka : Macron cible le « point de détail » de Le Pen",
-      "resume": "Lors de l'hommage national à la rescapée d'Auschwitz, ce jeudi 17 décembre aux Invalides, Emmanuel Macron a dénoncé ceux qui ont voulu réduire les chambres à gaz à « un point de détail de l'histoire ».",
-      "details": "Sans nommer Jean-Marie Le Pen, auteur de la formule en 1987, le chef de l'État a parlé d'une injure intolérable envers les victimes de la Shoah. Des élus du Rassemblement national étaient présents malgré l'opposition de la famille, une présence jugée indécente par plusieurs responsables politiques. Ginette Kolinka est morte le 9 décembre à 101 ans.",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-emmanuel-macron-denonce-ceux-qui-ont-voulu-reduire-les-chambres-a-gaz-a-un-point-de-detail-de-l-histoire_8333553.html",
-      "une": true
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "L'Alsace atteint 1,95 million d'habitants, tirée par le Bas-Rhin",
-      "resume": "Selon les chiffres de l'Insee publiés ce jeudi 17 décembre et relayés par les DNA, l'Alsace compte désormais 1,95 million d'habitants.",
-      "details": "La croissance est nettement plus marquée dans le Bas-Rhin, autour de 1,17 million d'habitants, que dans le Haut-Rhin, environ 770 000. Les deux départements alsaciens font figure d'exception dans un Grand Est où la population recule dans la plupart des autres départements.",
-      "src": "DNA",
-      "url": "https://www.titrespresse.com/33210972603/alsace-rhin-region"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Vienne, 1881 : le premier estomac qui a survécu au bistouri",
-    "texte": "Le 29 janvier 1881 à Vienne, le chirurgien Theodor Billroth retira une partie de l'estomac d'une femme de 43 ans, Therese Heller, atteinte d'un cancer du pylore, et elle se réveilla. Avant lui, deux tentatives avaient échoué : Jules Péan à Paris en 1879, dont la patiente mourut au bout de quelques jours, puis Ludwik Rydygier en Pologne en 1880, dont le patient ne survécut que quelques heures. Billroth, aidé de ses assistants, raccorda directement le reste de l'estomac au duodénum, montage qui porte encore aujourd'hui le nom de « Billroth I ». Sa patiente vécut environ quatre mois avant de succomber à des métastases au foie, mais l'opération avait prouvé qu'on pouvait ôter une partie du tube digestif et survivre. En 1885, Billroth mit au point une seconde technique, la « Billroth II », qui relie l'estomac directement au jéjunum et reste enseignée aujourd'hui."
    }
   }
  ]
