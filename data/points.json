@@ -1,6 +1,126 @@
 {
- "updatedAt": "2026-12-27T15:32:37Z",
+ "updatedAt": "2026-12-28T03:32:54Z",
  "points": [
+  {
+   "id": "2026-12-28-06",
+   "label": "Point de 6h",
+   "date": "2026-12-28",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-28T05:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Blessés au combat : Paris et La Haye misent sur l'appli VitalsIQ",
+      "resume": "La France et les Pays-Bas viennent de signer un accord de coopération pour développer VitalsIQ, un outil numérique de suivi médical des combattants blessés, rapporte Opex360 le 27 décembre.",
+      "details": "Portée par le Service de santé des armées et son homologue néerlandais (DGO), l'application transmet l'état d'un blessé pendant son transport, pour que l'hôpital de campagne sache à l'avance ce qui arrive. Côté français, elle s'inscrit dans le programme e-SAN (régulation des évacuations, ravitaillement sanitaire, conseil au commandement). Déjà testée lors d'exercices communs, elle est attendue opérationnelle en 2027, dans la perspective d'un conflit de haute intensité où l'évacuation vers l'arrière serait lente.",
+      "src": "Opex360",
+      "url": "https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/"
+     },
+     {
+      "titre": "Quand Londres songeait au Rafale Marine pour ses porte-avions",
+      "resume": "Des archives britanniques déclassifiées le 17 décembre montrent que le Royaume-Uni a étudié en 2006 l'achat de Rafale Marine en cas d'abandon du F-35B, relate Opex360 le 27 décembre.",
+      "details": "Une lettre du 10 mars 2006, versée aux Archives nationales de Kew, cite le Rafale et un Typhoon navalisé comme solutions de repli. Le document prévenait toutefois que ces options signifiaient moins de capacités, des retards et des surcoûts. L'épisode s'inscrivait dans un bras de fer avec Washington sur le programme F-35, auquel Londres est finalement resté fidèle.",
+      "src": "Opex360",
+      "url": "https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/"
+     }
+    ],
+    "france": [
+     {
+      "titre": "Le BHV baisse définitivement le rideau après 170 ans",
+      "resume": "Faute de repreneur, la fermeture définitive du BHV Marais, à Paris, et de son magasin de Parly 2 était fixée à dimanche 27 décembre à 19 heures.",
+      "details": "La direction avait annoncé cette échéance le 24 décembre, alors que les magasins devaient initialement rester ouverts jusqu'au 11 janvier, date attendue de la décision du tribunal des activités économiques de Paris. L'exploitant, la SEGM BHV, est en cessation de paiements depuis le 27 octobre et aucune offre de reprise n'a rempli les conditions requises. Les murs de la rue de Rivoli, 45 000 m², appartiennent depuis janvier 2026 au canadien Brookfield.",
+      "src": "Sud Radio",
+      "url": "https://www.sudradio.fr/societe/les-grandes-dates-du-bhv-des-debuts-a-la-fermeture-definitive",
+      "une": true
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Joy : premier jour de vidange du canal sans résultat",
+      "resume": "Dimanche 27 décembre en fin de journée, le parquet de Nancy ne signalait « pas d'évolution » dans les recherches de Joy Valentin, 15 ans, disparue à Bauzemont.",
+      "details": "Le niveau du canal de la Marne au Rhin est abaissé sur quatre kilomètres, une opération qui doit durer plusieurs jours. Faute de résultat, un assèchement complet est envisagé. L'adolescente a quitté le domicile familial dans la nuit du 23 au 24 décembre ; sa trottinette et son téléphone ont été repêchés dans le canal.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/disparition-de-joy-15-ans-le-canal-de-bauzemont-partiellement-vide-pour-retrouver-l-adolescente_8346296.html"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "La Grande-Motte : une fillette meurt après une chute de manège",
+      "resume": "Une enfant de 6 ans (7 selon certaines sources) est décédée dimanche 27 décembre au CHU de Montpellier, quelques heures après être tombée d'un manège du marché de Noël de La Grande-Motte.",
+      "details": "L'accident s'est produit vers 12 h 30 sur une « chenille » du Village des enfants, où la fillette se trouvait avec ses grands-parents. Le parquet de Montpellier a ouvert une enquête, notamment pour homicide involontaire, confiée aux gendarmes de Lunel. Le maire, Stéphan Rossignol, décrit une ville « sous le choc » ; le spectacle de drones prévu ce lundi est annulé.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/faits-divers/le-maire-de-la-grande-motte-evoque-une-ville-sous-le-choc-apres-la-mort-d-une-fillette-de-7-ans-suite-a-une-chute-sur-un-manege_8346284.html"
+     },
+     {
+      "titre": "Toulouse : troisième fusillade en quatre jours, une passante touchée",
+      "resume": "Un homme a été grièvement blessé par balles dimanche 27 décembre vers midi à Empalot, à Toulouse, et une passante a été atteinte au pied par un ricochet.",
+      "details": "Selon la police, un tireur motorisé a ouvert le feu en rafale à l'arme automatique place Aline-Viadieu. Le pronostic vital de l'homme visé, touché au haut du corps, est engagé. Ces tirs, autour d'un point de deal, font suite à ceux de Noël à Empalot et à Bellefontaine.",
+      "src": "ICI Occitanie",
+      "url": "https://www.ici.fr/occitanie/haute-garonne-31/toulouse/un-homme-dans-un-etat-grave-apres-une-nouvelle-fusillade-dans-le-quartier-empalot-a-toulouse-6145590"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "L'éclipse qui a donné raison à Einstein s'est jouée au Brésil",
+    "texte": "La preuve la plus solide de la relativité générale n'a pas été obtenue par Eddington sur l'île de Príncipe, mais dans une petite ville du Ceará, au Brésil. Le 29 mai 1919, à Sobral, les Britanniques Andrew Crommelin et Charles Davidson photographient les étoiles proches du Soleil pendant une éclipse totale de plus de cinq minutes. Leur modeste lunette de 4 pouces mesure une déviation de la lumière de 1,98 seconde d'arc (± 0,12), alors qu'Einstein en prédisait 1,75 et la physique de Newton moitié moins, 0,87. À Príncipe, gêné par les nuages, Eddington n'obtient que 1,61 ± 0,30, une mesure bien plus incertaine. Les résultats sont présentés à Londres le 6 novembre 1919, et Einstein devient célèbre du jour au lendemain. Il dira lui-même, en visite au Brésil en 1925, que la question posée par son esprit avait reçu sa réponse sous le ciel lumineux du pays."
+   },
+   "lecture": {
+    "en": {
+     "titre": "A shared app to track wounded soldiers",
+     "texte": "France and the Netherlands are working together on VitalsIQ, a digital tool designed to follow the medical condition of wounded soldiers. The two countries' military health services have just signed a cooperation agreement, and the system should be operational in 2027.\nThe idea is simple. When a soldier is injured, medics record his or her condition in the application. The data is then shared with the field hospital while the patient is still being transported. As a result, doctors know in advance who is on the way and what kind of care will be needed.\nThis matters because armies are now preparing for high-intensity conflicts. In such a war, there could be a large number of casualties at the same time, and it might be impossible to evacuate them quickly to the rear. Medical teams would therefore have to keep patients close to the front line for longer. The application has already been tested by both armies during joint exercises.",
+     "vocab": [
+      {
+       "cible": "wounded",
+       "fr": "blessé (au combat)",
+       "ex": "a digital tool designed to follow the medical condition of wounded soldiers"
+      },
+      {
+       "cible": "field hospital",
+       "fr": "hôpital de campagne",
+       "ex": "The data is then shared with the field hospital while the patient is still being transported."
+      },
+      {
+       "cible": "in advance",
+       "fr": "à l'avance",
+       "ex": "doctors know in advance who is on the way"
+      },
+      {
+       "cible": "casualties",
+       "fr": "victimes, pertes (blessés ou tués)",
+       "ex": "there could be a large number of casualties at the same time"
+      },
+      {
+       "cible": "to the rear",
+       "fr": "vers l'arrière",
+       "ex": "it might be impossible to evacuate them quickly to the rear"
+      },
+      {
+       "cible": "therefore",
+       "fr": "par conséquent",
+       "ex": "Medical teams would therefore have to keep patients close to the front line for longer."
+      },
+      {
+       "cible": "joint exercises",
+       "fr": "exercices communs, interalliés",
+       "ex": "The application has already been tested by both armies during joint exercises."
+      }
+     ],
+     "questions": [
+      {
+       "q": "What does VitalsIQ allow field hospitals to know?",
+       "r": "Which wounded soldiers are on the way and what care they will need."
+      },
+      {
+       "q": "Why might patients stay near the front line for longer in a high-intensity conflict?",
+       "r": "Because quick evacuation to the rear might be impossible."
+      }
+     ],
+     "src": "Opex360",
+     "url": "https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/"
+    }
+   }
+  },
   {
    "id": "2026-12-27-18",
    "label": "Point de 18h",
@@ -1775,128 +1895,6 @@
    "culture": {
     "sujet": "L'île baptisée d'après un club de café",
     "texte": "La terre ferme la plus septentrionale du globe porte le nom d'un club de café de Copenhague. Kaffeklubben Ø, îlot d'environ un kilomètre de long au large du nord du Groenland, se situe vers 83°40′ de latitude nord, à quelque 700 km du pôle Nord. Aperçue par l'explorateur américain Robert Peary en 1900, elle est foulée en 1921 par le géologue danois Lauge Koch, qui la nomme en hommage au cercle du café du Musée minéralogique de Copenhague. Son titre est pourtant contesté : depuis 1978, des expéditions ont repéré plus au nord des bancs de graviers, comme Oodaaq, que la banquise et les tempêtes font apparaître puis disparaître. Faute de stabilité, ces bancs ne sont généralement pas reconnus comme de véritables îles."
-   }
-  },
-  {
-   "id": "2026-12-18-06",
-   "label": "Point de 6h",
-   "date": "2026-12-18",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-18T05:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "une": true,
-      "titre": "Le Rafale aura son SCALP Mk II, missile de croisière dopé d'ici 2029",
-      "resume": "La DGA a notifié jeudi 17 décembre à MBDA, via l'OCCAR, le contrat de développement et de production du missile de croisière SCALP Mk II.",
-      "details": "Destiné aux Rafale de l'armée de l'Air et de l'Espace et de la Marine, il doit entrer en service d'ici 2029. Portée nettement accrue (aucun chiffre officiel), ogive unitaire à la place de la charge tandem BROACH, nouveau capteur et navigation résistante au brouillage GPS. Le Royaume-Uni ne s'associe pas à cette commande, dont le volume n'a pas été dévoilé.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/"
-     }
-    ],
-    "france": [
-     {
-      "titre": "Budgets 2027 : dernière ligne droite pour Lecornu après deux ultimes 49.3",
-      "resume": "Le délai constitutionnel de 70 jours pour l'examen du budget a expiré jeudi 17 décembre à minuit ; l'adoption définitive des budgets de l'État et de la Sécurité sociale est attendue ce vendredi.",
-      "details": "Le Premier ministre a engagé la responsabilité du gouvernement le 16 décembre sur les deux textes. Les motions de censure déposées par la gauche n'ont jusqu'ici jamais approché les 288 voix nécessaires, le RN refusant de les voter. Le dépassement du délai n'empêche pas d'aller au bout de la procédure.",
-      "src": "Journal du Net",
-      "url": "https://www.journaldunet.com/business/action-publique/1560583-sebastien-lecornu-declenche-deux-derniers-49-3-sur-les-budgets-de-2027/"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Orphelins de Malgré-nous : l'indemnisation encore sacrifiée par le 49.3",
-      "resume": "L'indemnisation des orphelins d'incorporés de force d'Alsace et de Moselle, votée par l'Assemblée puis le Sénat, a été écartée du budget 2027 retenu par le gouvernement.",
-      "details": "C'est la deuxième année consécutive que la mesure disparaît lors du passage au 49.3, après le budget 2026. Son coût est estimé à 31 millions d'euros. Le député du Bas-Rhin Emmanuel Fernandes (LFI), à l'origine de l'amendement, dénonce une injustice et promet de revenir à la charge.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/l-indemnisation-des-malgre-nous-une-nouvelle-fois-ecartee-du-budget-de-l-etat-3467171.html"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Évasion en plein jour à Seysses : le détenu toujours en fuite",
-      "resume": "Un détenu de la maison d'arrêt de Seysses (Haute-Garonne) s'est évadé jeudi 17 décembre vers 10h en escaladant un portail, au moment où les surveillants venaient le chercher.",
-      "details": "Incarcéré pour violences sur sa compagne et vols de voitures de luxe, il devait être remis à l'Allemagne. Hélicoptère et équipes cynophiles ont été mobilisés ; sa compagne a été placée sous protection de la gendarmerie. Un syndicat pénitentiaire affirme avoir alerté à plusieurs reprises sur ce quartier.",
-      "src": "France 3 Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/il-s-evade-de-la-prison-de-seysses-en-plein-jour-un-helicoptere-et-des-chiens-a-ses-trousses-3467942.html"
-     }
-    ],
-    "jeuvideo": [
-     {
-      "titre": "Sony ne presse pas la PS6 : la PS5 se vend encore bien",
-      "resume": "Le PDG de Sony, Hiroki Totoki, a expliqué dans un entretien investisseurs publié le 17 décembre que la PS5 se vend assez bien pour ne pas précipiter sa remplaçante.",
-      "details": "Ces propos éloignent la perspective d'une PS6 en 2027. Le contexte pèse : la hausse du coût des composants, mémoire en tête, fait craindre un prix de lancement très élevé pour la prochaine génération.",
-      "src": "TechPowerUp",
-      "url": "https://techpowerup.com/355916/sony-says-the-ps5-is-still-selling-so-the-ps6-can-wait"
-     },
-     {
-      "titre": "GameMaker licencie et se recentre sur une équipe réduite",
-      "resume": "Opera, maison mère du moteur GameMaker, a annoncé le 17 décembre des licenciements et une restructuration de l'équipe.",
-      "details": "Le nombre de postes supprimés n'a pas été communiqué. Le moteur, très utilisé par les studios indépendants, continue d'être développé ; aucun changement de prix ni de feuille de route n'est annoncé, mais l'éditeur dit devoir revoir son modèle économique.",
-      "src": "PC Gamer",
-      "url": "https://www.pcgamer.com/gaming-industry/gamemaker-announces-layoffs-as-it-says-it-needs-to-change-our-business-model-and-restructure-the-company/"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le train jaune qui ausculte le Shinkansen",
-    "texte": "Pendant des décennies, apercevoir un Shinkansen jaune vif passait au Japon pour un porte-bonheur. Surnommé « Doctor Yellow », ce train d'inspection ne transporte aucun passager : il mesure en roulant à grande vitesse l'état des voies, de la caténaire et de la signalisation de la ligne Tōkaidō-San'yō. Ses horaires n'étant pas publiés, des passionnés se relaient pour signaler ses passages, d'où sa réputation de rareté. La rame T4 de la série 923, en service depuis 2001, a été retirée en janvier 2025, et la dernière rame doit suivre vers 2027. Les mesures seront désormais assurées par des capteurs installés sur des N700S commerciaux, qui inspectent la ligne tout en transportant des voyageurs."
-   },
-   "lecture": {
-    "en": {
-     "titre": "France orders a smarter cruise missile for the Rafale",
-     "texte": "France has signed a contract to develop and build a new version of its SCALP cruise missile. The defence procurement agency, the DGA, awarded the deal to the European missile maker MBDA on 17 December 2026.\nThe SCALP Mk II is designed to fly much further than the current model, although the exact range has not been disclosed. It will carry a single, more powerful warhead and a new sensor. Above all, its navigation system is built to keep working even when enemies jam GPS signals, a threat that has become common since the war in Ukraine.\nThe missile is expected to enter service with Rafale fighter jets of both the Air and Space Force and the Navy by 2029. Unlike earlier versions, this programme does not include the United Kingdom, and the number of missiles ordered remains confidential.",
-     "vocab": [
-      {
-       "cible": "to award a deal",
-       "fr": "attribuer un contrat",
-       "ex": "The defence procurement agency, the DGA, awarded the deal to the European missile maker MBDA on 17 December 2026."
-      },
-      {
-       "cible": "to disclose",
-       "fr": "révéler, divulguer",
-       "ex": "although the exact range has not been disclosed."
-      },
-      {
-       "cible": "warhead",
-       "fr": "ogive, charge militaire",
-       "ex": "It will carry a single, more powerful warhead and a new sensor."
-      },
-      {
-       "cible": "to jam",
-       "fr": "brouiller",
-       "ex": "its navigation system is built to keep working even when enemies jam GPS signals"
-      },
-      {
-       "cible": "to enter service",
-       "fr": "entrer en service",
-       "ex": "The missile is expected to enter service with Rafale fighter jets"
-      },
-      {
-       "cible": "unlike",
-       "fr": "contrairement à",
-       "ex": "Unlike earlier versions, this programme does not include the United Kingdom"
-      },
-      {
-       "cible": "to remain confidential",
-       "fr": "rester confidentiel",
-       "ex": "the number of missiles ordered remains confidential."
-      }
-     ],
-     "questions": [
-      {
-       "q": "Why is the new navigation system important?",
-       "r": "Because it keeps working when enemies jam GPS signals."
-      },
-      {
-       "q": "When should the SCALP Mk II enter service?",
-       "r": "By 2029, on Rafale jets of the Air and Space Force and the Navy."
-      }
-     ],
-     "src": "Opex360",
-     "url": "https://www.opex360.com/2026/12/17/le-ministere-des-armees-a-commande-le-developpement-et-la-production-dune-nouvelle-version-du-missile-de-croisiere-scalp/"
-    }
    }
   }
  ]
