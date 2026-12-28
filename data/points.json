@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-28T03:32:54Z",
+ "updatedAt": "2026-12-28T09:32:36Z",
  "points": [
+  {
+   "id": "2026-12-28-12",
+   "label": "Point de 12h",
+   "date": "2026-12-28",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-28T11:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "L'armée de l'Air remet en jeu sa communication de recrutement",
+      "resume": "L'armée de l'Air et de l'Espace a lancé une consultation pour confier sa communication de recrutement sur la période 2027-2031, avec des candidatures attendues jusqu'au 15 janvier 2027.",
+      "details": "Le futur accord-cadre, passé en procédure négociée, est découpé en six lots : campagnes, production audiovisuelle, plateforme numérique de recrutement, visibilité sur les moteurs de recherche et les IA génératives, expertise des outils et achat média. Son montant maximal est estimé à 5,828 millions d'euros hors taxes. L'enjeu : pourvoir près de 4 000 postes par an dans plus de 50 métiers. Le marché précédent (2024-2027) avait été attribué au groupement Romance–Tribal DDB pour 5,5 millions d'euros.",
+      "src": "Lignes de défense",
+      "url": "https://lignesdedefense.ouest-france.fr/pour-son-recrutement-2027-2031-larmee-de-lair-et-de-lespace-prepare-un-marche-de-communication-pour-renforcer-la-visibilite-de-son-offre/"
+     }
+    ],
+    "france": [
+     {
+      "titre": "« Taxe émeutes » : les assurances plus chères dès le 1er janvier",
+      "resume": "À quatre jours de son entrée en vigueur, le 1er janvier 2027, Public Sénat détaille ce lundi la nouvelle contribution prélevée sur les contrats d'assurance dommages pour couvrir le risque d'émeutes.",
+      "details": "Le dispositif, introduit par un amendement du gouvernement au Sénat le 15 décembre, crée un fonds de mutualisation destiné à garantir que tous les territoires restent assurables. La contribution des assureurs est plafonnée par la loi à 1,5 % des cotisations ; le taux évoqué jusqu'ici est de 0,8 %, pour un rendement d'environ 400 millions d'euros par an. La répercussion sur les primes auto et habitation dépendra des choix tarifaires de chaque assureur : quelques euros par an pour un contrat courant.",
+      "src": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/taxe-emeutes-ce-quil-faut-savoir-sur-la-hausse-des-cotisations-dassurance-en-2027",
+      "une": true
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "La pincée de chaux qui rendait le maïs inoffensif",
+    "texte": "Il y a plus de 3 000 ans, les cuisinières de Mésoamérique ont résolu sans le savoir un problème de biochimie que l'Occident mettrait jusqu'au XXe siècle à comprendre. Les plus anciennes traces de nixtamalisation — la cuisson du maïs dans une eau additionnée de chaux ou de cendres — remontent à environ 1500-1200 av. J.-C., sur la côte pacifique du Guatemala. Le mot vient du nahuatl nextli (cendres) et tamalli (pâte de maïs). Ce bain alcalin libère la niacine (vitamine B3) du grain, que l'organisme ne peut pas assimiler autrement. Exporté sans la recette, le maïs a provoqué des épidémies de pellagre : dans le sud des États-Unis, on estime à 3 millions le nombre de cas et à 100 000 celui des morts entre 1906 et 1940. Le médecin Joseph Goldberger en démontra l'origine alimentaire en 1915, et la niacine ne fut identifiée comme remède qu'en 1937 par Conrad Elvehjem."
+   }
+  },
   {
    "id": "2026-12-28-06",
    "label": "Point de 6h",
@@ -1871,30 +1904,6 @@
    "culture": {
     "sujet": "Le bout d'Amérique coincé derrière la frontière",
     "texte": "Aux États-Unis, des écoliers passent une frontière internationale quatre fois par jour simplement pour aller en classe. Ils vivent à Point Roberts, pointe de terre de l'État de Washington d'environ 13 km² qui n'est reliée au reste du pays que par le Canada. L'anomalie date du traité de l'Oregon de 1846 : Londres et Washington fixent la frontière sur le 49e parallèle sans remarquer que cette ligne coupe en deux la péninsule de Tsawwassen, au sud de Vancouver. Les quelque mille habitants permanents n'ont pas de lycée : au-delà des premières classes, les élèves prennent le bus pour Blaine, à une quarantaine de kilomètres, via deux postes-frontières à l'aller et deux au retour. Pendant la fermeture de la frontière liée au Covid, en 2020-2021, la commune s'est retrouvée presque coupée du monde, ses commerces privés des visiteurs canadiens qui les faisaient vivre."
-   }
-  },
-  {
-   "id": "2026-12-18-12",
-   "label": "Point de 12h",
-   "date": "2026-12-18",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-18T11:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "une": true,
-      "titre": "Manifestations du 19 décembre : Macron réunit un conseil de défense",
-      "resume": "Emmanuel Macron a présidé ce vendredi 18 décembre à 10h un conseil de défense et de sécurité nationale à l'Élysée, à la veille d'une journée de mobilisation jugée « à haut risque ».",
-      "details": "L'exécutif redoute une répétition des débordements du 17 octobre et s'inquiète d'appels à la violence relayés sur les réseaux sociaux. Environ 70 000 policiers et gendarmes seraient mobilisés samedi, avec des rassemblements interdits dans les centres-villes et près des centres commerciaux, dispositif maintenu dimanche. La coordination des gilets jaunes veut en faire un acte contre la vie chère, rejointe possiblement par des organisations de jeunesse, Solidaires et la CGT Paris ; le ministre de l'Intérieur Laurent Nuñez promet des forces de l'ordre « intraitables ».",
-      "src": "CNews",
-      "url": "https://www.cnews.fr/france/2026-12-18/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "L'île baptisée d'après un club de café",
-    "texte": "La terre ferme la plus septentrionale du globe porte le nom d'un club de café de Copenhague. Kaffeklubben Ø, îlot d'environ un kilomètre de long au large du nord du Groenland, se situe vers 83°40′ de latitude nord, à quelque 700 km du pôle Nord. Aperçue par l'explorateur américain Robert Peary en 1900, elle est foulée en 1921 par le géologue danois Lauge Koch, qui la nomme en hommage au cercle du café du Musée minéralogique de Copenhague. Son titre est pourtant contesté : depuis 1978, des expéditions ont repéré plus au nord des bancs de graviers, comme Oodaaq, que la banquise et les tempêtes font apparaître puis disparaître. Faute de stabilité, ces bancs ne sont généralement pas reconnus comme de véritables îles."
    }
   }
  ]
