@@ -1,6 +1,110 @@
 {
- "updatedAt": "2026-12-28T15:32:39Z",
+ "updatedAt": "2026-12-29T03:33:09Z",
  "points": [
+  {
+   "id": "2026-12-29-06",
+   "label": "Point de 6h",
+   "date": "2026-12-29",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-29T05:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "une": true,
+      "titre": "Cuba : Paris appuie une réunion d'urgence du Conseil de sécurité",
+      "resume": "La France soutient la tenue d'une réunion d'urgence du Conseil de sécurité de l'ONU après les frappes américaines sur La Havane, a indiqué lundi 28 décembre une source diplomatique à franceinfo.",
+      "details": "La réunion, demandée par la Russie et la Chine, est annoncée ce mardi 29 décembre à 10 h à New York, soit 16 h à Paris. Le PCF et le PS pressent l'exécutif de condamner explicitement l'opération, au-delà du message d'Emmanuel Macron qui dénonçait lundi une violation du droit international. Selon Opex360, les frappes ont été menées par des F-35, après le déploiement de vingt-deux avions ravitailleurs en Floride. Dans la rue, le journal L'Avant-Garde recense 62 rassemblements annoncés dans 49 départements jusqu'à mercredi.",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Cinéma : la filière du Grand Est alerte sur des aides en chute",
+      "resume": "Sept organisations du cinéma et de l'audiovisuel demandent à la Région Grand Est de revoir son budget 2027, qui réduit de 42,5 % les investissements culturels, rapporte Écran total le 28 décembre.",
+      "details": "Le budget voté le 17 décembre ampute la culture d'environ 10 millions d'euros, à 75-76 millions contre 85 millions auparavant. Cette coupe suit une première baisse de 25 % il y a deux ans. Les signataires du communiqué, parmi lesquels l'APAGE et la Safire, redoutent moins de tournages et d'emplois de techniciens, et parlent d'un risque d'effondrement de la filière régionale.",
+      "src": "Écran total",
+      "url": "https://ecran-total.fr/2026/12/28/region-grand-est-la-filiere-audiovisuelle-et-cinema-salarme-dune-baisse-de-425-des-investissements-culturels-au-budget-2027/"
+     },
+     {
+      "titre": "Strasbourg : appel à manifester pour Cuba devant le consulat américain",
+      "resume": "Un collectif de gauche appelait à se rassembler lundi 28 décembre à 18 h devant le consulat général des États-Unis à Strasbourg, contre les frappes américaines sur La Havane.",
+      "details": "Le rendez-vous était fixé au 15, avenue d'Alsace, sous le slogan « Cuba no está sola ». L'appel, relayé par la CGT du Bas-Rhin et le PCF, se voulait pacifique et ouvert à « toutes les forces progressistes et démocratiques ». Les organisateurs demandent que la France pèse davantage face à Washington.",
+      "src": "StrasInfo",
+      "url": "https://strasinfo.fr/2026/12/28/rassemblement-cuba-strasbourg-consulat-americain/"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Cuba : des rassemblements de Toulouse à Montpellier après les frappes",
+      "resume": "Le PCF appelait lundi 28 décembre à des rassemblements dans plusieurs villes d'Occitanie pour dénoncer la frappe américaine contre Cuba.",
+      "details": "Montpellier, Nîmes, Toulouse et Narbonne figuraient parmi les villes concernées. À Montpellier, le rendez-vous était donné à 18 h 30 devant le buste de José Martí, figure de l'indépendance cubaine. D'autres mobilisations sont annoncées en France jusqu'au mercredi 30 décembre.",
+      "src": "InfOccitanie",
+      "url": "https://infoccitanie.fr/occitanie-montpellier-nimes-toulouse-plusieurs-rassemblements-prevus-apres-la-frappe-americaine-a-cuba/"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Quand le Chili écrivait l'espagnol à sa façon",
+    "texte": "Pendant plus de quatre-vingts ans, les Chiliens ont écrit « jeneral » pour general et « lei » pour ley, en toute légalité. L'idée vient du grammairien vénézuélien Andrés Bello qui, dès 1823 à Londres, proposait avec Juan García del Río de simplifier l'orthographe espagnole pour l'Amérique indépendante : une lettre par son, un son par lettre. En 1843, l'Argentin Domingo Faustino Sarmiento, exilé à Santiago, défend devant l'Université du Chili une réforme encore plus radicale, qui supprimait notamment le h muet. La faculté de philosophie et d'humanités retient en 1844 une version modérée : j à la place du g devant e et i, i à la place du y voyelle. Cette « orthographe de Bello » gagne un temps d'autres pays d'Amérique latine, puis recule face à la norme de l'Académie royale espagnole. Le Chili ne s'y rallie officiellement qu'en 1927, par décret."
+   },
+   "lecture": {
+    "en": {
+     "titre": "France backs an emergency UN meeting on Cuba",
+     "texte": "France supports an emergency meeting of the United Nations Security Council after the American strikes on Havana, a diplomatic source told the French broadcaster franceinfo on Monday. Russia and China requested the meeting, which is scheduled for Tuesday morning in New York.\nThe United States says its aircraft targeted military facilities in the port of the Cuban capital, where attack drones were allegedly being built and tested. The Cuban government denies having any offensive drone or missile programme.\nIn France, President Emmanuel Macron has already described the operation as a breach of international law and called for restraint. However, several left-wing parties are urging him to go further and clearly condemn the strikes. Rallies in support of Cuba have also been announced in dozens of French cities until Wednesday, including Strasbourg, Toulouse and Montpellier.",
+     "vocab": [
+      {
+       "cible": "to back",
+       "fr": "soutenir, appuyer",
+       "ex": "France backs an emergency UN meeting on Cuba"
+      },
+      {
+       "cible": "scheduled for",
+       "fr": "prévu pour",
+       "ex": "Russia and China requested the meeting, which is scheduled for Tuesday morning in New York."
+      },
+      {
+       "cible": "allegedly",
+       "fr": "prétendument, selon les allégations",
+       "ex": "where attack drones were allegedly being built and tested"
+      },
+      {
+       "cible": "to deny",
+       "fr": "nier, démentir",
+       "ex": "The Cuban government denies having any offensive drone or missile programme."
+      },
+      {
+       "cible": "a breach of",
+       "fr": "une violation de",
+       "ex": "President Emmanuel Macron has already described the operation as a breach of international law"
+      },
+      {
+       "cible": "restraint",
+       "fr": "la retenue",
+       "ex": "and called for restraint"
+      },
+      {
+       "cible": "to urge someone to",
+       "fr": "presser, exhorter quelqu'un de",
+       "ex": "several left-wing parties are urging him to go further and clearly condemn the strikes"
+      }
+     ],
+     "questions": [
+      {
+       "q": "Which countries asked for the Security Council meeting?",
+       "r": "Russia and China."
+      },
+      {
+       "q": "What do several French left-wing parties want Macron to do?",
+       "r": "To clearly condemn the American strikes."
+      }
+     ],
+     "src": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html"
+    }
+   }
+  },
   {
    "id": "2026-12-28-18",
    "label": "Point de 18h",
@@ -1786,108 +1890,6 @@
    "culture": {
     "sujet": "Le réacteur nucléaire que personne n'a construit",
     "texte": "Il y a environ deux milliards d'années, au Gabon, des réacteurs nucléaires ont fonctionné tout seuls, sans le moindre ingénieur. L'affaire commence en 1972 à l'usine de Pierrelatte : un analyste du CEA remarque que l'uranium venu de la mine d'Oklo contient 0,717 % d'uranium 235, au lieu des 0,720 % mesurés partout ailleurs sur Terre. Cet infime écart révèle que le minerai a déjà « brûlé » : à une époque où l'uranium 235 était bien plus abondant, l'eau infiltrée dans le gisement a joué le rôle de modérateur et déclenché des réactions en chaîne. Une quinzaine de zones de réaction ont été identifiées, actives par intermittence pendant des centaines de milliers d'années. L'étude des gaz piégés a même montré un cycle d'environ 30 minutes de fonctionnement suivi de deux heures et demie d'arrêt, l'eau s'évaporant puis revenant. Oklo reste le seul exemple connu de réacteur nucléaire naturel, et ses déchets n'ont presque pas migré en deux milliards d'années."
-   }
-  },
-  {
-   "id": "2026-12-19-06",
-   "label": "Point de 6h",
-   "date": "2026-12-19",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-19T05:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Le Danemark remet un milliard d'euros sur le SAMP/T NG franco-italien",
-      "resume": "Le ministère danois de la Défense a annoncé le 18 décembre un investissement supplémentaire d'environ 1 milliard d'euros pour acquérir davantage de systèmes SAMP/T NG, et prévoit de produire des missiles ASTER 30.",
-      "details": "Copenhague avait choisi au printemps ce système de défense aérienne d'Eurosam (MBDA et Thales) plutôt que le Patriot américain, pour des premières livraisons attendues en 2028. Cette nouvelle commande, assortie d'une production locale d'ASTER 30, conforte la filière européenne au moment où les cadences de missiles sont un enjeu majeur. Une bonne nouvelle pour l'industrie française, au lendemain du revers du CAESAr en Finlande.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/"
-     },
-     {
-      "titre": "Six ans après les deux premiers, un troisième VADOR rejoint l'armée de l'Air",
-      "resume": "L'armée de l'Air et de l'Espace a reçu son troisième avion léger de surveillance et de renseignement VADOR, selon Opex360 le 18 décembre.",
-      "details": "Basé sur le bimoteur Beechcraft King Air 350, le VADOR emporte des capteurs d'imagerie et de renseignement électromagnétique, au profit notamment de la Direction du renseignement militaire. Les deux premiers exemplaires avaient été livrés en 2020 ; la livraison du troisième, un temps avancée à 2023, a pris un net retard. Le programme ALSR vise à terme une flotte de huit appareils.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/18/larmee-de-lair-de-lespace-a-enfin-recu-son-troisieme-avion-leger-de-renseignement-vador/"
-     }
-    ],
-    "france": [
-     {
-      "une": true,
-      "titre": "Fin du feuilleton budgétaire : Lecornu survit et fait adopter ses budgets",
-      "resume": "Les budgets 2027 de l'État et de la Sécurité sociale ont été définitivement adoptés vendredi 18 décembre, après le rejet par l'Assemblée des quatre dernières motions de censure.",
-      "details": "Le gouvernement de Sébastien Lecornu avait engagé le 49.3 sur les deux textes ; les motions de la gauche ont échoué faute de soutien du Rassemblement national, très loin du seuil de 288 voix. Le Sénat avait rejeté le budget sans l'examiner deux jours plus tôt, signe des tensions avec la droite sénatoriale. Les textes doivent encore être promulgués, après un éventuel passage devant le Conseil constitutionnel.",
-      "src": "Ouest-France",
-      "url": "https://www.ouest-france.fr/elections/presidentielle/direct-budget-2027-sebastien-lecornu-face-a-quatre-ultimes-motions-de-censure-avant-de-clore-le-feuilleton-budgetaire-4cddbe4a-1755-4e1c-977a-b703602b34c5"
-     },
-     {
-      "titre": "Journée contre la vie chère : 70 000 policiers et gendarmes sur le pont",
-      "resume": "La mobilisation contre la vie chère, portée par des Gilets jaunes, la CGT et des organisations de jeunesse, a lieu ce samedi 19 décembre partout en France.",
-      "details": "Le ministre de l'Intérieur Laurent Nuñez juge la journée « à risque » et redoute une répétition des violences du 17 octobre. À Paris, un parcours est prévu et 104 stations Vélib' sont fermées ; de nombreuses villes interdisent les rassemblements en centre-ville. Les syndicats restent divisés sur l'appel, et le mouvement montre des signes d'essoufflement.",
-      "src": "France 3",
-      "url": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/manifestation-du-19-decembre-a-paris-parcours-stations-de-metro-et-velib-fermees-dispositif-de-securite-a-quoi-s-attendre-ce-samedi-3468620.html"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Fort Conger, la maison trop grande pour l'Arctique",
-    "texte": "En 1900, l'explorateur Robert Peary démonta une maison polaire pour en construire trois plus petites, parce que la grande était impossible à chauffer. Cette maison, Fort Conger, avait été montée en août 1881 sur l'île d'Ellesmere, dans l'Arctique canadien, par l'expédition américaine d'Adolphus Greely, dans le cadre de la première Année polaire internationale (1882-1883), qui réunissait une douzaine de pays. Préfabriquée et apportée par bateau, cette longue bâtisse de bois devait abriter 25 hommes pendant deux hivers d'observations scientifiques. Faute de ravitaillement, l'expédition dut l'abandonner en 1883 : seuls six hommes survécurent au sauvetage de 1884. Peary, de passage pour ses tentatives vers le pôle Nord, réutilisa le bois pour des huttes plus compactes, plus faciles à garder au chaud. Les vestiges de ces huttes, toujours visibles, sont aujourd'hui protégés comme site patrimonial au Canada."
-   },
-   "lecture": {
-    "en": {
-     "titre": "Denmark doubles down on a European air-defence shield",
-     "texte": "Denmark has decided to spend about one billion euros more on SAMP/T NG, a Franco-Italian air-defence system. The Danish defence ministry announced the decision on 18 December. Earlier this year, Copenhagen chose this European system instead of the American Patriot, and the first units are expected to arrive in 2028.\nThe new deal goes further than simply buying more launchers. Denmark also plans to produce ASTER 30 missiles, the interceptors used by the system. This matters because the war in Ukraine has shown that air-defence missiles run out quickly, and European factories are struggling to keep up with demand.\nFor the French defence industry, the news comes at a good moment. Only a day earlier, Finland had turned down the French CAESAr howitzer in favour of an Israeli rival. Analysts say Denmark's choice shows that some European countries are now willing to rely on European suppliers for their security.",
-     "vocab": [
-      {
-       "cible": "doubles down on",
-       "fr": "redouble d'efforts sur, mise encore plus sur",
-       "ex": "Denmark doubles down on a European air-defence shield"
-      },
-      {
-       "cible": "instead of",
-       "fr": "au lieu de",
-       "ex": "Copenhagen chose this European system instead of the American Patriot"
-      },
-      {
-       "cible": "run out",
-       "fr": "s'épuiser, venir à manquer",
-       "ex": "air-defence missiles run out quickly"
-      },
-      {
-       "cible": "struggling to keep up with",
-       "fr": "avoir du mal à suivre",
-       "ex": "European factories are struggling to keep up with demand"
-      },
-      {
-       "cible": "turned down",
-       "fr": "refuser, rejeter",
-       "ex": "Finland had turned down the French CAESAr howitzer"
-      },
-      {
-       "cible": "in favour of",
-       "fr": "au profit de",
-       "ex": "in favour of an Israeli rival"
-      },
-      {
-       "cible": "rely on",
-       "fr": "compter sur, dépendre de",
-       "ex": "willing to rely on European suppliers for their security"
-      }
-     ],
-     "questions": [
-      {
-       "q": "Which system did Denmark reject when it first chose SAMP/T NG?",
-       "r": "The American Patriot system."
-      },
-      {
-       "q": "Why is producing ASTER 30 missiles important?",
-       "r": "Because air-defence missiles run out quickly and factories struggle to meet demand."
-      }
-     ],
-     "src": "Opex360",
-     "url": "https://www.opex360.com/2026/12/18/defense-aerienne-le-danemark-commande-des-systemes-de-samp-t-ng-supplementaires-et-va-produire-des-missiles-aster-30/"
-    }
    }
   }
  ]
