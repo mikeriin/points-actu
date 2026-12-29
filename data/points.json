@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-29T09:32:46Z",
+ "updatedAt": "2026-12-29T15:32:34Z",
  "points": [
+  {
+   "id": "2026-12-29-18",
+   "label": "Point de 18h",
+   "date": "2026-12-29",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2026-12-29T17:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Cuba : l'Élysée tient sa ligne face aux railleries de Trump",
+      "resume": "Ce mardi 29 décembre, l'entourage d'Emmanuel Macron maintient sa condamnation des frappes américaines à Cuba, malgré la charge de Donald Trump sur Truth Social.",
+      "details": "Le président américain a conseillé à son homologue de « se concentrer sur la Révolution française » plutôt que sur Cuba, en le qualifiant de « bientôt ancien président ». L'Élysée juge sa position « très claire » et voit dans cette riposte la « preuve » que la réaction française n'est pas passée inaperçue. Le Conseil de sécurité de l'ONU doit tenir ce mardi une réunion publique sur les frappes du 28 décembre, demandée par Cuba, la Chine et la Russie.",
+      "src": "The National",
+      "url": "https://www.thenationalnews.com/news/uk/2026/12/29/macron-defiant-on-cuba-despite-trumps-fury-over-criticism-of-us-attacks/",
+      "une": true
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Mort de Joy : l'autopsie confirme la piste de l'accident",
+      "resume": "Le parquet de Nancy a annoncé ce mardi 29 décembre que l'autopsie du corps repêché à Bauzemont conclut à une mort d'origine accidentelle.",
+      "details": "Les constatations sont compatibles avec une noyade et le médecin légiste n'a relevé aucune lésion traumatique suspecte, ce qui écarte l'intervention d'un tiers selon le vice-procureur Amaury Lacôte. Des analyses biologiques restent en cours pour établir formellement l'identité. La lycéenne de 15 ans avait quitté le domicile familial dans la nuit du 23 au 24 décembre ; le corps a été retrouvé le 28 dans le canal de la Marne au Rhin. Les raisons de son départ demeurent inconnues.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-l-autopsie-confirme-l-origine-accidentelle-de-la-mort-des-analyses-biologiques-toujours-en-cours_8348651.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Neuf mois à la dérive sur un glaçon",
+    "texte": "Le 21 mai 1937, quatre Soviétiques se font déposer en avion près du pôle Nord pour y installer le premier laboratoire scientifique posé sur la banquise, sans aucun moyen de le diriger. La station « Pôle Nord-1 », commandée par Ivan Papanine, réunit un océanographe (Piotr Chirchov), un géophysicien (Evgueni Fiodorov) et un radio (Ernst Krenkel). Portée par les courants, leur plaque de glace dérive pendant 274 jours sur plus de 2 500 km, jusqu'aux abords du Groenland. En chemin, ils sondent l'océan à environ 4 290 m de profondeur près du pôle et découvrent qu'une couche d'eau tiède venue de l'Atlantique circule sous la glace. Le 19 février 1938, les brise-glaces Taïmyr et Mourman les récupèrent sur un floe qui s'était fissuré et réduit à quelques dizaines de mètres. Le principe des stations dérivantes sera repris par l'URSS puis la Russie pendant des décennies."
+   }
+  },
   {
    "id": "2026-12-29-12",
    "label": "Point de 12h",
@@ -1809,71 +1842,6 @@
      "src": "Zone Militaire",
      "url": "https://opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire"
     }
-   }
-  },
-  {
-   "id": "2026-12-19-18",
-   "label": "Point de 18h",
-   "date": "2026-12-19",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-19T17:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "une": true,
-      "titre": "Acte X contre la vie chère : une mobilisation maigre mais tendue",
-      "resume": "Samedi 19 décembre à 14h, le ministère de l'Intérieur comptait 3 600 manifestants dans toute la France, dont 600 à Paris.",
-      "details": "Un chiffre très en deçà des 738 actions annoncées sur les cartes militantes et des craintes d'un « 17 octobre bis ». Le dispositif reste massif : 70 000 policiers et gendarmes, que Laurent Nuñez veut « intraitables ». À Paris, un rassemblement interdit s'est tenu devant le Sacré-Cœur ; à Grenoble, quatre personnes ont été placées en garde à vue après une tentative de blocage.",
-      "src": "Ouest-France",
-      "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-3-600-manifestants-en-france-a-14-h-selon-le-ministere-de-l-interieur-dont-600-a-paris-90c87ac9-c15e-43d5-9335-ebc98875a123"
-     },
-     {
-      "titre": "Marseille : cortèges sauvages dispersés et premières interpellations",
-      "resume": "En début d'après-midi, deux cortèges non autorisés se sont formés à Marseille malgré l'interdiction préfectorale.",
-      "details": "La préfecture de police a fait état de plusieurs interpellations, sans chiffre précis à ce stade, et de tensions sur le Vieux-Port. Des incidents ont aussi été signalés à Toulouse et Bordeaux, où les forces de l'ordre ont utilisé du gaz lacrymogène.",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/societe/manifestations/le-point-sur-les-rassemblements-a-paris-et-en-regions-pour-la-mobilisation-du-19-decembre_8336592.html"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Molsheim : l'incendie du site Seveso de Safran maîtrisé, confinement levé",
-      "resume": "Le feu qui a touché samedi matin l'usine Safran Landing Systems de Molsheim (Bas-Rhin) a été maîtrisé vers 11h et la population a pu sortir.",
-      "details": "Le site est classé Seveso seuil haut. Selon la préfecture, les analyses d'air ne montrent pas de toxicité particulière dans les fumées. 71 pompiers et 35 engins ont été engagés ; quatre à cinq personnes, dont un pompier, ont été légèrement blessées selon les sources. Routes et trains reprennent, et une enquête doit établir l'origine du sinistre.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/incendie-dans-une-usine-safran-classee-seveso-a-molsheim-la-population-a-proximite-appelee-a-se-confiner-3468932.html"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Montpellier : 21 interpellations malgré l'interdiction de manifester",
-      "resume": "Des centaines de personnes ont défilé samedi à Montpellier en dépit de l'arrêté préfectoral ; la préfecture recensait 21 interpellations et 19 gardes à vue en milieu d'après-midi.",
-      "details": "Une douzaine de personnes avaient déjà été interpellées pour attroupement dès la matinée. Des tirs de gaz lacrymogène ont été observés en centre-ville.",
-      "src": "France 3 Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/manifestation-du-19-decembre-a-montpellier-deja-21-interpellations-et-19-gardes-a-vue-des-centaines-de-manifestants-malgre-l-interdiction-prefectorale-3469082.html"
-     },
-     {
-      "titre": "Toulouse : le centre-ville bravé, la police répond au gaz lacrymogène",
-      "resume": "Une manifestation s'est formée samedi après-midi dans le centre de Toulouse, pourtant interdit aux rassemblements, avec une affluence en hausse vers 15h45.",
-      "details": "Le périmètre interdit court jusqu'au dimanche 20 décembre à 18h et les parades de Noël ont été annulées. Les forces de l'ordre ont fait usage de gaz lacrymogène ; aucun bilan des interpellations n'était encore publié.",
-      "src": "ICI Occitanie",
-      "url": "https://www.ici.fr/infos/economie-social/direct-mobilisation-du-19-decembre-un-samedi-classe-a-haut-risque-suivez-cette-nouvelle-journee-de-manifestations-7120012?at_locale=31"
-     }
-    ],
-    "jeuvideo": [
-     {
-      "titre": "Samsung et NVIDIA amènent le HDR10+ Gaming sur GeForce NOW",
-      "resume": "Samsung et NVIDIA ont annoncé le 19 décembre l'arrivée du format HDR10+ Gaming dans le service de cloud gaming GeForce NOW, prévue au premier semestre 2027.",
-      "details": "Ce standard HDR, jusqu'ici réservé aux PC, ajuste l'image aux capacités de l'écran. En passant par le cloud, il pourra être exploité directement sur les téléviseurs compatibles, sans PC haut de gamme.",
-      "src": "Funky Kit",
-      "url": "https://funkykit.com/news/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "L'oryx sauvé, le sanctuaire rayé",
-    "texte": "Le premier site jamais retiré de la liste du patrimoine mondial de l'UNESCO est un refuge animalier : le sanctuaire de l'oryx arabe, à Oman. L'antilope blanche y avait été réintroduite en 1982, dix ans après l'abattage des derniers individus sauvages, à partir d'animaux élevés en captivité. Inscrit en 1994, le sanctuaire est radié en 2007 après qu'Oman a réduit sa superficie d'environ 90 % pour ouvrir la zone à la prospection d'hydrocarbures. Le braconnage avait déjà fait chuter la population locale d'environ 450 bêtes en 1996 à 65 environ, dont seulement quatre couples reproducteurs. Paradoxe : en 2011, l'oryx arabe devient la première espèce à repasser de « éteinte à l'état sauvage » à « vulnérable » sur la liste rouge de l'UICN, grâce aux réintroductions menées ailleurs dans la péninsule."
    }
   }
  ]
