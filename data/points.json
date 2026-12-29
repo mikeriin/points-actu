@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-29T03:33:09Z",
+ "updatedAt": "2026-12-29T09:32:46Z",
  "points": [
+  {
+   "id": "2026-12-29-12",
+   "label": "Point de 12h",
+   "date": "2026-12-29",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-29T11:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "une": true,
+      "titre": "Cuba : le Quai d'Orsay appelle les Français à limiter leurs déplacements",
+      "resume": "Le ministère des Affaires étrangères recommande ce mardi 29 décembre aux Français présents à Cuba de limiter leurs déplacements, au lendemain des frappes américaines sur La Havane.",
+      "details": "Le Conseil de sécurité de l'ONU doit se réunir en urgence cet après-midi, à 16 h heure de Paris, à la demande de la Russie et de la Chine et avec le soutien de la France. Donald Trump affirme que 32 bombes guidées ont visé des installations militaires et le chantier naval du port, où seraient assemblés des drones d'attaque ; La Havane fait état d'un blessé. Le président cubain assure de son côté que l'île « n'attaquera jamais » les États-Unis, malgré la rupture des relations diplomatiques.",
+      "src": "Ouest-France",
+      "url": "https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-sur-cuba-le-conseil-de-securite-de-l-onu-va-se-reunir-en-urgence-ce-mardi-apres-midi-8ce227cc-19b1-40c8-8b80-849a82ac200e"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "La Grande-Motte : deux gardes à vue après la mort d'une fillette",
+      "resume": "Le propriétaire d'un manège et la personne chargée de sécuriser les attractions ont été placés en garde à vue après la chute mortelle d'une enfant de 7 ans, dimanche 27 décembre à La Grande-Motte (Hérault).",
+      "details": "Le parquet de Montpellier a ouvert une enquête pour homicide involontaire. Selon ses premiers éléments, la nacelle de ce manège de type « chenille », installé pour les animations de Noël, devait être fermée par une chaînette dont la vérification n'aurait pas été faite. Les enquêteurs cherchent à comprendre comment l'attraction a pu démarrer dans ces conditions. Le maire, qui décrit une ville « sous le choc », a transmis les images de vidéosurveillance.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/grande-motte/mort-d-une-fillette-de-7-ans-apres-un-accident-de-manege-deux-personnes-en-garde-a-vue-la-securite-en-question-3472244.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le pont de Hội An gardé par un singe et un chien",
+    "texte": "À Hội An, au Vietnam, un pont couvert d'environ 18 mètres abrite un temple et se termine à un bout par deux statues de singes, à l'autre par deux statues de chiens. Il a été bâti vers 1593 par les marchands japonais du port pour relier leur quartier à celui des négociants chinois, de l'autre côté d'un petit canal. La tradition veut que le chantier ait commencé une année du Singe et se soit achevé une année du Chien, d'où ses gardiens. Le petit temple accolé à son flanc nord, ajouté en 1653, n'est pas dédié au Bouddha mais à une divinité taoïste protectrice contre les inondations. En 1719, le seigneur Nguyễn Phúc Chu le baptisa Lai Viễn Kiều, « le pont des hôtes venus de loin ». Il figure aujourd'hui sur le billet de 20 000 đồng et a rouvert à l'été 2024 après près de vingt mois de restauration."
+   }
+  },
   {
    "id": "2026-12-29-06",
    "label": "Point de 6h",
@@ -1841,55 +1874,6 @@
    "culture": {
     "sujet": "L'oryx sauvé, le sanctuaire rayé",
     "texte": "Le premier site jamais retiré de la liste du patrimoine mondial de l'UNESCO est un refuge animalier : le sanctuaire de l'oryx arabe, à Oman. L'antilope blanche y avait été réintroduite en 1982, dix ans après l'abattage des derniers individus sauvages, à partir d'animaux élevés en captivité. Inscrit en 1994, le sanctuaire est radié en 2007 après qu'Oman a réduit sa superficie d'environ 90 % pour ouvrir la zone à la prospection d'hydrocarbures. Le braconnage avait déjà fait chuter la population locale d'environ 450 bêtes en 1996 à 65 environ, dont seulement quatre couples reproducteurs. Paradoxe : en 2011, l'oryx arabe devient la première espèce à repasser de « éteinte à l'état sauvage » à « vulnérable » sur la liste rouge de l'UICN, grâce aux réintroductions menées ailleurs dans la péninsule."
-   }
-  },
-  {
-   "id": "2026-12-19-12",
-   "label": "Point de 12h",
-   "date": "2026-12-19",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-19T11:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "titre": "« Noël du peuple » : la France sous haute surveillance pour l'acte X",
-      "resume": "Gilets jaunes, organisations lycéennes et étudiantes et une partie des syndicats manifestent ce samedi 19 décembre contre la vie chère, face à 70 000 policiers et gendarmes.",
-      "details": "Les rassemblements sont interdits dans les centres-villes et aux abords des centres commerciaux, à la demande de commerçants qui redoutent un nouveau 17 octobre. Le ministre de l'Intérieur Laurent Nuñez a classé la journée à « haut risque ». Les syndicats restent divisés : la CGT laisse ses unions départementales décider et n'appelle pas à rejoindre le rassemblement parisien. Le mouvement, qui s'essoufflait, joue gros le premier jour des vacances scolaires.",
-      "src": "Ouest-France",
-      "une": true,
-      "url": "https://www.ouest-france.fr/societe/manifestation/direct-manifestations-du-19-decembre-des-appels-a-se-mobiliser-pour-un-noel-du-peuple-les-autorites-craignent-des-debordements-90c87ac9-c15e-43d5-9335-ebc98875a123"
-     },
-     {
-      "titre": "Nantes et La Roche-sur-Yon verrouillent leurs centres jusqu'au soir",
-      "resume": "Les préfectures de Loire-Atlantique et de Vendée interdisent ce samedi les rassemblements non déclarés dans leurs centres-villes.",
-      "details": "À Nantes, l'interdiction court de 6h à 23h59 et s'étend aux zones commerciales de Beaulieu et Atlantis. À La Roche-sur-Yon, le périmètre est fermé de 8h à 18h. Des rassemblements restent annoncés à Saint-Nazaire, Rennes, Angers ou Cholet, souvent en début d'après-midi.",
-      "src": "Ouest-France",
-      "url": "https://ouest-france.fr/societe/manifestation/manifestations-du-19-decembre-sous-lappel-noel-du-peuple-a-quoi-faut-il-sattendre-en-loire-atlantique-2ee9279a-faec-11f1-ac39-07ca3283b1bc"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Une trentaine d'actions de Gilets jaunes prévues en Alsace",
-      "resume": "Le collectif alsacien des Gilets jaunes annonce une trentaine d'actions ce samedi, tandis que la CGT appelle à défiler à Strasbourg et Mulhouse.",
-      "details": "À Strasbourg, la préfecture du Bas-Rhin n'autorise qu'un parcours hors du centre-ville. Ailleurs dans la région, un rassemblement est annoncé à 10h place d'Erlon à Reims et à 14h à Châlons-en-Champagne ; le préfet de Meurthe-et-Moselle a appelé les manifestants à la responsabilité.",
-      "src": "France 3 Alsace",
-      "url": "https://www.titrespresse.com/33434452603/alsace-manifestations-decembre"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Toulouse : blocages annoncés et parades de Noël annulées",
-      "resume": "Malgré l'interdiction de manifester en centre-ville, des appels à bloquer le dépôt pétrolier, le pont de l'Embouchure ou le péage de Montgiscard circulent pour ce samedi.",
-      "details": "Faute de déclaration en préfecture, les rassemblements de l'acte X sont interdits et les effectifs de police renforcés. La mairie a annulé deux de ses quatre parades de Noël. Des actions sont aussi évoquées à Balma-Gramont et autour des places Jeanne-d'Arc et Jean-Jaurès.",
-      "src": "Le Journal Toulousain",
-      "url": "https://www.lejournaltoulousain.fr/occitanie/haute-garonne/toulouse/toulouse-malgre-interdiction-manifester-centre-ville-mobilisation-19-decembre-prepare-407742/"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le réacteur nucléaire que personne n'a construit",
-    "texte": "Il y a environ deux milliards d'années, au Gabon, des réacteurs nucléaires ont fonctionné tout seuls, sans le moindre ingénieur. L'affaire commence en 1972 à l'usine de Pierrelatte : un analyste du CEA remarque que l'uranium venu de la mine d'Oklo contient 0,717 % d'uranium 235, au lieu des 0,720 % mesurés partout ailleurs sur Terre. Cet infime écart révèle que le minerai a déjà « brûlé » : à une époque où l'uranium 235 était bien plus abondant, l'eau infiltrée dans le gisement a joué le rôle de modérateur et déclenché des réactions en chaîne. Une quinzaine de zones de réaction ont été identifiées, actives par intermittence pendant des centaines de milliers d'années. L'étude des gaz piégés a même montré un cycle d'environ 30 minutes de fonctionnement suivi de deux heures et demie d'arrêt, l'eau s'évaporant puis revenant. Oklo reste le seul exemple connu de réacteur nucléaire naturel, et ses déchets n'ont presque pas migré en deux milliards d'années."
    }
   }
  ]
