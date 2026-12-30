@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-30T09:32:26Z",
+ "updatedAt": "2026-12-30T15:32:40Z",
  "points": [
+  {
+   "id": "2026-12-30-18",
+   "label": "Point de 18h",
+   "date": "2026-12-30",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2026-12-30T17:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Assemblée piratée : le parquet de Paris ouvre une enquête",
+      "resume": "La section cybercriminalité du parquet de Paris a ouvert ce mercredi 30 décembre une enquête après la défiguration des sites de l'Assemblée nationale et des élections législatives.",
+      "details": "Les faits sont notamment qualifiés d'association de malfaiteurs ; selon plusieurs médias, les investigations sont confiées à l'Office anti-cybercriminalité. L'ANSSI dit avoir repéré l'attaque mardi peu avant minuit et accompagne l'Assemblée, qui a débranché son site, dans la remise en état. Le pirate, qui signe 0xRuby, revendique le vol de 35 millions de données : aucune fuite n'est confirmée officiellement à ce stade.",
+      "src": "Ouest-France",
+      "url": "https://www.ouest-france.fr/politique/institutions/assemblee-nationale/le-site-internet-de-lassemblee-nationale-debranche-apres-une-cyberattaque-15893060-0456-11f2-a857-f1736a6d7287",
+      "une": true
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Carmaux emprunte pour payer ses agents, le maire écarte la tutelle",
+      "resume": "Le maire de Carmaux (Tarn), François Bouyssié, a assuré mardi 29 décembre que sa commune ne serait pas placée sous tutelle de l'État, après un emprunt de 450 000 euros pour verser les salaires de décembre.",
+      "details": "La ville ne disposait plus que d'environ 20 000 euros de trésorerie pour payer ses 170 agents. Il s'agit d'un prêt relais, à rembourser dans les prochains mois et non sur plusieurs années. Le maire met en cause les lourds investissements de la mandature précédente ; son prédécesseur, Jean-Louis Bousquet, conteste cette version.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/tarn/albi/il-n-y-aura-pas-de-mise-sous-tutelle-de-l-etat-comment-ce-maire-s-explique-apres-avoir-emprunte-450-000-euros-3473144.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "La carte de soie qui plaçait le sud en haut",
+    "texte": "En 1973, des archéologues chinois ont sorti d'une tombe scellée en 168 avant notre ère une carte d'une précision que l'Europe n'atteindra que bien plus tard. Pliée dans un coffret de laque de la tombe n° 3 de Mawangdui, près de Changsha (Hunan), elle est peinte sur un carré de soie d'environ 96 cm de côté. Elle représente le sud du royaume de Changsha, avec plus de trente cours d'eau dont l'épaisseur du trait grossit vers l'aval, des reliefs et quelque 80 localités. Son échelle, à peu près constante, est estimée à 1/180 000, et le tracé de certaines rivières se superpose presque aux cartes modernes. Détail déroutant pour un lecteur d'aujourd'hui : le sud y figure en haut. Deux autres cartes l'accompagnaient, dont un plan militaire indiquant garnisons et postes de guet."
+   }
+  },
   {
    "id": "2026-12-30-12",
    "label": "Point de 12h",
@@ -1813,53 +1846,6 @@
      "src": "Opex360",
      "url": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralise-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/"
     }
-   }
-  },
-  {
-   "id": "2026-12-20-18",
-   "label": "Point de 18h",
-   "date": "2026-12-20",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-20T17:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "titre": "Présidentielle 2027 : Macron fixera les dates « dans les jours qui viennent »",
-      "resume": "Invité de France Inter ce dimanche 20 décembre, le ministre de l'Intérieur Laurent Nuñez a indiqué que le chef de l'État trancherait très prochainement sur le calendrier du scrutin.",
-      "details": "Le scrutin est pour l'instant envisagé les 18 avril et 2 mai, mais plusieurs candidats réclament de l'avancer aux 11 et 25 avril. Nuñez avait reçu les partis mardi à la demande de l'Élysée. Le décret de convocation des électeurs doit être publié au moins dix semaines avant le premier tour.",
-      "src": "Sud Radio",
-      "url": "https://www.sudradio.fr/societe/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-nunez",
-      "une": true
-     },
-     {
-      "titre": "Paris : la CRS 8 déployée aux Halles contre les appels au pillage",
-      "resume": "La préfecture de police a engagé dimanche 20 décembre, à partir de 14h, son unité spécialisée dans les violences urbaines dans le 1er arrondissement.",
-      "details": "La préfecture invoque de « nombreux appels aux pillages et à la violence » relayés sur les réseaux sociaux pour le week-end des 19 et 20 décembre. La veille au soir, le quartier des Halles avait connu des heurts sporadiques entre des groupes de jeunes très mobiles et les forces de l'ordre, en marge de l'acte X contre la vie chère. Objectif affiché : protéger les commerces à quelques jours de Noël.",
-      "src": "20 Minutes / BFMTV",
-      "url": "https://fr.headtopics.com/news/violences-urbaines-la-crs-8-mobilisee-dans-le-secteur-des-90902554"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Hérault : deux accidents près de Villeneuve-lès-Maguelone, six blessés",
-      "resume": "Ce dimanche 20 décembre, deux accidents survenus presque simultanément à quelques kilomètres l'un de l'autre ont fait six victimes, dont une en urgence absolue.",
-      "details": "Les sapeurs-pompiers de l'Hérault ont été mobilisés sur les deux sites, au sud de Montpellier, et la circulation a été interrompue le temps des secours. Les circonstances des deux collisions n'ont pas été précisées.",
-      "src": "Midi Libre",
-      "url": "https://www.titrespresse.com/33559322603/montpellier-dimanche-accidents"
-     },
-     {
-      "titre": "Gard : une dizaine de voitures incendiées en une semaine à Pont-Saint-Esprit",
-      "resume": "De nouveaux véhicules ont été retrouvés calcinés dimanche 20 décembre, portant à une dizaine le nombre de voitures brûlées en sept jours ; une enquête est ouverte.",
-      "details": "Les gendarmes de Bagnols-sur-Cèze et la police municipale sont mobilisés pour identifier le ou les auteurs. Les images de vidéosurveillance de la commune sont exploitées.",
-      "src": "ICI Gard Lozère",
-      "url": "https://www.ici.fr/occitanie/gard-30/pont-saint-esprit/une-dizaine-de-voitures-incendiees-en-une-semaine-a-pont-saint-esprit-une-enquete-est-ouverte-pour-retrouver-l-auteur-8465969"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Ferdinandea, l'île qui a vécu cinq mois",
-    "texte": "En juillet 1831, une île a surgi de la Méditerranée entre la Sicile et Pantelleria, et trois pays se sont disputé ce caillou fumant. Née d'une éruption volcanique sous-marine, elle atteint en quelques semaines environ 65 mètres de haut et près de 4 kilomètres de circonférence. Le 2 août 1831, le capitaine britannique Humphrey Senhouse y plante l'Union Jack et la baptise Graham ; le roi Ferdinand II des Deux-Siciles la revendique sous le nom de Ferdinandea, tandis que le géologue français Constant Prévost, venu l'étudier, la nomme Julia. Faite de cendres et de scories peu compactes, l'île est rongée par les vagues et disparaît dès décembre 1831. Son sommet repose aujourd'hui à quelques mètres sous la surface, et le banc volcanique reste surveillé : il pourrait un jour réapparaître."
    }
   }
  ]
