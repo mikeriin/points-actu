@@ -1,6 +1,46 @@
 {
- "updatedAt": "2026-12-30T03:33:30Z",
+ "updatedAt": "2026-12-30T09:32:26Z",
  "points": [
+  {
+   "id": "2026-12-30-12",
+   "label": "Point de 12h",
+   "date": "2026-12-30",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-30T11:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Scorpion : près de 1 000 Griffon livrés, Serval et MEPAC à la traîne",
+      "resume": "Dans son éditorial du 30 décembre, le site spécialisé Milinfo dresse le bilan de fin d'année de la modernisation de l'armée de Terre.",
+      "details": "Fin 2026, 997 Griffon (52 % de la cible) et 158 Jaguar sur 300 équipent les régiments, selon ce décompte. Le reste suit moins vite : 465 Serval livrés sur 2 000 attendus et seulement 8 mortiers embarqués MEPAC sur 54. Le parc d'hélicoptères compte 261 appareils pour un format de référence de 300. Il s'agit du bilan d'un site spécialisé, pas d'un chiffrage officiel du ministère.",
+      "src": "Milinfo",
+      "url": "https://www.milinfo.org/2026/12/edito-du-30-decembre-2026-l-armee-de-terre-poursuit-sa-mue.html"
+     }
+    ],
+    "france": [
+     {
+      "titre": "Le site de l'Assemblée nationale défiguré par un pirate dans la nuit",
+      "resume": "Le site de l'Assemblée nationale a été piraté dans la nuit du mardi 29 au mercredi 30 décembre et reste en maintenance ce matin.",
+      "details": "Les pages ont été remplacées par un écran noir signé « Defaced by 0xRuby » ; le site elections-legislatives.fr, qui lui est lié, a subi le même sort. Depuis 8 h environ, le portail affiche un message de maintenance. Aucun vol de données de députés, de collaborateurs ou d'agents n'est confirmé à ce stade. Selon des sites spécialisés dans les fuites, le même pseudonyme revendique une récente attaque contre les données du cadastre.",
+      "src": "LCP",
+      "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
+      "une": true
+     },
+     {
+      "titre": "Budget 2027 : le Conseil constitutionnel tranche ce mercredi onze recours",
+      "resume": "Le Conseil constitutionnel doit rendre ce mercredi 30 décembre ses décisions sur le budget de l'État et celui de la Sécurité sociale pour 2027.",
+      "details": "Onze recours ont été déposés, un record : ils viennent de la gauche, de la droite, de l'extrême droite, de la majorité et du gouvernement lui-même. Le Premier ministre Sébastien Lecornu a saisi les Sages pour sécuriser juridiquement les textes. Une censure partielle obligerait à corriger la copie avant la promulgation, attendue d'ici au 31 décembre.",
+      "src": "Ouest-France",
+      "url": "https://ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-conseil-constitutionnel-se-prononce-ce-mercredi-apres-onze-recours-9cdfaf6e-0427-11f2-9efb-48a3d252f214"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Les Babyloniens traçaient Jupiter avec des trapèzes",
+    "texte": "Quatorze siècles avant l'Europe, des astronomes de Babylone calculaient le déplacement de Jupiter en mesurant l'aire d'un trapèze. La découverte a été publiée le 29 janvier 2016 dans la revue Science par l'historien Mathieu Ossendrijver, de l'université Humboldt de Berlin, à partir de cinq tablettes cunéiformes du British Museum datées d'entre 350 et 50 avant notre ère. Les scribes y décrivent la vitesse de la planète, qui passe de 12 à 9,5 minutes d'arc par jour en 60 jours. L'aire de la figure obtenue, 10° 45', donne la distance parcourue dans le ciel. Ce raisonnement, qui revient à lire une distance sous une courbe vitesse-temps, n'était attribué jusque-là qu'aux savants d'Oxford et de Paris du XIVe siècle."
+   }
+  },
   {
    "id": "2026-12-30-06",
    "label": "Point de 6h",
@@ -1820,19 +1860,6 @@
    "culture": {
     "sujet": "Ferdinandea, l'île qui a vécu cinq mois",
     "texte": "En juillet 1831, une île a surgi de la Méditerranée entre la Sicile et Pantelleria, et trois pays se sont disputé ce caillou fumant. Née d'une éruption volcanique sous-marine, elle atteint en quelques semaines environ 65 mètres de haut et près de 4 kilomètres de circonférence. Le 2 août 1831, le capitaine britannique Humphrey Senhouse y plante l'Union Jack et la baptise Graham ; le roi Ferdinand II des Deux-Siciles la revendique sous le nom de Ferdinandea, tandis que le géologue français Constant Prévost, venu l'étudier, la nomme Julia. Faite de cendres et de scories peu compactes, l'île est rongée par les vagues et disparaît dès décembre 1831. Son sommet repose aujourd'hui à quelques mètres sous la surface, et le banc volcanique reste surveillé : il pourrait un jour réapparaître."
-   }
-  },
-  {
-   "id": "2026-12-20-12",
-   "label": "Point de 12h",
-   "date": "2026-12-20",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-20T11:00:00Z",
-   "sections": {},
-   "culture": {
-    "sujet": "L'Aérotrain, le bolide oublié de la Beauce",
-    "texte": "Le 5 mars 1974, un véhicule français a filé à 430,4 km/h sur coussin d'air au nord d'Orléans, un record jamais battu pour ce type d'engin. Il s'agissait de l'Aérotrain I80 HV, conçu par l'ingénieur Jean Bertin, qui glissait sans roues au-dessus d'un rail de béton en T inversé, poussé par un turboréacteur. Sa voie d'essai d'environ 18 km, perchée sur un viaduc entre Saran et Ruan, avait été construite à la fin des années 1960. En juillet 1974, l'État a abandonné le projet au profit d'un train à grande vitesse sur rail classique, qui deviendra le TGV. Le viaduc de béton est resté en place et se voit encore aujourd'hui au milieu des champs du Loiret."
    }
   }
  ]
