@@ -1,6 +1,119 @@
 {
- "updatedAt": "2026-12-29T15:32:34Z",
+ "updatedAt": "2026-12-30T03:33:30Z",
  "points": [
+  {
+   "id": "2026-12-30-06",
+   "label": "Point de 6h",
+   "date": "2026-12-30",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-30T05:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Approvisionnements des armées : le décret d'application entre en vigueur",
+      "resume": "Le décret n° 2026-1258 sur la sécurité des approvisionnements des forces armées et des opérateurs d'importance vitale, paru au Journal officiel du 29 décembre, s'applique ce mercredi 30 décembre.",
+      "details": "Daté du 26 décembre, le texte met en musique le I de l'article 11 de la loi du 16 août 2026 actualisant la programmation militaire, qui entre en vigueur le même jour. Ses deux premiers articles visent d'un côté les opérateurs d'importance vitale, de l'autre les forces armées, les formations rattachées et l'économat des armées. La loi prévoit notamment la constitution de stocks stratégiques et la priorisation de commandes au profit des armées.",
+      "src": "Armees.com",
+      "url": "https://armees.com/defense-decret-2026-1258-cadre-approvisionnements/"
+     }
+    ],
+    "france": [
+     {
+      "titre": "Cuba : le Conseil de sécurité se sépare sans résolution",
+      "resume": "Réuni en urgence mardi 29 décembre à New York, au lendemain des frappes américaines sur le port de La Havane, le Conseil de sécurité de l'ONU s'est quitté sans adopter de texte.",
+      "details": "L'ambassadeur français Jérôme Bonnafont y a repris la ligne d'Emmanuel Macron : pour Paris, Washington a violé le droit international, et les cinq membres permanents ont une responsabilité particulière dans le respect de la Charte. Ni la France ni le Royaume-Uni n'ont soutenu les frappes, laissant les États-Unis isolés parmi les permanents, selon Entrevue. Le secrétaire général António Guterres a lui aussi condamné l'opération. À Paris, les présidents des groupes LFI, écologiste et GDR demandent au gouvernement de s'expliquer « sans délai » devant le Parlement, en pause jusqu'à début janvier.",
+      "src": "Entrevue",
+      "url": "https://entrevue.fr/monde/cuba-washington-isole-a-lonu-paris-et-londres-refusent-de-soutenir/",
+      "une": true
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Un retraité mulhousien détenu en Biélorussie depuis neuf mois",
+      "resume": "Boris Chomenko, 65 ans, est incarcéré pour soupçons d'espionnage depuis son arrestation le 6 avril 2026 à Mazyr, rapporte France 3 Grand Est le 29 décembre, alors que ses proches médiatisent l'affaire.",
+      "details": "Passionné de chemins de fer, il photographiait un tramway lors d'un voyage avec son épouse quand il a été interpellé. Il est détenu au centre de détention provisoire de Homiel, selon l'ONG Viasna. L'ambassade de France a pu lui rendre deux visites consulaires, la dernière le 10 décembre. Sa famille, inquiète de son hypertension, a monté un comité de soutien et espère l'application d'un avis d'expulsion.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/mulhouse/soupconne-d-espionnage-un-mulhousien-est-emprisonne-en-bielorussie-depuis-avril-2026-3472757.html"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Montpellier : des cadeaux vides pour la préfète, les commerçants à bout",
+      "resume": "Une trentaine de commerçants du centre-ville de Montpellier ont remis mardi 29 décembre des paquets cadeaux vides à la préfète de l'Hérault, Chantal Mauchet, pour alerter sur leurs caisses.",
+      "details": "ICI évoque 72 paquets, un par jour écoulé depuis le 17 octobre, début des manifestations du samedi auxquelles ils attribuent leurs pertes ; France 3 en compte plus de 100. Ils font état d'un chiffre d'affaires en recul de 30 à 50 % en décembre et réclament une aide financière de l'État. Ils redoutent que les mobilisations durent jusqu'à la présidentielle.",
+      "src": "ICI Hérault",
+      "url": "https://www.ici.fr/occitanie/herault-34/montpellier/des-commercants-de-montpellier-deposent-des-paquets-cadeaux-devant-la-prefecture-pour-alerter-sur-leurs-difficultes-2723748"
+     },
+     {
+      "titre": "Nappes phréatiques : l'ouest de l'Occitanie attend toujours la pluie",
+      "resume": "La recharge des nappes souterraines peine à démarrer dans l'ouest de la région après la sécheresse historique de l'été 2026 et un automne peu arrosé, alerte France 3 Occitanie le 29 décembre.",
+      "details": "Le contraste est net avec l'est : les nappes du Languedoc sont plutôt bien remplies. Pour l'hydrologue Yves Tramblay (IRD), les pluies hivernales seront déterminantes à l'ouest. Au niveau national, le BRGM relevait au 15 décembre 62 % de niveaux en hausse, mais des nappes très basses sur l'Adour et le gave de Pau.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/secheresse-historique-et-baisse-des-precipitations-a-l-automne-la-recharge-des-nappes-d-eau-souterraines-peine-a-s-amorcer-a-l-ouest-de-l-occitanie-3472634.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le chef-d'œuvre retrouvé en achetant un ruban",
+    "texte": "C'est en entrant dans une mercerie de Fort-de-France pour acheter un ruban à sa fille, en avril 1941, qu'André Breton a découvert Aimé Césaire. Le surréaliste, qui fuyait la France de Vichy à bord du Capitaine Paul-Lemerle, parti de Marseille le 24 mars, y feuillette par hasard le premier numéro de Tropiques, revue que Césaire vient de lancer ; la boutique est tenue par la sœur du philosophe René Ménil, cofondateur du titre. Breton rencontre le poète dès le lendemain et lit son Cahier d'un retour au pays natal, paru en août 1939 dans le n° 20 de la revue parisienne Volontés dans une indifférence quasi totale. Il en tire en 1943 un texte resté célèbre, « Un grand poète noir », qui servira de préface. Le Cahier ne paraît en volume en France qu'en 1947, chez Bordas, huit ans après sa première publication."
+   },
+   "lecture": {
+    "en": {
+     "titre": "UN Security Council ends Cuba meeting without a resolution",
+     "texte": "The United Nations Security Council held an emergency meeting in New York on Tuesday, one day after American strikes on the port of Havana. The session ended without a resolution, which surprised nobody: the United States is a permanent member and can block any text it dislikes.\nFrance's ambassador, Jérôme Bonnafont, repeated the position that President Emmanuel Macron had taken the day before. According to Paris, Washington breached international law by striking Cuba. He also stressed that the five permanent members have a special responsibility to uphold the UN Charter. Neither France nor the United Kingdom backed the strikes, so the United States found itself isolated. Secretary-General António Guterres condemned the operation as well.\nWashington claims it acted against a military threat, which Havana firmly denies. In France, left-wing members of parliament are urging the government to explain its policy to lawmakers without delay, although parliament is on its winter break until early January.",
+     "vocab": [
+      {
+       "cible": "to hold a meeting",
+       "fr": "tenir une réunion",
+       "ex": "The United Nations Security Council held an emergency meeting in New York on Tuesday."
+      },
+      {
+       "cible": "to breach",
+       "fr": "violer, enfreindre",
+       "ex": "According to Paris, Washington breached international law by striking Cuba."
+      },
+      {
+       "cible": "to stress",
+       "fr": "souligner, insister sur",
+       "ex": "He also stressed that the five permanent members have a special responsibility to uphold the UN Charter."
+      },
+      {
+       "cible": "to uphold",
+       "fr": "faire respecter, défendre",
+       "ex": "The five permanent members have a special responsibility to uphold the UN Charter."
+      },
+      {
+       "cible": "to back",
+       "fr": "soutenir",
+       "ex": "Neither France nor the United Kingdom backed the strikes."
+      },
+      {
+       "cible": "to deny",
+       "fr": "nier, démentir",
+       "ex": "Washington claims it acted against a military threat, which Havana firmly denies."
+      },
+      {
+       "cible": "to urge",
+       "fr": "exhorter, presser",
+       "ex": "Left-wing members of parliament are urging the government to explain its policy to lawmakers without delay."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Why was nobody surprised that the meeting ended without a resolution?",
+       "r": "Because the United States is a permanent member and can block any text."
+      },
+      {
+       "q": "What do left-wing members of the French parliament want?",
+       "r": "They want the government to explain its policy to parliament without delay."
+      }
+     ],
+     "src": "Entrevue",
+     "url": "https://entrevue.fr/monde/cuba-washington-isole-a-lonu-paris-et-londres-refusent-de-soutenir/"
+    }
+   }
+  },
   {
    "id": "2026-12-29-18",
    "label": "Point de 18h",
@@ -1720,128 +1833,6 @@
    "culture": {
     "sujet": "L'Aérotrain, le bolide oublié de la Beauce",
     "texte": "Le 5 mars 1974, un véhicule français a filé à 430,4 km/h sur coussin d'air au nord d'Orléans, un record jamais battu pour ce type d'engin. Il s'agissait de l'Aérotrain I80 HV, conçu par l'ingénieur Jean Bertin, qui glissait sans roues au-dessus d'un rail de béton en T inversé, poussé par un turboréacteur. Sa voie d'essai d'environ 18 km, perchée sur un viaduc entre Saran et Ruan, avait été construite à la fin des années 1960. En juillet 1974, l'État a abandonné le projet au profit d'un train à grande vitesse sur rail classique, qui deviendra le TGV. Le viaduc de béton est resté en place et se voit encore aujourd'hui au milieu des champs du Loiret."
-   }
-  },
-  {
-   "id": "2026-12-20-06",
-   "label": "Point de 6h",
-   "date": "2026-12-20",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-20T05:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Blindé VBAE : un rapport parlementaire dénonce un programme à la dérive",
-      "resume": "Un rapport parlementaire relayé le 19 décembre par Zone Militaire juge que le programme de véhicule blindé d'aide à l'engagement (VBAE) a dérapé.",
-      "details": "Censé remplacer le VBL de l'armée de Terre, le VBAE n'a pas dépassé le stade du démonstrateur technologique. Les premiers exemplaires ne sont pas attendus avant 2030 au plus tôt. Le programme est mené avec la Belgique, qui a signé en mai 2026 avec la France un document fixant les caractéristiques du futur véhicule ; ses cibles avaient déjà été réduites lors de l'actualisation de la LPM.",
-      "src": "Zone Militaire",
-      "url": "https://opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire"
-     }
-    ],
-    "france": [
-     {
-      "une": true,
-      "titre": "Acte X : 73 000 manifestants et 662 interpellations au bilan final",
-      "resume": "Samedi soir, le ministre de l'Intérieur Laurent Nuñez a fait état de 662 interpellations en marge de la mobilisation contre la vie chère, qui a réuni 73 000 personnes selon le ministère.",
-      "details": "Le bilan a presque doublé depuis le point de 17h, qui recensait 370 interpellations, dont 44 à Paris. La capitale a compté 5 500 manifestants. « Ça a été extrêmement compliqué » pour les forces de l'ordre, a reconnu le ministre, tout en jugeant que le dispositif de 70 000 policiers et gendarmes « a parfaitement fonctionné », loin des 1 200 interpellations du 17 octobre.",
-      "src": "France 24",
-      "url": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Nancy : la mobilisation finit en heurts près de la gare",
-      "resume": "Samedi en fin de journée, quelques centaines de manifestants ont affronté les forces de l'ordre dans le quartier de la gare de Nancy.",
-      "details": "La préfecture a compté environ 1 600 manifestants au départ, contre au moins 3 000 selon France 3. Un manifestant et deux policiers ont été blessés ; 503 véhicules et 569 personnes avaient été contrôlés avant le défilé, dévié hors du centre-ville. À Metz, environ 350 personnes ont manifesté dans le calme, avec trois interpellations.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/mobilisation-du-19-decembre-suivez-le-rassemblement-a-nancy-le-parcours-devie-hors-du-centre-ville-3468995.html"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Toulouse : 4 000 manifestants bravent l'interdiction, commerces dégradés",
-      "resume": "Environ 4 000 personnes ont défilé samedi à Toulouse malgré l'interdiction de manifester en centre-ville, selon la préfecture.",
-      "details": "Les affrontements ont commencé vers 15h à Compans-Caffarelli, avec gaz lacrymogène et canons à eau. Plusieurs feux ont été allumés, dont un important incendie près de la station de métro Canal du Midi vers 16h50 ; une agence bancaire boulevard Lascrosses et plusieurs commerces ont été dégradés.",
-      "src": "France 3 Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/en-images-manifestations-du-19-decembre-a-toulouse-malgre-l-interdiction-la-mobilisation-prend-de-l-ampleur-3469094.html"
-     }
-    ],
-    "jeuvideo": [
-     {
-      "titre": "Le studio français La Poule Noire licencie trois salariés",
-      "resume": "La Poule Noire, en redressement judiciaire depuis le 30 juillet, a annoncé le 19 décembre trois licenciements économiques effectifs au 29 décembre.",
-      "details": "Le studio indépendant assure poursuivre le développement de son prochain jeu, Matelotes. L'annonce illustre la crise du secteur en France, où 48 % des studios se déclarent déficitaires, contre 35 % un an plus tôt ; le SNJV et le SELL réclament une hausse du crédit d'impôt jeu vidéo.",
-      "src": "Achievement Industry",
-      "url": "https://achievementindustry.com/fr/articles/category/actualite/nouvelles-de-l-industrie/la-poule-noire-annonce-trois-licenciements-economiques"
-     },
-     {
-      "titre": "Poncle, créateur de Vampire Survivors, lance Vampire Party sur Steam",
-      "resume": "Le studio Poncle a sorti le 19 décembre Vampire Party, un jeu de soirée compétitif en local jusqu'à quatre joueurs.",
-      "details": "Il s'agit du premier nouveau jeu du studio britannique depuis le succès planétaire de Vampire Survivors. Le titre est jouable gratuitement ce week-end sur Steam.",
-      "src": "Gaming Route",
-      "url": "https://gamingroute.com/gaming-news-today-december-19-2026/"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "L'Arctique et ses jeux de douleur",
-    "texte": "Dans l'Arctique, on organise des compétitions où l'on se tire les oreilles avec une ficelle jusqu'à ce que l'un des deux abandonne. Ce « ear pull » figure au programme des World Eskimo-Indian Olympics, créées en 1961 à Fairbanks, en Alaska, pour préserver les jeux traditionnels des peuples inuit et amérindiens. Ces épreuves visaient à préparer à la survie : endurer la douleur, comme le froid qui mord, était une compétence vitale. La plus spectaculaire, le « one-foot high kick », consiste à sauter pour frapper du pied une balle suspendue, souvent en peau de phoque, puis à retomber sur ce même pied. On raconte qu'elle servait jadis à signaler de loin, à travers la toundra, une chasse réussie. Depuis 1970 et une première édition à Yellowknife, les Jeux d'hiver de l'Arctique réunissent aussi ces disciplines aux côtés des sports olympiques classiques."
-   },
-   "lecture": {
-    "en": {
-     "titre": "France's new armoured vehicle is stuck in the lab",
-     "texte": "A French parliamentary report published this week has sharply criticised the VBAE programme, a light armoured vehicle meant to replace the army's ageing VBL. According to the report, the project is \"drifting\": it has never gone beyond the stage of a technology demonstrator.\nThe consequences are concrete. French soldiers will have to wait until at least 2030 before the first vehicles reach their units. In the meantime, the army must keep using vehicles that are more than thirty years old, at a time when drones and modern weapons make protection more important than ever.\nThe programme is a joint effort with Belgium. In May 2026, the two countries signed a document setting out the key requirements of the future vehicle. However, the number of vehicles France intends to buy had already been reduced when the military budget law was updated, which raises doubts about the programme's priority.",
-     "vocab": [
-      {
-       "cible": "sharply criticised",
-       "fr": "vivement critiqué",
-       "ex": "A French parliamentary report published this week has sharply criticised the VBAE programme"
-      },
-      {
-       "cible": "ageing",
-       "fr": "vieillissant",
-       "ex": "meant to replace the army's ageing VBL"
-      },
-      {
-       "cible": "to go beyond",
-       "fr": "dépasser",
-       "ex": "it has never gone beyond the stage of a technology demonstrator"
-      },
-      {
-       "cible": "in the meantime",
-       "fr": "en attendant, entre-temps",
-       "ex": "In the meantime, the army must keep using vehicles that are more than thirty years old"
-      },
-      {
-       "cible": "joint effort",
-       "fr": "effort commun, coopération",
-       "ex": "The programme is a joint effort with Belgium."
-      },
-      {
-       "cible": "to set out",
-       "fr": "exposer, définir",
-       "ex": "a document setting out the key requirements of the future vehicle"
-      },
-      {
-       "cible": "to raise doubts",
-       "fr": "susciter des doutes",
-       "ex": "which raises doubts about the programme's priority"
-      }
-     ],
-     "questions": [
-      {
-       "q": "Which vehicle is the VBAE supposed to replace?",
-       "r": "The VBL, the army's old light armoured vehicle."
-      },
-      {
-       "q": "When will the first VBAE vehicles arrive, according to the report?",
-       "r": "Not before 2030."
-      }
-     ],
-     "src": "Zone Militaire",
-     "url": "https://opex360.com/2026/12/19/le-programme-de-vehicule-blinde-daide-a-lengagement-est-a-la-derive-deplore-un-rapport-parlementaire"
-    }
    }
   }
  ]
