@@ -1,6 +1,53 @@
 {
- "updatedAt": "2026-12-31T03:33:10Z",
+ "updatedAt": "2026-12-31T09:32:27Z",
  "points": [
+  {
+   "id": "2026-12-31-12",
+   "label": "Point de 12h",
+   "date": "2026-12-31",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2026-12-31T11:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Saint-Sylvestre : 93 000 policiers et gendarmes déployés ce soir",
+      "resume": "Le ministre de l'Intérieur Laurent Nuñez a annoncé jeudi matin sur BFMTV la mobilisation de 93 000 policiers et gendarmes pour la nuit du réveillon.",
+      "details": "C'est 3 000 de plus que l'an dernier, et le nombre d'unités de forces mobiles engagées passe de 65 à 82. À Paris, un périmètre de protection avec fouilles aux accès est installé autour des Champs-Élysées. Environ 9 000 mortiers d'artifice ont été saisis lors des contrôles préventifs, alors que des appels au désordre circulent sur les réseaux sociaux, notamment pour Marseille et Lyon.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/monde/nouvel-an-2026/nouvel-an-2026-93-000-policiers-et-gendarmes-mobilises-en-france-annonce-laurent-nunez-un-peu-plus-qu-en-2025_8351006.html",
+      "une": true
+     },
+     {
+      "titre": "Tempête Éric : six départements en vigilance orange vendredi",
+      "resume": "Météo-France a annoncé jeudi le passage en vigilance orange de six départements pour le 1er janvier, pour vent ou pluie-inondation.",
+      "details": "L'orange « vent » s'appliquera dès 6 h au Finistère, aux Côtes-d'Armor et à la Manche. L'orange « pluie-inondation » visera à partir de midi la Gironde, la Dordogne et la Corrèze. Des rafales jusqu'à 120 km/h sont attendues sur le littoral de Nouvelle-Aquitaine, avec de forts cumuls de pluie.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-le-vent-ou-la-pluie-inondation_8350940.html"
+     },
+     {
+      "titre": "Macron prononce ce soir ses derniers vœux de président",
+      "resume": "Emmanuel Macron s'adresse aux Français jeudi à 20 h pour sa dixième et dernière allocution du Nouvel An.",
+      "details": "Le chef de l'État ne peut pas se représenter à la présidentielle d'avril 2027 après deux mandats consécutifs. Selon son entourage, le discours mêlera bilan et « grands défis » des années à venir, sans préciser le rôle qu'il entend y jouer ensuite.",
+      "src": "France 24",
+      "url": "https://www.france24.com/fr/france/20261231-pour-ses-derniers-v%C5%93ux-du-nouvel-an-macron-attendu-sur-les-grands-d%C3%A9fis-%C3%A0-venir"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Toulouse : soixante heures sans manifestation non déclarée dès 14 h",
+      "resume": "L'arrêté du préfet de Haute-Garonne interdisant les rassemblements revendicatifs non déclarés dans le centre de Toulouse entre en vigueur ce jeudi à 14 h.",
+      "details": "Annoncée mercredi par la préfecture, l'interdiction court jusqu'au 3 janvier à 2 h, soit soixante heures, bien plus que celle du réveillon de Noël. Les organisateurs encourent six mois de prison et 7 500 euros d'amende, les participants une contravention de quatrième classe.",
+      "src": "Plurielle.info",
+      "url": "https://plurielle.info/toulouse-manifestations-non-declarees-interdites-nouvel-an/"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "En 1641, les puritains protègent les bêtes par la loi",
+    "texte": "En décembre 1641, la colonie de la baie du Massachusetts interdit par écrit la cruauté envers les animaux, 181 ans avant la première loi britannique sur le sujet. Le texte s'appelle le Body of Liberties : un recueil de 98 « libertés » rédigé par le pasteur et ancien juriste Nathaniel Ward, et adopté par la Cour générale de la colonie. L'article 92 défend à quiconque d'exercer « tyrannie ou cruauté » envers les créatures habituellement gardées pour l'usage de l'homme. L'article 93 va plus loin : qui mène du bétail sur une longue distance peut le faire reposer et paître sur tout terrain ouvert non cultivé. Le même code interdit au mari de frapper sa femme, sauf légitime défense. Au Royaume-Uni, il faudra attendre le Martin's Act de 1822 pour protéger bœufs et chevaux."
+   }
+  },
   {
    "id": "2026-12-31-06",
    "label": "Point de 6h",
@@ -1829,39 +1876,6 @@
    "culture": {
     "sujet": "Le journal amérindien écrit en sténo française",
     "texte": "De 1891 à 1923, des Amérindiens de Colombie-Britannique ont lu un journal rédigé dans un pidgin du Pacifique et imprimé en sténographie française. Le Kamloops Wawa était l'œuvre du père Jean-Marie Le Jeune, missionnaire oblat né en Bretagne, qui l'écrivait en jargon chinook, langue d'échange de quelques centaines de mots parlée de l'Oregon à l'Alaska. Pour la transcrire, il adapta la méthode sténographique mise au point par les frères Duployé dans les années 1860, aux signes simples et rapides à apprendre. Des milliers de membres des nations Secwépemc et voisines apprirent ainsi à lire en quelques semaines, au point de s'écrire des lettres dans cet alphabet. Le jargon chinook a laissé quelques mots à l'anglais régional, comme « skookum » (solide, costaud), et il est aujourd'hui enseigné à Grand Ronde, dans l'Oregon, sous le nom de chinuk wawa."
-   }
-  },
-  {
-   "id": "2026-12-21-12",
-   "label": "Point de 12h",
-   "date": "2026-12-21",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-21T11:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "une": true,
-      "titre": "Macron au Liban pour un dernier Noël avec les soldats de la FINUL",
-      "resume": "Emmanuel Macron est attendu ce lundi 21 décembre au Sud-Liban auprès des militaires français de la FINUL.",
-      "details": "Selon l'AFP, le chef de l'État doit assister à des démonstrations militaires puis partager un dîner de Noël avec les soldats, sur la base de Deir Kifa d'après France Inter. Environ 700 militaires français servent dans cette force de l'ONU d'environ 7 500 hommes, dont le mandat arrive à son terme. La visite intervient dans un climat tendu entre le Hezbollah et les autorités libanaises, qui veulent le désarmer.",
-      "src": "ICI / AFP",
-      "url": "https://www.ici.fr/infos/international/emmanuel-macron-attendu-lundi-au-liban-aupres-des-troupes-francaises-de-la-finul-8148190"
-     }
-    ],
-    "france": [
-     {
-      "titre": "Projet d'attentat visant LFI : le Pnat juge l'attaque « pas imminente »",
-      "resume": "Invité de franceinfo ce lundi matin, le procureur antiterroriste Olivier Christen a estimé qu'un passage à l'acte n'était « pas imminent » mais « envisageable à relativement court terme ».",
-      "details": "Deux jeunes de 17 et 18 ans, interpellés le 18 novembre, sont mis en examen pour association de malfaiteurs terroriste et placés en détention provisoire ; l'affaire n'a été rendue publique que le 20 décembre. Selon Laurent Nuñez, les cibles incluaient des personnalités de LFI « et de tout autre bord politique » ainsi que des médias proches de l'extrême droite. Le Monde et TF1-LCI évoquent un projet d'envoi de courriers contenant de la ricine au siège de LFI ; les suspects nient.",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/faits-divers/police/deux-jeunes-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-des-personnalites-de-lfi_8338326.html"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le Groenlandais qui rêvait de l'an 2000",
-    "texte": "Le premier roman jamais écrit en groenlandais imagine son pays… en l'an 2000. Publié en 1914 à Copenhague, « Singnagtugaq » (« Le Rêve ») est l'œuvre de Mathias Storch, un pasteur inuit né en 1883 à Qasigiannguit. Son héros, Pavia, jeune Groenlandais tiraillé entre tradition et société coloniale danoise, s'endort et découvre un Groenland futur, instruit et maître de son destin. Le livre critique ouvertement l'administration coloniale et la ségrégation entre Danois et Groenlandais, ce qui fit scandale. Traduit en danois dès 1915, il est aujourd'hui considéré comme l'acte de naissance de la littérature groenlandaise moderne."
    }
   }
  ]
