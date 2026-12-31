@@ -1,6 +1,62 @@
 {
- "updatedAt": "2026-12-31T09:32:27Z",
+ "updatedAt": "2026-12-31T15:32:46Z",
  "points": [
+  {
+   "id": "2026-12-31-18",
+   "label": "Point de 18h",
+   "date": "2026-12-31",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2026-12-31T17:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Tempête Éric : la vigilance orange bondit de 6 à 63 départements",
+      "resume": "Météo-France a massivement étendu ce jeudi sa vigilance orange pour le vendredi 1er janvier, qui couvre désormais 63 départements selon le dernier décompte relayé par Europe 1 et Ouest-France.",
+      "details": "Le bulletin de 10 h en comptait déjà 56 : 52 pour le vent et 4 pour pluie-inondation (Gironde, Landes, Dordogne, Corrèze). Sont concernés toute la Bretagne, les Pays de la Loire, la Normandie, le Centre-Val de Loire, l'Île-de-France, la Picardie, le Grand Est et la Bourgogne-Franche-Comté hors Saône-et-Loire. Des rafales jusqu'à 130 km/h sont attendues sur les côtes.",
+      "src": "Europe 1",
+      "url": "https://www.europe1.fr/societe/tempete-eric-63-departements-en-vigilance-orange-pour-le-1er-janvier-1266514",
+      "une": true
+     },
+     {
+      "titre": "Aucun train en Bretagne, Normandie et Pays de la Loire vendredi",
+      "resume": "La SNCF suspend par précaution toute circulation ferroviaire dans plusieurs régions de l'Ouest le vendredi 1er janvier, au passage de la tempête Éric.",
+      "details": "En Bretagne, tous les trains sont supprimés pour la journée, sans solution de substitution, avec une reprise espérée samedi matin. Aucun train ne roulera non plus en Normandie ni sur le réseau régional Aléop des Pays de la Loire, et les TGV Nantes–Paris sont touchés. Des suspensions de lignes TER sont aussi prévues en Bourgogne-Franche-Comté et dans le Grand Est jusqu'à samedi matin.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/economie/transports/sncf/tempete-eric-la-circulation-des-trains-interrompue-en-normandie-vendredi-et-le-trafic-perturbe-dans-d-autres-regions_8350259.html"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Les dix départements du Grand Est en vigilance orange vent",
+      "resume": "Météo-France place toute la région en vigilance orange vent pour le vendredi 1er janvier, et la SNCF annonce un trafic TER Fluo « très fortement perturbé ».",
+      "details": "L'alerte débute à 12 h pour les premiers départements, à 14 h pour la Meuse et les Vosges, à 16 h pour la Meurthe-et-Moselle et la Moselle. Sa levée est pour l'instant prévue à 22 h. Les perturbations ferroviaires se prolongeront en début de matinée samedi 2 janvier.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/tempete-eric-le-grand-est-en-vigilance-orange-vent-le-trafic-ter-tres-fortement-perturbe-le-1er-janvier-3473615.html"
+     },
+     {
+      "titre": "Strasbourg : couvre-feu des moins de 16 ans dès 21 h",
+      "resume": "Les mineurs de moins de 16 ans non accompagnés sont interdits de voie publique à Strasbourg et dans six communes voisines, ce jeudi de 21 h à 6 h vendredi.",
+      "details": "L'arrêté préfectoral vise aussi Hœnheim, Bischheim, Schiltigheim, Illkirch-Graffenstaden, Lingolsheim et Ostwald. Dans tout le Bas-Rhin, la vente et la consommation d'alcool sur la voie publique sont interdites depuis midi et jusqu'à vendredi 12 h. Pétards et fusées de catégories F2 et F3 restent bannis jusqu'au 4 janvier à 8 h.",
+      "src": "StrasInfo",
+      "url": "https://strasinfo.fr/2026/12/31/nouvel-an-strasbourg-petards-alcool-couvre-feu/"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Montpellier : Vélomagg tire sa révérence ce soir",
+      "resume": "La convention d'exploitation du service de vélos Vélomagg arrive à échéance ce jeudi 31 décembre à Montpellier.",
+      "details": "Deux opérateurs doivent prendre le relais avec environ 2 000 vélos en libre-service. Le changement met fin à la formule historique de vélos partagés de la métropole.",
+      "src": "Le Journal Toulousain",
+      "url": "https://www.lejournaltoulousain.fr/occitanie/herault/montpellier/adieu-velomagg-2-000-nouveaux-velos-libre-service-vont-debarquer-montpellier-408526/"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le mot japonais pour « nerf » a été inventé en 1774",
+    "texte": "Le japonais n'avait pas de mot pour « nerf » avant qu'un médecin d'Edo n'en fabrique un en 1774. Le 4 mars 1771, Sugita Genpaku assiste à la dissection d'une condamnée à Kozukappara et constate que les planches d'un traité néerlandais d'anatomie sont plus exactes que les schémas chinois enseignés jusque-là. Avec Maeno Ryōtaku et quelques confrères, il entreprend de le traduire alors que le groupe connaît à peine la langue : il racontera avoir passé une longue journée de printemps sur une seule phrase à propos des sourcils. Le Kaitai Shinsho paraît en 1774, en quatre volumes de texte et un de planches. Faute de vocabulaire, les traducteurs forgent des termes à partir de caractères chinois, dont shinkei (神経, « nerf ») et nankotsu (軟骨, « cartilage »), toujours en usage aujourd'hui."
+   }
+  },
   {
    "id": "2026-12-31-12",
    "label": "Point de 12h",
@@ -1820,62 +1876,6 @@
      "src": "Euronews",
      "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops"
     }
-   }
-  },
-  {
-   "id": "2026-12-21-18",
-   "label": "Point de 18h",
-   "date": "2026-12-21",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-21T17:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "une": true,
-      "titre": "Macron a atterri au Liban pour son dernier Noël avec la FINUL",
-      "resume": "Emmanuel Macron est arrivé ce lundi 21 décembre au Liban pour passer Noël avec les quelque 700 Casques bleus français, avant un dîner à la base de Deir Kifa.",
-      "details": "Accueilli à l'aéroport de Beyrouth en présence de Jean-Noël Barrot, le président, qui fête ses 49 ans ce jour-là, doit rencontrer le commandant italien de la FINUL avant de rejoindre le Sud. Mardi, il doit déposer une gerbe en hommage aux soldats français tombés au Liban – 39 depuis 1978, dont deux en avril près de Deir Kifa – puis s'entretenir avec le président Joseph Aoun. La visite intervient au lendemain d'un rassemblement du Hezbollah d'environ 200 000 personnes à Beyrouth, alors que le mandat de la FINUL expire le 31 décembre.",
-      "src": "France 24 / AFP",
-      "url": "https://www.france24.com/fr/moyen-orient/20261220-emmanuel-macron-est-attendu-lundi-au-liban-aupr%C3%A8s-des-troupes-fran%C3%A7aises-de-la-finul-onu-casques-bleus"
-     },
-     {
-      "titre": "Char CAPINT : un rapport parlementaire étrille le choix du châssis allemand",
-      "resume": "Meta-Defense détaille ce 21 décembre un rapport parlementaire jugeant le futur char intermédiaire CAPINT trop cher, peu souverain et industriellement contestable.",
-      "details": "Présenté par KNDS à Eurosatory en juin, le CAPINT associe la tourelle française ASCALON à un châssis dérivé du Leopard 2 A8 allemand, pour succéder aux quelque 200 Leclerc dans l'attente du programme franco-allemand MGCS, en retard de près de dix ans. Le député François Cormier-Bouligeon réclame la transmission au Parlement d'une évaluation des performances de ce châssis. Le débat est ravivé par l'annonce par Berlin, le 19 décembre, de sa prise de participation à 50 % dans KNDS.",
-      "src": "Meta-Defense",
-      "url": "https://meta-defense.fr/2026/12/21/capint-char-francais-chassis-allemand/"
-     }
-    ],
-    "france": [
-     {
-      "titre": "Barrot entre dans Gaza avec un convoi d'aide française",
-      "resume": "Le ministre des Affaires étrangères Jean-Noël Barrot est brièvement entré ce lundi dans la bande de Gaza, accompagnant sept camions d'aide humanitaire.",
-      "details": "C'est la première visite d'un chef de la diplomatie étrangère dans le territoire depuis le début de la guerre. D'autres convois doivent suivre dans les prochains jours, avec 90 tonnes d'aide française, et Paris va aussi fournir des ambulances aux secours. « La porte ne doit plus jamais se refermer, ni à l'aide humanitaire, ni aux journalistes, ni aux diplomates », a-t-il déclaré, avant de rejoindre Emmanuel Macron au Liban.",
-      "src": "Blick / AFP",
-      "url": "https://www.blick.ch/fr/monde/gaza-jean-noel-barrot-entre-avec-de-laide-humanitaire/n9b4392"
-     },
-     {
-      "titre": "Projet d'attentat contre LFI : les Insoumis accusent l'Intérieur de silence",
-      "resume": "La France insoumise a déploré lundi de ne pas avoir été prévenue du projet d'attentat visant certaines de ses personnalités, déjoué en novembre.",
-      "details": "« Il y a eu un manque », estime le mouvement, qui reproche au ministre de l'Intérieur Laurent Nuñez de minimiser la menace. Les deux suspects, âgés de 17 et 18 ans, ont été interpellés le 18 novembre et mis en examen pour association de malfaiteurs terroriste ; l'affaire n'a été rendue publique que le 20 décembre. Le parquet antiterroriste a jugé le passage à l'acte « pas imminent » mais « envisageable à relativement court terme ».",
-      "src": "franceinfo / AFP",
-      "url": "https://www.franceinfo.fr/replay-jt/franceinfo/6h30-9h30/7-heures/la-matinale-info-du-lundi-21-decembre-2026_8307789.html"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Sortie de l'Alsace du Grand Est : un contre-rapport démonte l'IGA",
-      "resume": "Un contre-rapport publié par l'économiste strasbourgeois Jean-Philippe Atzenhoffer juge « irrecevables » les conclusions des inspections générales défavorables à la sortie de l'Alsace.",
-      "details": "Le rapport des inspections, rendu début décembre, chiffrait notamment 73 millions d'euros de charges financières supplémentaires et jugeait infondées les 100 millions d'économies avancées par la Collectivité européenne d'Alsace. Le contre-rapport, favorable à la sortie, estime ces surcoûts largement surestimés et les enjeux de développement économique sous-évalués. La proposition de loi doit être examinée au Sénat à partir de février 2027.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/alsace/sortie-de-l-alsace-du-grand-est-un-contre-rapport-en-soutien-les-conclusions-du-rapport-de-l-iga-sont-irrecevables-ce-n-est-pas-un-travail-serieux-3468572.html"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le journal amérindien écrit en sténo française",
-    "texte": "De 1891 à 1923, des Amérindiens de Colombie-Britannique ont lu un journal rédigé dans un pidgin du Pacifique et imprimé en sténographie française. Le Kamloops Wawa était l'œuvre du père Jean-Marie Le Jeune, missionnaire oblat né en Bretagne, qui l'écrivait en jargon chinook, langue d'échange de quelques centaines de mots parlée de l'Oregon à l'Alaska. Pour la transcrire, il adapta la méthode sténographique mise au point par les frères Duployé dans les années 1860, aux signes simples et rapides à apprendre. Des milliers de membres des nations Secwépemc et voisines apprirent ainsi à lire en quelques semaines, au point de s'écrire des lettres dans cet alphabet. Le jargon chinook a laissé quelques mots à l'anglais régional, comme « skookum » (solide, costaud), et il est aujourd'hui enseigné à Grand Ronde, dans l'Oregon, sous le nom de chinuk wawa."
    }
   }
  ]
