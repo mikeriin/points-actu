@@ -1,6 +1,110 @@
 {
- "updatedAt": "2026-12-30T15:32:40Z",
+ "updatedAt": "2026-12-31T03:33:10Z",
  "points": [
+  {
+   "id": "2026-12-31-06",
+   "label": "Point de 6h",
+   "date": "2026-12-31",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2026-12-31T05:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "une": true,
+      "titre": "Budget 2027 : les Sages valident l'essentiel et censurent la « taxe lapin »",
+      "resume": "Le Conseil constitutionnel a validé mercredi 30 décembre au soir l'essentiel des budgets 2027 de l'État et de la Sécurité sociale, tout en écartant onze mesures.",
+      "details": "Huit dispositions censurées relèvent de la loi de finances et trois du budget de la Sécu, la plupart en tant que « cavaliers » sans lien avec l'objet des textes. La taxe sur les rendez-vous médicaux non honorés tombe faute d'un cadre assez précis (redevables, information des patients, délais d'annulation). Les mesures les plus contestées passent, dont le plafonnement fiscal des indemnités de rupture, attendu à 800 millions d'euros en 2027, et celle sur les contrats solaires. Saisi onze fois, un record, le Conseil ouvre la voie à une promulgation dès ce jeudi 31 décembre.",
+      "src": "France 24",
+      "url": "https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Moselle : quinze jours sans permis pour les récidivistes du téléphone",
+      "resume": "La préfecture de la Moselle pourra suspendre dès le 1er janvier 2027 le permis des conducteurs repris téléphone en main.",
+      "details": "Sont visés les automobilistes verbalisés pour la même infraction dans les douze mois précédents ; la suspension de 15 jours sera décidée après examen individuel du dossier. Elle s'ajoute à l'amende de 135 euros et au retrait de 3 points, inchangés. De janvier à octobre 2026, 5 978 infractions de ce type ont été relevées dans le département, dont 120 réitérations. Un premier bilan est prévu en mars, puis en juin 2027.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/telephone-au-volant-sanctions-renforcees-pour-les-automobilistes-recidivistes-en-moselle-3473438.html"
+     },
+     {
+      "titre": "Collision mortelle à Mont-sur-Meurthe, la ligne Nancy–Saint-Dié coupée",
+      "resume": "Une personne a été mortellement percutée par un train mercredi 30 décembre vers 17h40 à Mont-sur-Meurthe, près de Lunéville.",
+      "details": "Le conducteur, en état de choc, a été conduit à l'hôpital de Lunéville ; aucun passager n'a été blessé selon les pompiers. La circulation a été interrompue entre Nancy et Saint-Dié-des-Vosges, la SNCF tablant sur une reprise vers 20h, et les trains Nancy–Strasbourg ont été détournés par Metz. Une enquête est ouverte sur les circonstances.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/accident-ferroviaire-a-mont-sur-meurthe-en-meurthe-et-moselle-3473519.html"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Montpellier : 800 places de stationnement à condamner avant minuit",
+      "resume": "À Montpellier, quelque 800 places situées à moins de cinq mètres en amont d'un passage piéton doivent disparaître d'ici au 1er janvier 2027.",
+      "details": "L'obligation découle de la loi d'orientation des mobilités de 2019 : à compter de vendredi, s'y garer devient interdit même sur un emplacement tracé, sous peine d'une amende de 135 euros. L'objectif est de dégager la visibilité entre piétons et automobilistes. La loi ne sanctionne pas les communes en retard, mais leur responsabilité pourrait être recherchée en cas d'accident. Les emplacements pour vélos et trottinettes restent autorisés.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/montpellier/il-faut-finir-avant-la-fin-de-l-annee-derniere-ligne-droite-pour-condamner-les-places-de-stationnement-situees-cinq-metres-avant-un-passage-pieton-800-concernees-a-montpellier-3472976.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le sushi qui doit tout à une chaîne d'embouteillage",
+    "texte": "Le sushi sur tapis roulant est né d'une visite dans une brasserie. Yoshiaki Shiraishi (1913-2001), patron d'un petit restaurant d'Osaka qui manquait de personnel, observe au début des années 1950 les bouteilles de bière défiler sur le convoyeur d'une usine Asahi. Il lui faut environ cinq ans pour mettre au point un tapis capable de prendre les virages, et il ouvre en 1958 à Higashiōsaka le Mawaru Genroku Sushi, premier « kaiten-zushi » du monde. La vitesse est fixée à 8 centimètres par seconde : plus lente, le client s'impatiente ; plus rapide, le poisson sèche et l'assiette devient difficile à saisir. Le stand qu'il tient à l'Exposition universelle d'Osaka en 1970 fait connaître la formule à tout le Japon, et son enseigne comptera jusqu'à environ 250 restaurants."
+   },
+   "lecture": {
+    "en": {
+     "titre": "Phone at the wheel: Moselle gets tougher on repeat offenders",
+     "texte": "Drivers in Moselle, a department in eastern France, will face a tougher penalty for using their phone at the wheel. From 1 January 2027, the local prefecture can suspend the licence of repeat offenders for 15 days.\nThe rule targets drivers who are caught holding their phone while driving and who have already committed the same offence in the previous twelve months. Each case will be examined individually before a decision is made. The usual penalty does not change: a fine of 135 euros and the loss of three points on the licence.\nThe authorities say the figures justify the measure. Between January and October 2026, police recorded 5,978 phone offences on the department's roads, and 120 of them involved drivers who had been caught before. The prefecture plans to assess the results in March and again in June 2027. If the scheme reduces dangerous behaviour, other departments may decide to follow.",
+     "vocab": [
+      {
+       "cible": "at the wheel",
+       "fr": "au volant",
+       "ex": "Drivers in Moselle, a department in eastern France, will face a tougher penalty for using their phone at the wheel."
+      },
+      {
+       "cible": "repeat offenders",
+       "fr": "récidivistes",
+       "ex": "From 1 January 2027, the local prefecture can suspend the licence of repeat offenders for 15 days."
+      },
+      {
+       "cible": "to target",
+       "fr": "viser, cibler",
+       "ex": "The rule targets drivers who are caught holding their phone while driving and who have already committed the same offence in the previous twelve months."
+      },
+      {
+       "cible": "offence",
+       "fr": "infraction",
+       "ex": "The rule targets drivers who are caught holding their phone while driving and who have already committed the same offence in the previous twelve months."
+      },
+      {
+       "cible": "a fine",
+       "fr": "une amende",
+       "ex": "The usual penalty does not change: a fine of 135 euros and the loss of three points on the licence."
+      },
+      {
+       "cible": "to assess",
+       "fr": "évaluer",
+       "ex": "The prefecture plans to assess the results in March and again in June 2027."
+      },
+      {
+       "cible": "scheme",
+       "fr": "dispositif",
+       "ex": "If the scheme reduces dangerous behaviour, other departments may decide to follow."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Which drivers can lose their licence under the new rule?",
+       "r": "Drivers caught holding their phone who committed the same offence in the previous twelve months."
+      },
+      {
+       "q": "How many phone offences were recorded in Moselle between January and October 2026?",
+       "r": "5,978, including 120 by drivers who had been caught before."
+      }
+     ],
+     "src": "France 3 Grand Est",
+     "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/telephone-au-volant-sanctions-renforcees-pour-les-automobilistes-recidivistes-en-moselle-3473438.html"
+    }
+   }
+  },
   {
    "id": "2026-12-30-18",
    "label": "Point de 18h",
@@ -1758,94 +1862,6 @@
    "culture": {
     "sujet": "Le Groenlandais qui rêvait de l'an 2000",
     "texte": "Le premier roman jamais écrit en groenlandais imagine son pays… en l'an 2000. Publié en 1914 à Copenhague, « Singnagtugaq » (« Le Rêve ») est l'œuvre de Mathias Storch, un pasteur inuit né en 1883 à Qasigiannguit. Son héros, Pavia, jeune Groenlandais tiraillé entre tradition et société coloniale danoise, s'endort et découvre un Groenland futur, instruit et maître de son destin. Le livre critique ouvertement l'administration coloniale et la ségrégation entre Danois et Groenlandais, ce qui fit scandale. Traduit en danois dès 1915, il est aujourd'hui considéré comme l'acte de naissance de la littérature groenlandaise moderne."
-   }
-  },
-  {
-   "id": "2026-12-21-06",
-   "label": "Point de 6h",
-   "date": "2026-12-21",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-21T05:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Drones au contact : l'armée de Terre cherche de nouveaux véhicules légers",
-      "resume": "L'armée de Terre a lancé un appel d'offres pour plusieurs types de véhicules légers destinés au combat décentralisé et dronisé, selon Opex360 le 20 décembre.",
-      "details": "Les industriels ont jusqu'au 11 février 2027 pour remettre leurs propositions. Ce besoin accompagne la généralisation des unités de drones de contact dans les régiments d'infanterie et de cavalerie, annoncée mi-décembre par le chef d'état-major de l'armée de Terre. Ces petites équipes ont besoin de mobilité et de discrétion pour transporter et mettre en œuvre leurs drones FPV au plus près du front.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralise-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/"
-     }
-    ],
-    "france": [
-     {
-      "une": true,
-      "titre": "En Israël, Barrot exige le retrait des troupes du Sud-Liban",
-      "resume": "Le ministre des Affaires étrangères Jean-Noël Barrot, en visite de deux jours en Israël, a appelé dimanche 20 décembre Israël à retirer ses soldats du sud du Liban.",
-      "details": "La visite intervient alors que la FINUL, où la France est fortement engagée, doit achever sa mission à la fin de l'année. Paris soutient les négociations directes entre Beyrouth et Israël sous médiation américaine. Selon un responsable israélien cité par le Times of Israel, la France ne poursuivrait plus sa démarche de sanctions contre Israël, une affirmation non confirmée par Paris.",
-      "src": "Times of Israel",
-      "url": "https://www.timesofisrael.com/liveblog-december-20-2026/"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Les cartes marines faites de bâtonnets",
-    "texte": "Aux îles Marshall, les navigateurs traversaient le Pacifique grâce à des cartes qui ne montraient pas la terre, mais la houle. Faites de nervures de palmes de cocotier liées entre elles, elles figuraient les vagues réfléchies et déviées par les atolls, tandis que de petits coquillages marquaient les îles. Il en existait plusieurs types : le mattang, abstrait et destiné à l'enseignement, et le rebbelib, qui couvrait toute une chaîne d'îles. Ces cartes ne partaient jamais en mer : le navigateur les mémorisait puis sentait la houle à travers la coque de sa pirogue. Les Occidentaux n'en ont compris le principe qu'en 1898, grâce au capitaine de la marine allemande Winkler, qui interrogea les chefs locaux et publia la première étude détaillée."
-   },
-   "lecture": {
-    "en": {
-     "titre": "The French Army wants new light vehicles for drone warfare",
-     "texte": "The French Army is looking for several new types of light vehicles. According to the defence website Opex360, it has launched a call for tenders for vehicles designed for \"decentralised\" combat, where small teams operate far from their main units and rely heavily on drones. Companies have until 11 February 2027 to submit their offers.\nThis move is part of a wider shift. In mid-December, the Army's chief of staff announced that contact drone units would be rolled out across infantry and cavalry regiments. These small teams use FPV drones, which are cheap, fast and controlled by a pilot wearing goggles. The war in Ukraine has shown how effective such drones can be on the battlefield.\nHowever, drone teams need to move quickly and stay hidden. Heavy armoured vehicles are easy to spot, so lighter and more discreet vehicles could help soldiers carry their equipment and change position before the enemy detects them.",
-     "vocab": [
-      {
-       "cible": "call for tenders",
-       "fr": "appel d'offres",
-       "ex": "it has launched a call for tenders for vehicles designed for \"decentralised\" combat"
-      },
-      {
-       "cible": "rely heavily on",
-       "fr": "dépendre fortement de",
-       "ex": "small teams operate far from their main units and rely heavily on drones"
-      },
-      {
-       "cible": "submit",
-       "fr": "soumettre, déposer",
-       "ex": "Companies have until 11 February 2027 to submit their offers."
-      },
-      {
-       "cible": "shift",
-       "fr": "changement, évolution",
-       "ex": "This move is part of a wider shift."
-      },
-      {
-       "cible": "rolled out",
-       "fr": "déployé, généralisé",
-       "ex": "contact drone units would be rolled out across infantry and cavalry regiments"
-      },
-      {
-       "cible": "easy to spot",
-       "fr": "facile à repérer",
-       "ex": "Heavy armoured vehicles are easy to spot"
-      },
-      {
-       "cible": "detects",
-       "fr": "détecte",
-       "ex": "change position before the enemy detects them"
-      }
-     ],
-     "questions": [
-      {
-       "q": "What is the deadline for companies to send their offers?",
-       "r": "11 February 2027."
-      },
-      {
-       "q": "Why are lighter vehicles useful for drone teams?",
-       "r": "They are more discreet and help teams move quickly before the enemy detects them."
-      }
-     ],
-     "src": "Opex360",
-     "url": "https://www.opex360.com/2026/12/20/pour-le-combat-decentralise-et-dronise-larmee-de-terre-se-met-en-quete-de-plusieurs-types-de-vehicules-legers/"
-    }
    }
   }
  ]
