@@ -1,6 +1,53 @@
 {
- "updatedAt": "2027-01-01T09:32:48Z",
+ "updatedAt": "2027-01-01T15:32:48Z",
  "points": [
+  {
+   "id": "2027-01-01-18",
+   "label": "Point de 18h",
+   "date": "2027-01-01",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2027-01-01T17:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Tempête Éric : 400 000 foyers privés d'électricité à 15 h",
+      "resume": "Enedis recensait 400 000 clients sans courant ce vendredi à 15 h, surtout dans la moitié nord et l'ouest du pays.",
+      "details": "Le bilan précédent, donné en fin de matinée, faisait état de 52 000 foyers coupés : il a été multiplié par près de huit en quelques heures. Enedis juge la situation « encore très évolutive ». À 11 h, la Bretagne était la région la plus touchée, devant les Pays de la Loire, le Centre-Val de Loire et la Normandie.",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-le-lot-place-en-vigilance-orange-pluie-inondation-pour-la-journee-de-vendredi-64-departements-en-alerte-au-total_8352206.html",
+      "une": true
+     },
+     {
+      "titre": "Gironde et Landes passent en vigilance rouge pluie-inondation à 18 h",
+      "resume": "Météo-France place la Gironde et les Landes en vigilance rouge pluie-inondation à partir de 18 h ce vendredi, plus de soixante autres départements restant en orange.",
+      "details": "Les cumuls de pluie pourraient atteindre localement 150 mm d'ici samedi matin dans ces deux départements. Le plan de transport y est adapté au niveau rouge, avec des suspensions de circulation dès l'après-midi. Le ministre de l'Intérieur Laurent Nuñez demande d'éviter tout déplacement qui n'est pas indispensable.",
+      "src": "CNews",
+      "url": "https://www.cnews.fr/france/2027-01-01/tempete-eric-les-landes-et-la-gironde-basculent-en-vigilance-rouge-pluie"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Saint-Sylvestre en Alsace : environ 70 véhicules brûlés, une école visée",
+      "resume": "Environ 70 véhicules ont brûlé dans le Bas-Rhin dans la nuit du 31 décembre au 1er janvier, dont 58 à Strasbourg, selon le syndicat Alliance 67.",
+      "details": "Le décompte, qui inclut les propagations de feu, reste provisoire mais marque une nette amélioration par rapport à l'an dernier. Une source policière faisait état de 21 gardes à vue dans le Bas-Rhin à 4 h. À Wittenheim (Haut-Rhin), un local de ménage de l'école maternelle de la Forêt a été incendié volontairement et deux véhicules ont brûlé dans le secteur.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/alsace/voitures-brulees-incendie-dans-une-ecole-une-nuit-de-la-saint-sylvestre-encore-agitee-en-alsace-malgre-une-amelioration-notoire-3474032.html"
+     },
+     {
+      "titre": "Tempête Éric : dégâts limités en Champagne-Ardenne, la Lorraine à son tour",
+      "resume": "La tempête Éric a traversé la Champagne-Ardenne ce vendredi avec des rafales attendues jusqu'à 100 km/h, sans dégâts importants signalés à ce stade.",
+      "details": "En fin de matinée, les pompiers des Ardennes n'avaient enregistré aucune intervention liée au vent. À Reims, un arbre a été en partie arraché près du campus Moulin de la Housse. Le coup de vent devait gagner la Lorraine dans l'après-midi ; la vigilance orange vent, qui couvre toute la région, doit être levée à 22 h.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/marne/reims/la-tempete-eric-frappe-la-champagne-ardenne-on-fait-le-point-sur-la-situation-3474095.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "L'invitation d'anniversaire vieille de 1 900 ans",
+    "texte": "Vers l'an 100, au bord de ce qui deviendra le mur d'Hadrien, une femme d'officier invite une amie à son anniversaire, et son carton nous est parvenu. Claudia Severa y prie Sulpicia Lepidina, épouse du préfet de la 9e cohorte de Bataves, de venir fêter avec elle le 11 septembre. Le message est écrit à l'encre sur une fine lamelle de bois de la taille d'une carte postale, retrouvée au fort de Vindolanda, dans le nord de l'Angleterre, où les premières tablettes ont été mises au jour en 1973. Un scribe a rédigé le corps du texte, mais Severa a ajouté de sa main les salutations finales, appelant son amie « ma sœur, mon âme ». Ces quelques lignes passent pour la plus ancienne écriture latine connue tracée par une femme. Conservée au British Museum, la tablette côtoie des centaines d'autres : listes de courses, demandes de permission et même un colis de chaussettes et de caleçons."
+   }
+  },
   {
    "id": "2027-01-01-12",
    "label": "Point de 12h",
@@ -1850,39 +1897,6 @@
      "src": "Pure Xbox",
      "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
     }
-   }
-  },
-  {
-   "id": "2026-12-22-18",
-   "label": "Point de 18h",
-   "date": "2026-12-22",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-22T17:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "« Ne pas abandonner la FINUL » : Macron quitte Beyrouth sur un avertissement",
-      "resume": "Après son entretien avec le président Joseph Aoun, ce mardi 22 décembre au palais de Baabda, Emmanuel Macron a plaidé pour ne pas abandonner la FINUL juste avant de quitter le Liban.",
-      "details": "Le chef de l'État a aussi assuré que la France soutient la reconstruction du pays. Le retrait des Casques bleus doit débuter le 31 décembre, et Paris redoute un vide sécuritaire dans le Sud. Joseph Aoun est sous la pression du Hezbollah, qui refuse d'être désarmé, tandis qu'Israël lie son propre retrait à ce désarmement.",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
-      "une": true
-     }
-    ],
-    "jeuvideo": [
-     {
-      "titre": "Zelda au cinéma : Nintendo dévoile la première bande-annonce et Ganondorf",
-      "resume": "Nintendo a diffusé ce mardi 22 décembre, lors d'un Nintendo Direct dédié, la première bande-annonce du film The Legend of Zelda.",
-      "details": "Les images, en prises de vues réelles, montrent notamment le château d'Hyrule et le domaine des Zoras. Uli Latukefu incarne Ganondorf et Dichen Lachman joue Impa, face à Benjamin Evan Ainsworth (Link) et Bo Bragason (Zelda). Réalisé par Wes Ball, le film est attendu en salles le 30 avril 2027. Nintendo avait prévenu qu'aucun jeu ne serait annoncé.",
-      "src": "Game Informer",
-      "url": "https://gameinformer.com/nintendo-direct/2026/12/22/check-out-the-first-trailer-for-the-legend-of-zelda-movie"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "L'homme qui emporta 84 consonnes avec lui",
-    "texte": "Le 7 octobre 1992, une langue entière s'est éteinte en Turquie avec un seul homme, Tevfik Esenç. Il était le dernier à parler couramment l'oubykh, venu des rives caucasiennes de la mer Noire, d'où son peuple avait été chassé vers l'Empire ottoman en 1864. Cette langue comptait 84 consonnes selon le décompte courant, l'un des plus riches inventaires connus hors des langues à clics ; le français en a une vingtaine. À l'inverse, elle se contentait de deux ou trois voyelles, les linguistes en débattent encore. Le Français Georges Dumézil l'a décrite avec l'aide d'Esenç, qui apprit même à écrire sa langue dans la transcription du savant. Grâce à ce travail patient, l'oubykh survit dans des textes et des enregistrements, mais plus dans aucune conversation."
    }
   }
  ]
