@@ -1,6 +1,110 @@
 {
- "updatedAt": "2026-12-31T15:32:46Z",
+ "updatedAt": "2027-01-01T03:33:00Z",
  "points": [
+  {
+   "id": "2027-01-01-06",
+   "label": "Point de 6h",
+   "date": "2027-01-01",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2027-01-01T05:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Le 43e régiment d'infanterie renaît officiellement à Lille",
+      "resume": "Dissous depuis plus de quinze ans, le 43e régiment d'infanterie existe de nouveau officiellement à compter de ce vendredi 1er janvier 2027.",
+      "details": "L'unité retrouve sa garnison historique, la Citadelle de Lille. Elle doit monter en puissance jusqu'à environ 500 militaires. Cette recréation s'inscrit dans la remontée en puissance de l'armée de Terre.",
+      "src": "ICI Nord",
+      "url": "https://www.ici.fr/hauts-de-france/nord-59/lille/le-43e-regiment-d-infanterie-de-lille-sera-de-retour-en-2027-2234239"
+     }
+    ],
+    "france": [
+     {
+      "titre": "Macron fait ses adieux : « Nous n'avons pas tout réussi »",
+      "resume": "Emmanuel Macron a prononcé jeudi 31 décembre à 20 h ses derniers vœux de président, une allocution d'une dizaine de minutes en forme de bilan.",
+      "details": "Le chef de l'État dit « prendre sa part » des échecs tout en affirmant avoir rendu la France plus forte. Il formule trois vœux pour 2027 — unité, paix, goût de l'avenir — et se pose en garant du bon déroulement de la présidentielle, appelant les Français à « choisir en conscience » son successeur. À cent jours du premier tour, prévu le 11 avril, les oppositions ont fustigé le discours : Jean-Luc Mélenchon réclame un changement de cap, le RN dénonce de l'autosatisfaction.",
+      "src": "CNews",
+      "url": "https://www.cnews.fr/france/2026-12-31/bilan-appel-lunite-presidentielle-2027-ce-quil-faut-retenir-des-derniers-voeux",
+      "une": true
+     },
+     {
+      "titre": "Retraites, gaz, timbres : ce qui change ce 1er janvier",
+      "resume": "Plusieurs revalorisations et hausses de tarifs entrent en vigueur ce vendredi 1er janvier 2027.",
+      "details": "Les pensions de retraite de base sont relevées de 1,8 %. Le plafond annuel de la Sécurité sociale passe de 48 060 à 48 900 euros. Côté dépenses, les tarifs du courrier augmentent de 6,73 % en moyenne et le prix repère du gaz de 3,9 % TTC. Le Smic, lui, ne bouge pas : sa revalorisation annuelle a été avancée au 1er décembre.",
+      "src": "info.gouv.fr",
+      "url": "https://www.info.gouv.fr/actualite/ce-qui-change-en-janvier-2027"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Alsace : les camions paient désormais au kilomètre avec le R-Pass",
+      "resume": "La taxe poids lourds alsacienne R-Pass, portée par la Collectivité européenne d'Alsace, entre en vigueur ce vendredi 1er janvier 2027.",
+      "details": "Elle vise les camions de plus de 3,5 tonnes, quel que soit leur pays d'immatriculation, sur environ 200 km d'axes dont l'A35 et l'A36. Le tarif va de 7,1 à 34,5 centimes par kilomètre selon le poids et la norme Euro. Objectif : renvoyer vers l'Allemagne le trafic de transit qui s'est reporté sur l'Alsace. La Région Grand Est prévoit sa propre écocontribution à partir du 2 avril.",
+      "src": "ICI Alsace",
+      "url": "https://www.ici.fr/grand-est/alsace-cea/taxe-poids-lourds-le-r-pass-entre-en-vigueur-en-alsace-ce-1er-janvier-2027-6838681"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "La gare de Bombay sculptée par des étudiants",
+    "texte": "Les gargouilles, singes et paons de pierre qui couvrent la plus célèbre gare de l'Inde ont été modelés par des étudiants en art de Bombay. Le Victoria Terminus, dessiné par l'architecte britannique Frederick William Stevens, a demandé dix ans de chantier à partir de 1878. Son décor a été confié aux élèves de la Sir J. J. School of Art, dirigés par John Lockwood Kipling, le père de l'écrivain Rudyard Kipling. L'édifice marie le néogothique victorien aux coupoles et aux arcs de la tradition indienne. Baptisé en 1887 pour le jubilé d'or de la reine Victoria, il a été renommé Chhatrapati Shivaji Terminus en 1996, puis classé au patrimoine mondial de l'Unesco en 2004."
+   },
+   "lecture": {
+    "en": {
+     "titre": "Macron's last New Year address: an honest look back",
+     "texte": "On 31 December, Emmanuel Macron gave his final New Year address as President of France. The speech lasted about ten minutes. After nearly ten years in office, he cannot run again, because the Constitution does not allow a third term in a row.\nMacron looked back on his time in power and admitted that not everything had worked. \"We did not succeed in everything,\" he said, adding that he took his share of the blame. However, he also claimed that France is stronger today than when he was first elected.\nHe made three wishes for 2027: unity, peace and a taste for the future. With the first round of the presidential election only 100 days away, he promised to make sure the vote runs smoothly and urged citizens to choose his successor carefully. His opponents were not impressed. Several of them criticised the speech, and one accused the President of being too pleased with himself.",
+     "vocab": [
+      {
+       "cible": "in office",
+       "fr": "en fonction, au pouvoir",
+       "ex": "After nearly ten years in office, he cannot run again."
+      },
+      {
+       "cible": "in a row",
+       "fr": "d'affilée, consécutif",
+       "ex": "The Constitution does not allow a third term in a row."
+      },
+      {
+       "cible": "to look back on",
+       "fr": "revenir sur, faire le bilan de",
+       "ex": "Macron looked back on his time in power."
+      },
+      {
+       "cible": "to take one's share of the blame",
+       "fr": "assumer sa part de responsabilité",
+       "ex": "He took his share of the blame."
+      },
+      {
+       "cible": "to run smoothly",
+       "fr": "se dérouler sans accroc",
+       "ex": "He promised to make sure the vote runs smoothly."
+      },
+      {
+       "cible": "to urge",
+       "fr": "exhorter, inciter vivement",
+       "ex": "He urged citizens to choose his successor carefully."
+      },
+      {
+       "cible": "successor",
+       "fr": "successeur",
+       "ex": "He urged citizens to choose his successor carefully."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Why can't Macron be a candidate in the 2027 election?",
+       "r": "Because the Constitution does not allow a third term in a row."
+      },
+      {
+       "q": "What three wishes did he make for 2027?",
+       "r": "Unity, peace and a taste for the future."
+      }
+     ],
+     "src": "CNews",
+     "url": "https://www.cnews.fr/france/2026-12-31/bilan-appel-lunite-presidentielle-2027-ce-quil-faut-retenir-des-derniers-voeux"
+    }
+   }
+  },
   {
    "id": "2026-12-31-18",
    "label": "Point de 18h",
@@ -1779,103 +1883,6 @@
    "culture": {
     "sujet": "Le navigateur polynésien caché derrière un pinceau anonyme",
     "texte": "Pendant près de deux siècles, l'un des artistes du premier voyage de Cook n'a pas eu de nom : les spécialistes l'appelaient « l'Artiste du Chef du deuil ». Ses aquarelles, conservées à la British Library, étaient parfois attribuées au naturaliste Joseph Banks. Leur auteur était en réalité Tupaia, prêtre et navigateur originaire de Raiatea, embarqué sur l'Endeavour à Tahiti en 1769. Une lettre de Banks à son ami Dawson Turner a livré la clé, en évoquant un dessin fait par Tupaia. On y voit un Māori et un Européen, sans doute Banks lui-même, échanger une langouste contre un morceau d'étoffe. Tupaia, qui servit aussi d'interprète en Nouvelle-Zélande, mourut à Batavia, l'actuelle Jakarta, à la fin de 1770, sans avoir revu son île."
-   }
-  },
-  {
-   "id": "2026-12-22-06",
-   "label": "Point de 6h",
-   "date": "2026-12-22",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-22T05:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Liban : Macron veut une nouvelle force multinationale après la FINUL",
-      "resume": "Devant les soldats français de Deir Kifa, Emmanuel Macron a plaidé lundi 21 décembre pour une « nouvelle mission multinationale » en appui de l'armée libanaise.",
-      "details": "Le chef de l'État pose trois conditions : respecter la souveraineté du Liban, répondre à une demande de ses autorités et agir avec des partenaires. Il a aussi réclamé le retrait israélien du pays. Le mandat de la FINUL, où servent environ 700 Français, expire le 31 décembre, et ni les effectifs ni les pays contributeurs d'une éventuelle relève ne sont connus. Un entretien avec le président libanais Joseph Aoun est prévu ce mardi.",
-      "src": "Ouest-France",
-      "url": "https://www.ouest-france.fr/politique/emmanuel-macron/aux-cotes-des-soldats-francais-au-liban-emmanuel-macron-appelle-au-deploiement-dune-nouvelle-mission-multinationale-apres-la-finul-9b468796-fd64-11f1-ac39-07ca3283b1bc",
-      "une": true
-     }
-    ],
-    "france": [
-     {
-      "titre": "Budget 2027 : gauche et droite saisissent le Conseil constitutionnel",
-      "resume": "Plusieurs groupes parlementaires, de gauche comme de droite, ont annoncé lundi 21 décembre en fin de journée avoir saisi le Conseil constitutionnel sur le budget 2027.",
-      "details": "Les budgets de l'État et de la Sécurité sociale ont été définitivement adoptés le 18 décembre, par 49.3 et après le rejet des dernières motions de censure. Le Premier ministre Sébastien Lecornu avait lui-même annoncé une saisine, notamment sur des mesures à effet rétroactif. La décision des Sages est attendue avant la promulgation.",
-      "src": "Boursorama",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/budget-2027-de-la-gauche-a-la-droite-les-recours-se-multiplient-devant-le-conseil-constitutionnel-0a1adb9fbf71b2036aba96c35dae8e3d"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Baccarat : l'État allège de 300 000 euros la facture de la cristallerie",
-      "resume": "En visite à Baccarat (Meurthe-et-Moselle) lundi 21 décembre, le ministre délégué à l'Industrie Sébastien Martin a annoncé 300 000 euros d'aide pour la cristallerie dès janvier 2027.",
-      "details": "Le dispositif compense les coûts indirects du carbone, qui renchérissent l'électricité des industriels exposés à la concurrence internationale ; environ 900 industries sont concernées en France. L'aide doit contribuer à rénover les fours et à porter la part d'équipements électriques de 30 à 53 %. Elle peut aussi financer les procédés destinés à retirer le plomb du cristal.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/en-visite-a-baccarat-le-ministre-de-l-industrie-annonce-300-000-euros-d-aides-pour-la-cristallerie-3469931.html"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Les mousses réveillées après 400 ans de glace",
-    "texte": "Sur l'île d'Ellesmere, dans l'Arctique canadien, des mousses ensevelies sous un glacier depuis environ 400 ans se sont remises à pousser. La biologiste Catherine La Farge, de l'université de l'Alberta, les a repérées au bord du glacier Teardrop, qui reculait alors de 3 à 4 mètres par an. La datation au carbone 14 situe leur enfouissement pendant le petit âge glaciaire, entre 1550 et 1850 environ. En laboratoire, des fragments broyés et posés sur du terreau ont donné de nouvelles pousses. L'étude, parue en 2013 dans la revue PNAS, s'explique par une particularité de ces plantes : beaucoup de leurs cellules peuvent se reprogrammer pour reconstruire un individu entier. Les glaciers ne libèrent donc pas seulement de la roche nue, mais parfois des végétaux capables de recoloniser le terrain."
-   },
-   "lecture": {
-    "en": {
-     "titre": "Macron Calls for a New Mission in Lebanon",
-     "texte": "French President Emmanuel Macron spent Monday evening with French peacekeepers in southern Lebanon, only ten days before their UN mission comes to an end. About 700 French soldiers serve in the force, known as UNIFIL, whose mandate expires on December 31.\nSpeaking at the Deir Kifa base, Macron called for a new multinational mission to support the Lebanese army. He wants to avoid a security vacuum in the south of the country once the peacekeepers leave. However, he set clear conditions: the mission must respect Lebanon's sovereignty, respond to a request from its authorities and involve several partners. He also called on Israel to withdraw from Lebanese territory.\nFor now, many questions remain unanswered. No detailed plan has been announced, and nobody knows how many troops would take part. Macron was due to discuss the issue with Lebanese President Joseph Aoun on Tuesday, before the withdrawal of the UN force changes the situation on the ground.",
-     "vocab": [
-      {
-       "cible": "peacekeeper",
-       "fr": "casque bleu, soldat de la paix",
-       "ex": "French President Emmanuel Macron spent Monday evening with French peacekeepers in southern Lebanon, only ten days before their UN mission comes to an end."
-      },
-      {
-       "cible": "to expire",
-       "fr": "expirer, arriver à échéance",
-       "ex": "About 700 French soldiers serve in the force, known as UNIFIL, whose mandate expires on December 31."
-      },
-      {
-       "cible": "to call for",
-       "fr": "appeler à, réclamer",
-       "ex": "Speaking at the Deir Kifa base, Macron called for a new multinational mission to support the Lebanese army."
-      },
-      {
-       "cible": "a security vacuum",
-       "fr": "un vide sécuritaire",
-       "ex": "He wants to avoid a security vacuum in the south of the country once the peacekeepers leave."
-      },
-      {
-       "cible": "to withdraw",
-       "fr": "se retirer",
-       "ex": "He also called on Israel to withdraw from Lebanese territory."
-      },
-      {
-       "cible": "to take part",
-       "fr": "participer",
-       "ex": "No detailed plan has been announced, and nobody knows how many troops would take part."
-      },
-      {
-       "cible": "to be due to",
-       "fr": "devoir (prévu), être censé",
-       "ex": "Macron was due to discuss the issue with Lebanese President Joseph Aoun on Tuesday, before the withdrawal of the UN force changes the situation on the ground."
-      }
-     ],
-     "questions": [
-      {
-       "q": "Why does Macron want a new multinational mission in Lebanon?",
-       "r": "To support the Lebanese army and avoid a security vacuum when UNIFIL leaves."
-      },
-      {
-       "q": "What do we still not know about the possible mission?",
-       "r": "There is no detailed plan, and the number of troops is unknown."
-      }
-     ],
-     "src": "Euronews",
-     "url": "https://www.euronews.com/2026/12/21/macron-calls-for-new-multinational-mission-in-southern-lebanon-as-he-visits-french-troops"
-    }
    }
   }
  ]
