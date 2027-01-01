@@ -1,6 +1,46 @@
 {
- "updatedAt": "2027-01-01T03:33:00Z",
+ "updatedAt": "2027-01-01T09:32:48Z",
  "points": [
+  {
+   "id": "2027-01-01-12",
+   "label": "Point de 12h",
+   "date": "2027-01-01",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2027-01-01T11:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Tempête Éric : 134 km/h à Belle-Île, 64 départements en orange",
+      "resume": "La tempête Éric a abordé la Bretagne ce vendredi matin, avec des rafales dépassant 130 km/h sur le littoral et 64 départements en vigilance orange au bulletin de 6 h.",
+      "details": "Météo-France a relevé 134 km/h à Belle-Île-en-Mer et plus de 130 km/h à la pointe de Chémoulin. Le Lot a rejoint dans la matinée les 63 départements déjà classés la veille ; l'alerte couvre le vent, la pluie-inondation, la neige-verglas et les avalanches. Des cumuls de 70 à 100 mm sont attendus par endroits. Enedis a prémobilisé plus de 1 500 techniciens et activé sa force d'intervention rapide.",
+      "src": "Ouest-France",
+      "url": "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-les-vents-violents-commencent-a-balayer-les-cotes-bretonnes-64-departements-en-vigilance-orange-21612583-3439-4c02-a407-820a53c73227",
+      "une": true
+     },
+     {
+      "titre": "Oise : un feu de joie explose à Montataire, 23 blessés",
+      "resume": "Une explosion survenue peu avant minuit lors de l'allumage d'un feu de joie du Nouvel An à Montataire, près de Creil, a fait 6 blessés graves et 17 légers, selon le bilan provisoire de la préfecture.",
+      "details": "Le drame s'est produit au city-stade du quartier des Martinets ; le souffle a brisé des fenêtres d'immeubles voisins. Aucun pronostic vital n'est engagé, précise la préfecture, qui a déclenché le plan Orsec. Une centaine de policiers, 80 pompiers et un hélicoptère ont été engagés. L'origine de l'explosion reste inconnue, une enquête est ouverte et la mairie propose un relogement aux familles sinistrées.",
+      "src": "Ouest-France",
+      "url": "https://www.ouest-france.fr/hauts-de-france/montataire-60160/au-moins-20-blesses-dont-six-graves-dans-loise-apres-lallumage-dun-feu-de-joie-a-montataire-516d1ed6-0585-11f2-9efb-48a3d252f214"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Le Lot basculé ce matin en vigilance orange pluie-inondation",
+      "resume": "Météo-France a ajouté ce vendredi matin le Lot à la liste des départements en vigilance orange pluie-inondation, au passage de la tempête Éric.",
+      "details": "Le département rejoint six voisins du Sud-Ouest et du Massif central déjà placés en orange pour ce risque à partir de la mi-journée : Cantal, Corrèze, Dordogne, Gironde, Landes et Lot-et-Garonne. Les cumuls de pluie attendus atteignent 70 à 100 mm par endroits. C'est le seul ajout du bulletin de 6 h, qui porte le total national à 64 départements.",
+      "src": "Ouest-France",
+      "url": "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-les-vents-violents-commencent-a-balayer-les-cotes-bretonnes-64-departements-en-vigilance-orange-21612583-3439-4c02-a407-820a53c73227"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Le portail de corail qui attendait le solstice",
+    "texte": "Aux Tonga, un roi a vérifié lui-même, un matin de juin 1967, qu'un portail de pierre vieux de huit siècles visait le lever du soleil au solstice. Le Ha'amonga 'a Maui, dressé vers 1200 sur l'île de Tongatapu, est attribué à Tu'itātui, onzième Tu'i Tonga. Il se compose de trois blocs de calcaire corallien : deux montants d'environ 5 mètres de haut et un linteau de près de 6 mètres, encastré dans des mortaises, chaque montant pesant de 30 à 40 tonnes. Le roi Tāufa'āhau Tupou IV avait repéré sur le linteau des entailles en éventail et supposé qu'elles indiquaient les directions des levers solaires aux solstices. Le 21 juin 1967, il vint observer l'aube sur place et constata que le soleil apparaissait dans l'axe annoncé. L'hypothèse reste discutée par les archéologues, mais le site est depuis présenté comme un observatoire polynésien."
+   }
+  },
   {
    "id": "2027-01-01-06",
    "label": "Point de 6h",
@@ -1843,46 +1883,6 @@
    "culture": {
     "sujet": "L'homme qui emporta 84 consonnes avec lui",
     "texte": "Le 7 octobre 1992, une langue entière s'est éteinte en Turquie avec un seul homme, Tevfik Esenç. Il était le dernier à parler couramment l'oubykh, venu des rives caucasiennes de la mer Noire, d'où son peuple avait été chassé vers l'Empire ottoman en 1864. Cette langue comptait 84 consonnes selon le décompte courant, l'un des plus riches inventaires connus hors des langues à clics ; le français en a une vingtaine. À l'inverse, elle se contentait de deux ou trois voyelles, les linguistes en débattent encore. Le Français Georges Dumézil l'a décrite avec l'aide d'Esenç, qui apprit même à écrire sa langue dans la transcription du savant. Grâce à ce travail patient, l'oubykh survit dans des textes et des enregistrements, mais plus dans aucune conversation."
-   }
-  },
-  {
-   "id": "2026-12-22-12",
-   "label": "Point de 12h",
-   "date": "2026-12-22",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-22T11:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Après la FINUL, Macron va défendre son plan à Beyrouth",
-      "resume": "Au deuxième jour de sa visite au Liban, Emmanuel Macron est attendu ce mardi 22 décembre à Beyrouth auprès du président Joseph Aoun.",
-      "details": "L'entretien doit porter sur la suite de la FINUL, dont le mandat s'achève le 31 décembre, et sur le soutien à une armée libanaise à court de moyens. Lundi, le chef de l'État a posé trois conditions à une nouvelle mission multinationale : respect de la souveraineté du Liban, demande formelle de Beyrouth et mécanisme de coordination auquel Paris participerait. Aucun déploiement n'est décidé à ce stade.",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html",
-      "une": true
-     }
-    ],
-    "france": [
-     {
-      "titre": "Canal+ menace de couper les vivres au cinéma français",
-      "resume": "Le cinéma français s'inquiète après le lancement par Canal+, lundi 21 décembre, d'une procédure pouvant mener à la résiliation de ses accords de financement.",
-      "details": "Le groupe réagit au budget 2027, qui fait passer la TVA sur la télévision payante de 10 % à 20 %. Rien n'est encore rompu : une concertation de 30 jours est obligatoire, et Canal+ propose de réunir la filière dans la seconde quinzaine de janvier. Le réalisateur Dominik Moll prévient sur franceinfo qu'il y aurait « beaucoup moins de films financés ».",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/culture/cinema/canal-menace-de-resilier-ses-accords-de-financement-du-cinema-il-y-aura-beaucoup-moins-de-films-finances-s-inquiete-le-realisateur-dominik-moll_8339672.html"
-     },
-     {
-      "titre": "Soldes d'hiver : une semaine de plus, jusqu'au 9 février",
-      "resume": "Les soldes d'hiver 2027 dureront cinq semaines au lieu de quatre, du 6 janvier au 9 février, selon l'annonce faite lundi par le Premier ministre Sébastien Lecornu.",
-      "details": "L'exécutif veut soutenir les commerçants après un automne difficile, marqué par la mobilisation sociale. L'arrêté reste à signer par le ministre du Commerce Serge Papin, en principe avant Noël. Il devra préciser le sort des départements à calendrier dérogatoire, dont ceux de Lorraine.",
-      "src": "TPE Actu",
-      "url": "https://tpeactu.fr/2026/12/22/soldes-hiver-2027-prolongation-9-fevrier/"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Le navigateur polynésien caché derrière un pinceau anonyme",
-    "texte": "Pendant près de deux siècles, l'un des artistes du premier voyage de Cook n'a pas eu de nom : les spécialistes l'appelaient « l'Artiste du Chef du deuil ». Ses aquarelles, conservées à la British Library, étaient parfois attribuées au naturaliste Joseph Banks. Leur auteur était en réalité Tupaia, prêtre et navigateur originaire de Raiatea, embarqué sur l'Endeavour à Tahiti en 1769. Une lettre de Banks à son ami Dawson Turner a livré la clé, en évoquant un dessin fait par Tupaia. On y voit un Māori et un Européen, sans doute Banks lui-même, échanger une langouste contre un morceau d'étoffe. Tupaia, qui servit aussi d'interprète en Nouvelle-Zélande, mourut à Batavia, l'actuelle Jakarta, à la fin de 1770, sans avoir revu son île."
    }
   }
  ]
