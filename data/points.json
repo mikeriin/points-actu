@@ -1,6 +1,110 @@
 {
- "updatedAt": "2027-01-01T15:32:48Z",
+ "updatedAt": "2027-01-02T03:32:44Z",
  "points": [
+  {
+   "id": "2027-01-02-06",
+   "label": "Point de 6h",
+   "date": "2027-01-02",
+   "hour": 6,
+   "tz": "+1",
+   "publishedAt": "2027-01-02T05:00:00Z",
+   "sections": {
+    "defense": [
+     {
+      "titre": "Sous-marins chiliens : Naval Group en finale face au coréen Hanwha",
+      "resume": "Selon Zone Militaire (1er janvier), Naval Group et le sud-coréen Hanwha Ocean restent en lice pour fournir deux sous-marins à la marine chilienne.",
+      "details": "Le Chili doit remplacer le Thomson et le Simpson, deux Type 209/1400L de conception allemande qui ont dépassé quarante ans de service. Le marché est disputé : au moins cinq pays envisagent de lancer ou de conclure un achat de sous-marins. Pour l'industriel français, l'enjeu est de consolider sa place en Amérique du Sud face à un concurrent coréen de plus en plus présent à l'export.",
+      "src": "Opex360",
+      "url": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/"
+     }
+    ],
+    "france": [
+     {
+      "titre": "Tempête Éric : 550 000 foyers dans le noir vendredi soir",
+      "resume": "Enedis recensait 550 000 foyers privés d'électricité à 19 h vendredi 1er janvier, contre 400 000 dans l'après-midi.",
+      "details": "Les coupures touchent surtout la moitié nord du pays ; plus de 1 500 techniciens avaient été prémobilisés. La Gironde et les Landes sont en vigilance rouge pluie-inondation depuis 18 h, avec des cumuls pouvant atteindre localement 150 mm, et devaient le rester ce samedi. Dans la soirée, 25 départements étaient encore en vigilance orange.",
+      "src": "Ouest-France",
+      "url": "https://www.ouest-france.fr/meteo/tempete/direct-tempete-eric-400-000-foyers-prives-delectricite-les-landes-et-de-la-gironde-en-vigilance-rouge-a-partir-de-18-h-21612583-3439-4c02-a407-820a53c73227",
+      "une": true
+     },
+     {
+      "titre": "La SNCF constate des « dégâts significatifs » sur son réseau",
+      "resume": "Vendredi soir, la SNCF a fait état de dégâts importants sur les voies après le passage de la tempête Éric, qui a aussi fait plusieurs blessés.",
+      "details": "Les restrictions de circulation ont concerné presque toutes les régions, à l'exception de l'Occitanie et de Provence-Alpes-Côte d'Azur. Côté bilan humain, franceinfo évoque au moins deux blessés graves et ICI trois blessés, dont un grièvement dans la Manche. Les chiffres restent provisoires.",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tempetes/au-moins-deux-blesses-graves-des-foyers-prives-d-electricite-des-trains-a-l-arret-les-premiers-degats-et-consequences-de-la-tempete-eric-dans-l-hexagone_8352473.html"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Alsace : 87 routes coupées par les arbres tombés",
+      "resume": "Vers 18 h vendredi 1er janvier, la Collectivité européenne d'Alsace comptait 87 routes coupées par des chutes d'arbres dans le Bas-Rhin et le Haut-Rhin.",
+      "details": "Les pompiers du Bas-Rhin ont mené 35 interventions entre 12 h et 17 h, dont 30 pour des arbres tombés, sans blessé. À Mulhouse, une trentaine d'interventions du même type étaient recensées vers 20 h. La vigilance orange vent devait être levée dans la nuit de vendredi à samedi.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/alsace/la-tempete-eric-arrive-en-alsace-arbres-tombes-routes-coupees-et-vents-violents-3474161.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "Un an sur une île glacée pour six heures de Vénus",
+    "texte": "En 1882, l'Allemagne a envoyé des savants vivre plus d'un an en Géorgie du Sud pour observer un phénomène qui ne dure que quelques heures. Débarquée en août 1882 à Royal Bay par la corvette Moltke, l'expédition dirigée par Karl Schrader devait suivre le passage de Vénus devant le Soleil, le 6 décembre 1882. Ce jour-là, le ciel de l'île, d'ordinaire bouché, s'est dégagé et les mesures ont pu être faites. L'enjeu était de taille : ces transits servaient à calculer la distance Terre-Soleil, et le suivant n'était attendu qu'en 2004. L'équipe est restée jusqu'en septembre 1883, relevant météo et magnétisme dans le cadre de l'Année polaire internationale 1882-1883. Le mouillage où elle avait débarqué s'appelle toujours Moltke Harbour."
+   },
+   "lecture": {
+    "en": {
+     "titre": "Two finalists compete to sell submarines to Chile",
+     "texte": "Chile is preparing to replace two of its oldest submarines, and a French company is one of the two finalists. According to the French defence website Zone Militaire, Naval Group is competing against the South Korean shipbuilder Hanwha Ocean to win the contract.\nThe two boats that must be retired, the Thomson and the Simpson, were designed in Germany and have been in service for more than forty years. Keeping such old submarines at sea is expensive and increasingly difficult, so the Chilean navy cannot postpone the decision much longer.\nChile is not the only country shopping for submarines. At least five nations are currently planning to launch or complete a similar purchase, which makes this a very competitive market. For Naval Group, a deal would strengthen its position in South America. For Hanwha Ocean, it would be further proof that South Korea has become a serious rival to European shipbuilders.",
+     "vocab": [
+      {
+       "cible": "to compete against",
+       "fr": "être en concurrence avec",
+       "ex": "Naval Group is competing against the South Korean shipbuilder Hanwha Ocean to win the contract."
+      },
+      {
+       "cible": "shipbuilder",
+       "fr": "constructeur naval",
+       "ex": "Naval Group is competing against the South Korean shipbuilder Hanwha Ocean to win the contract."
+      },
+      {
+       "cible": "to retire",
+       "fr": "retirer du service",
+       "ex": "The two boats that must be retired, the Thomson and the Simpson, were designed in Germany."
+      },
+      {
+       "cible": "increasingly",
+       "fr": "de plus en plus",
+       "ex": "Keeping such old submarines at sea is expensive and increasingly difficult."
+      },
+      {
+       "cible": "to postpone",
+       "fr": "reporter, remettre à plus tard",
+       "ex": "The Chilean navy cannot postpone the decision much longer."
+      },
+      {
+       "cible": "to strengthen",
+       "fr": "renforcer",
+       "ex": "For Naval Group, a deal would strengthen its position in South America."
+      },
+      {
+       "cible": "further proof",
+       "fr": "une preuve supplémentaire",
+       "ex": "It would be further proof that South Korea has become a serious rival to European shipbuilders."
+      }
+     ],
+     "questions": [
+      {
+       "q": "Why does Chile need new submarines?",
+       "r": "Because two of its boats are more than forty years old and hard to keep in service."
+      },
+      {
+       "q": "Which two companies are still in the race?",
+       "r": "France's Naval Group and South Korea's Hanwha Ocean."
+      }
+     ],
+     "src": "Opex360",
+     "url": "https://www.opex360.com/2027/01/01/le-francais-naval-group-et-le-sud-coreen-hanwha-ocean-sont-en-lice-pour-vendre-deux-sous-marins-au-chili/"
+    }
+   }
+  },
   {
    "id": "2027-01-01-18",
    "label": "Point de 18h",
@@ -1791,112 +1895,6 @@
    "culture": {
     "sujet": "Shushtar, la ville perse qui dompta son fleuve",
     "texte": "Dans le sud-ouest de l'Iran, la ville de Shushtar fait travailler son fleuve depuis l'Antiquité. Son système hydraulique compte 13 ouvrages : barrages, ponts, canaux et autres structures conçus pour fonctionner ensemble. Sa forme actuelle remonte au IIIe siècle, sous les Sassanides, mais ses bases dateraient du Ve siècle avant notre ère. Le même réseau alimentait la ville en eau, irriguait les champs, faisait tourner des moulins et servait à la navigation comme à la défense. L'Unesco y voit aussi des influences venues de Pétra et du génie civil romain. Le site est inscrit au patrimoine mondial depuis 2009."
-   }
-  },
-  {
-   "id": "2026-12-23-06",
-   "label": "Point de 6h",
-   "date": "2026-12-23",
-   "hour": 6,
-   "tz": "+1",
-   "publishedAt": "2026-12-23T05:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Sentinelle troque ses Kangoo contre 440 Dacia Bigster 4x4",
-      "resume": "L'armée de Terre remplace des Renault Kangoo de la force Sentinelle par des Dacia Bigster 4x4, détaille Opex360 dans un article du 22 décembre.",
-      "details": "Les premiers véhicules ont été livrés aux unités les 8 et 9 décembre, dans toutes les zones de défense et de sécurité. Selon le ministère des Armées, cette livraison ouvre le renouvellement de la moitié du parc automobile civil de Sentinelle. Les Kangoo étaient en service depuis 2016. Le modèle retenu, une version hybride de 150 ch à quatre roues motrices, est assemblé à Mioveni, en Roumanie.",
-      "src": "Opex360",
-      "url": "https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/"
-     }
-    ],
-    "france": [
-     {
-      "titre": "Présidentielle : Amine Kessaci quitte Les Écologistes et rallie Glucksmann",
-      "resume": "Le militant marseillais Amine Kessaci a annoncé mardi 22 décembre, à Marseille, son soutien à Raphaël Glucksmann pour la présidentielle de 2027.",
-      "details": "Figure de la lutte contre le narcotrafic, il avait abandonné la veille son rôle de porte-parole national des Écologistes. Il reproche au parti son alliance avec La France insoumise. Il voit en Raphaël Glucksmann celui qui « incarne le projet républicain » ; le candidat s'est dit honoré par ce ralliement, scellé dans les quartiers nord de la ville.",
-      "src": "LCP",
-      "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
-      "une": true
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Strasbourg : la justice rend son orgue au musicien de Saint-Guillaume",
-      "resume": "Le juge des référés de Strasbourg a suspendu lundi 21 décembre l'éviction de l'organiste Cyril Pallaud, qui peut reprendre son poste, rapportait France 3 mardi.",
-      "details": "L'Union des églises protestantes d'Alsace et de Lorraine avait mis fin à la convention liant la paroisse à l'association culturelle Passions croisées, en invoquant des problèmes administratifs, juridiques et financiers. Cette convention s'applique de nouveau. Le juge a retenu l'urgence, l'organiste étant privé d'une grande partie de ses revenus. La décision est provisoire : le fond reste à trancher.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/alsace/c-est-un-grand-soulagement-l-organiste-de-l-eglise-saint-guillaume-de-strasbourg-va-pouvoir-retrouver-son-poste-apres-une-decision-de-justice-3470051.html"
-     }
-    ],
-    "jeuvideo": [
-     {
-      "titre": "Xbox coupé du monde six heures : Microsoft explique la panne",
-      "resume": "Les services Xbox sont rétablis après une panne d'environ six heures mardi 22 décembre, due selon Microsoft à une désynchronisation de serveurs.",
-      "details": "Les connexions ont lâché vers 11h30, heure de Paris, et le retour à la normale a été annoncé peu avant 18h. Le directeur technique de Xbox, Scott Van Vliet, explique que des serveurs cloud ne s'accordaient plus entre eux. Le correctif, trouvé rapidement, a dû être déployé service par service. L'élément déclencheur n'est pas précisé, et rien n'indique à ce stade une cyberattaque.",
-      "src": "Pure Xbox",
-      "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "L'alphabet sauvé par un faux saint patron",
-    "texte": "Au Moyen Âge, des prêtres croates ont protégé leur alphabet en l'attribuant à un saint mort plus de quatre siècles avant son invention. Le glagolitique, plus ancien alphabet slave connu, est généralement attribué à Constantin-Cyrille, vers 863. Or le clergé de la côte adriatique affirmait le tenir de saint Jérôme, traducteur latin de la Bible, mort vers 420. Le 29 mars 1248, le pape Innocent IV autorisa l'évêque Philippe de Senj à célébrer la liturgie en slavon, avec ces livres, là où la coutume existait déjà. Sa lettre est le plus ancien texte connu à relier Jérôme à cette écriture, et l'idée a gardé des partisans jusqu'au XIXe siècle. En 1483, c'est en glagolitique que fut imprimé le premier livre croate, un missel."
-   },
-   "lecture": {
-    "en": {
-     "titre": "Why Xbox Went Dark for Six Hours",
-     "texte": "Three days before Christmas, many Xbox players were unable to get online. On December 22, a major outage prevented people from signing in and disrupted online play. It lasted for around six hours before Microsoft announced that the problem was over.\nAccording to Scott Van Vliet, the chief technology officer of Xbox, some of the cloud servers that run the service fell out of sync with each other. Engineers quickly found the fault and built a fix. However, they had to roll it out to each affected service separately, so the recovery was slow.\nMicrosoft has not yet explained what triggered the error. So far, there is no evidence of a cyberattack. Still, the incident is a useful reminder: modern consoles rely on distant servers, even for simple tasks such as signing in. When those servers fail, players can do little except wait, or choose a game that works offline.",
-     "vocab": [
-      {
-       "cible": "outage",
-       "fr": "panne, coupure de service",
-       "ex": "a major outage prevented people from signing in and disrupted online play"
-      },
-      {
-       "cible": "to disrupt",
-       "fr": "perturber",
-       "ex": "a major outage prevented people from signing in and disrupted online play"
-      },
-      {
-       "cible": "to fall out of sync",
-       "fr": "se désynchroniser",
-       "ex": "some of the cloud servers that run the service fell out of sync with each other"
-      },
-      {
-       "cible": "to roll out",
-       "fr": "déployer",
-       "ex": "they had to roll it out to each affected service separately"
-      },
-      {
-       "cible": "to trigger",
-       "fr": "déclencher",
-       "ex": "Microsoft has not yet explained what triggered the error"
-      },
-      {
-       "cible": "evidence",
-       "fr": "preuve(s), éléments probants",
-       "ex": "there is no evidence of a cyberattack"
-      },
-      {
-       "cible": "to rely on",
-       "fr": "dépendre de, compter sur",
-       "ex": "modern consoles rely on distant servers"
-      }
-     ],
-     "questions": [
-      {
-       "q": "Why did the recovery take so long?",
-       "r": "Because the fix had to be rolled out to each affected service separately."
-      },
-      {
-       "q": "Was the outage caused by a cyberattack?",
-       "r": "There is no evidence of one; Microsoft blames servers that fell out of sync."
-      }
-     ],
-     "src": "Pure Xbox",
-     "url": "https://www.purexbox.com/news/2026/12/xbox-cto-explains-what-caused-the-december-22nd-server-outage"
-    }
    }
   }
  ]
