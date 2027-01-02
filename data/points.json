@@ -1,6 +1,69 @@
 {
- "updatedAt": "2027-01-02T03:32:44Z",
+ "updatedAt": "2027-01-02T09:32:58Z",
  "points": [
+  {
+   "id": "2027-01-02-12",
+   "label": "Point de 12h",
+   "date": "2027-01-02",
+   "hour": 12,
+   "tz": "+1",
+   "publishedAt": "2027-01-02T11:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "titre": "Tempête Éric : encore 350 000 foyers sans courant samedi matin",
+      "resume": "Enedis recensait 350 000 foyers privés d'électricité en France samedi 2 janvier à 8 h, au lendemain du passage de la tempête Éric.",
+      "details": "Le chiffre recule par rapport au pic de 550 000 foyers relevé vendredi à 19 h. En Normandie, 46 000 foyers restaient coupés samedi matin, dont 19 600 dans l'Orne. En Bourgogne, 24 300 clients attendaient encore le courant à 9 h, contre 39 000 au plus fort de la dépression.",
+      "src": "France Info",
+      "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html",
+      "une": true
+     },
+     {
+      "titre": "Gironde : 300 personnes évacuées, des communes landaises sous l'eau",
+      "resume": "Environ 300 habitants ont été évacués en Gironde dans la nuit de vendredi à samedi, tandis que plusieurs communes des Landes sont inondées.",
+      "details": "Les cumuls de pluie ont atteint 100 à 120 mm en 24 heures dans le sud de la Gironde. Météo-France parle d'un épisode pluvieux exceptionnel, comparable à celui de mai 2020. Les deux départements avaient été placés en vigilance rouge pluie-inondation vendredi à 18 h.",
+      "src": "ICI",
+      "url": "https://www.ici.fr/infos/meteo/tempete-eric-plusieurs-communes-inondees-dans-les-landes-300-personnes-evacuees-en-gironde-9494263"
+     },
+     {
+      "titre": "La vigilance rouge levée, treize départements restent en orange",
+      "resume": "Météo-France a levé samedi matin la vigilance rouge pluie-inondation en Gironde et dans les Landes, mais maintient 13 départements en orange.",
+      "details": "L'alerte orange concerne le Sud-Ouest pour pluie-inondation ou crues, et les Alpes pour neige-verglas ou avalanches. La Corrèze, la Dordogne et le Lot cumulent vigilance pluie-inondation et vigilance crues.",
+      "src": "Morandini",
+      "url": "https://www.jeanmarcmorandini.com/article-661587-urgent-tempete-eric-la-vigilance-rouge-est-levee-dans-les-landes-et-en-gironde-mais-13-departements-sont-en-orange-cartes-et-previsions-en-video.html"
+     },
+     {
+      "titre": "Trains : reprise au compte-gouttes en Bretagne et en Normandie",
+      "resume": "La SNCF relance progressivement ses trains samedi 2 janvier, le matin en Bretagne et dans l'après-midi entre Paris et la Normandie.",
+      "details": "En Bretagne, le trafic était arrêté depuis près de 36 heures. La reprise dépend des reconnaissances de voies, du dégagement des arbres et des réparations ; l'axe Rennes-Le Mans a subi des dégâts importants. La SNCF avait estimé vendredi que 500 à 700 arbres étaient tombés sur les voies.",
+      "src": "France 3 Bretagne",
+      "url": "https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/tempete-eric-reprise-progressive-du-trafic-sncf-en-bretagne-des-degats-importants-sur-l-axe-rennes-le-mans-3474302.html"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Alsace : 176,8 km/h au Markstein, Metz-Strasbourg encore coupée",
+      "resume": "La tempête Éric a culminé vendredi vers 23 h en Alsace avec une rafale de 176,8 km/h au Markstein, et les trains Metz-Strasbourg ont été supprimés samedi matin.",
+      "details": "La SNCF annonce un retour à la normale sur cette liaison à partir de 13 h. Vendredi soir, environ 7 000 personnes étaient privées d'électricité dans le Haut-Rhin selon Enedis. L'alimentation des trains a été coupée deux fois en moins d'une heure et demie autour de Mulhouse.",
+      "src": "ICI Alsace",
+      "url": "https://www.ici.fr/grand-est/alsace-cea/tempete-eric-les-vents-forts-arrivent-en-alsace-jusqu-a-100-km-h-de-rafales-au-champ-du-feu-4342601"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Lot : cinq routes départementales coupées par la crue du Célé",
+      "resume": "Cinq routes départementales sont fermées samedi 2 janvier dans le Lot, où le Célé reste en vigilance orange crues.",
+      "details": "Les coupures touchent des tronçons des RD18, RD21, RD93 et RD48, autour de Figeac et de Béduer. Les fortes pluies durent depuis le 31 décembre ; la Dordogne est en vigilance jaune. Les autorités demandent de limiter les déplacements.",
+      "src": "actu.fr",
+      "url": "https://www.titrespresse.com/34905022603/lot-cele-inondations"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "L'usine à vapeur que Barcelone brûla en une nuit",
+    "texte": "La première usine textile à vapeur d'Espagne n'a vécu que trois ans avant d'être incendiée par la foule. Fondée en 1832 par l'industriel Josep Bonaplata, rue dels Tallers à Barcelone, elle réunissait filature, tissage mécanique et fonderie sous un même toit, d'où son surnom : « El Vapor ». Le 5 août 1835, lors des émeutes des « bullangues », qui venaient de viser les couvents de la ville, elle fut entièrement détruite par le feu. Des ouvriers accusaient ses métiers mécaniques de leur ôter le travail, un écho catalan du luddisme anglais des années 1810. L'épisode n'arrêta pourtant pas l'essor du coton : dans les décennies suivantes, la Catalogne devint le premier foyer textile de la péninsule."
+   }
+  },
   {
    "id": "2027-01-02-06",
    "label": "Point de 6h",
@@ -1837,64 +1900,6 @@
    "culture": {
     "sujet": "Trois balles de cuir dans des tombes de cavaliers",
     "texte": "Il y a environ 3 000 ans, aux portes de l'Asie centrale, on enterrait déjà des morts avec leur balle. Trois exemplaires en cuir ont été retrouvés dans le cimetière de Yanghai, près de Turfan, dans le nord-ouest de la Chine. La datation au carbone 14 les situe entre 1189 et 911 avant notre ère, ce qui en fait les plus anciennes balles de cuir connues d'Eurasie. Elles mesurent de 7,4 à 9,2 centimètres de diamètre, à peu près la taille d'une balle de baseball ou un peu plus. Deux d'entre elles accompagnaient de probables cavaliers, ce qui a fait penser à un ancêtre du polo. Mais les chercheurs restent prudents : les bâtons courbes découverts sur le site sont plus récents, et la règle du jeu demeure inconnue."
-   }
-  },
-  {
-   "id": "2026-12-23-12",
-   "label": "Point de 12h",
-   "date": "2026-12-23",
-   "hour": 12,
-   "tz": "+1",
-   "publishedAt": "2026-12-23T11:00:00Z",
-   "sections": {
-    "defense": [
-     {
-      "titre": "Ukraine : Vautrin écarte à ce stade l'envoi de troupes au combat",
-      "resume": "Invitée de BFMTV ce mercredi 23 décembre, la ministre des Armées Catherine Vautrin a affirmé qu'un engagement de troupes françaises en Ukraine n'était pas un sujet pour l'instant.",
-      "details": "Elle reconnaît en revanche la présence ponctuelle de militaires français pour la prise en main et la maintenance des matériels livrés, citant les Mirage. Elle avait déjà décrit ces missions au Sénat le 18 novembre, en les situant hors des zones de combat. La ministre a aussi appelé les entreprises qui travaillent pour l'industrie militaire à être « extrêmement vigilantes » face à la menace russe.",
-      "src": "PolitiqueMatin",
-      "url": "https://www.politiquematin.fr/catherine-vautrin-bfmtv-ukraine-troupes-francaises-23-decembre-2026",
-      "une": true
-     }
-    ],
-    "france": [
-     {
-      "titre": "Budget 2027 : Hervé Marseille prédit un texte jamais appliqué",
-      "resume": "Le président du groupe Union centriste au Sénat, Hervé Marseille, a estimé mercredi 23 décembre dans « Les 4 Vérités » que le budget 2027 ne serait jamais appliqué.",
-      "details": "Selon lui, l'Assemblée reprendra tout en mai, après la présidentielle, pour écrire un véritable budget. Le sénateur regrette « 27 milliards d'impôts et de taxes » dans le texte. Il cite aussi le passage de la TVA sur la télévision payante de 10 à 20 %, que Canal+ devrait selon lui répercuter sur ses abonnés.",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/politique/budget-2027-il-y-a-quand-meme-27-milliards-d-impots-et-de-taxes-regrette-le-senateur-herve-marseille_8341148.html"
-     }
-    ],
-    "grandest": [
-     {
-      "titre": "Aube : hospitalisés en psychiatrie depuis quinze ans, faute de place ailleurs",
-      "resume": "Dix patients de l'établissement public de santé mentale de l'Aube restent hospitalisés faute de structures adaptées, certains depuis plus de quinze ans, rapporte France 3 ce mercredi 23 décembre.",
-      "details": "Le constat vient d'une enquête de la chambre régionale des comptes sur la psychiatrie dans le Grand Est. L'Aube compte environ 8 psychiatres pour 100 000 habitants, contre plus du double dans la Marne. Hors urgence, un adulte attend de deux à quatre mois une première consultation.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/champagne-ardenne/psychiatrie-dans-l-aube-des-patients-hospitalises-depuis-plus-de-quinze-ans-faute-de-structures-adaptees-3470303.html"
-     },
-     {
-      "titre": "Metz : mort après un appel au 15, sa mère témoigne",
-      "resume": "La mère d'un Messin de 23 ans, mort en avril 2025 environ deux heures après avoir appelé le 15, livre son témoignage à France 3 ce mercredi 23 décembre.",
-      "details": "Sur l'enregistrement de l'appel, le jeune homme décrit ses difficultés respiratoires et le médecin régulateur lui suggère de se rendre lui-même chez un médecin. Sa mère a porté plainte en 2025 contre le CHR Metz-Thionville. Une enquête est ouverte, selon franceinfo.",
-      "src": "France 3 Grand Est",
-      "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/mon-fils-appelle-il-etouffe-le-medecin-n-a-pas-ecoute-le-temoignage-d-une-mere-qui-a-perdu-son-fils-apres-avoir-appele-le-15-a-metz-3470213.html"
-     }
-    ],
-    "jeuvideo": [
-     {
-      "titre": "Roblox attaqué par l'État fédéral américain sur la sécurité des enfants",
-      "resume": "La FTC, l'Utah et la Pennsylvanie poursuivent Roblox, accusé d'avoir trompé les parents sur la sécurité de sa plateforme, selon une action rendue publique mardi 22 décembre aux États-Unis.",
-      "details": "Les plaignants dénoncent des « promesses vides » et reprochent à l'entreprise de ne pas protéger les mineurs contre des prédateurs sexuels. Roblox juge ces accusations erronées. Le Montana a de son côté annoncé un accord de 11 millions de dollars avec l'éditeur, qui doit encore être validé par un tribunal.",
-      "src": "AZFamily",
-      "url": "https://www.azfamily.com/2026/12/23/feds-2-states-sue-roblox-accuse-popular-game-deceiving-parents-that-it-is-safe-kids/?outputType=amp"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Shushtar, la ville perse qui dompta son fleuve",
-    "texte": "Dans le sud-ouest de l'Iran, la ville de Shushtar fait travailler son fleuve depuis l'Antiquité. Son système hydraulique compte 13 ouvrages : barrages, ponts, canaux et autres structures conçus pour fonctionner ensemble. Sa forme actuelle remonte au IIIe siècle, sous les Sassanides, mais ses bases dateraient du Ve siècle avant notre ère. Le même réseau alimentait la ville en eau, irriguait les champs, faisait tourner des moulins et servait à la navigation comme à la défense. L'Unesco y voit aussi des influences venues de Pétra et du génie civil romain. Le site est inscrit au patrimoine mondial depuis 2009."
    }
   }
  ]
