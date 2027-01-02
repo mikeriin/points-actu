@@ -1,6 +1,69 @@
 {
- "updatedAt": "2027-01-02T09:32:58Z",
+ "updatedAt": "2027-01-02T15:33:07Z",
  "points": [
+  {
+   "id": "2027-01-02-18",
+   "label": "Point de 18h",
+   "date": "2027-01-02",
+   "hour": 18,
+   "tz": "+1",
+   "publishedAt": "2027-01-02T17:00:00Z",
+   "sections": {
+    "france": [
+     {
+      "une": true,
+      "titre": "Tempête Éric : 290 000 foyers encore sans courant à midi",
+      "resume": "Enedis recensait 290 000 foyers privés d'électricité samedi 2 janvier à midi, contre 350 000 à 8 h.",
+      "details": "Le pic avait été atteint vendredi à 19 h avec 550 000 foyers coupés. Plus de 2 000 salariés d'Enedis et de ses sous-traitants sont mobilisés, et la Bourgogne-Franche-Comté reste la région la plus touchée. Dans la Sarthe, 18 300 foyers étaient encore dans le noir samedi matin.",
+      "src": "franceinfo",
+      "url": "https://www.franceinfo.fr/environnement/meteo/direct-tempete-eric-les-cumuls-de-pluie-ont-atteint-entre-100-et-120-mm-dans-en-24-heures-dans-le-sud-de-la-gironde-des-communes-evacuees-cette-nuit_8353325.html"
+     },
+     {
+      "titre": "Gironde : une personne âgée retrouvée morte dans une commune inondée",
+      "resume": "Une personne âgée a été découverte sans vie à son domicile de Langoiran, commune girondine touchée par les inondations, a indiqué la préfecture samedi 2 janvier.",
+      "details": "Le parquet a ouvert une procédure en recherche des causes de la mort et ne confirme pas, à ce stade, de lien avec la montée des eaux. Le bilan de la tempête fait par ailleurs état de cinq blessés, dont deux graves, parmi lesquels un homme coincé dans sa caravane par la chute d'un arbre en Gironde.",
+      "src": "L'Express (via Orange)",
+      "url": "https://actu.orange.fr/france/tempete-eric-une-personne-agee-decede-chez-elle-dans-une-commune-inondee-13-departements-toujours-en-orange-l-express-via-6medias-CNT000002ukgMy.html"
+     }
+    ],
+    "grandest": [
+     {
+      "titre": "Longwy : un pompier de 29 ans meurt dans l'incendie d'une pharmacie",
+      "resume": "Le sergent Bastien Baudesson de Chanville d'Arc, sapeur-pompier professionnel de 29 ans, est mort dans la nuit du 1er au 2 janvier en combattant un feu à Longwy (Meurthe-et-Moselle).",
+      "details": "Le feu s'est déclaré vers 1 h 20 à l'arrière d'une pharmacie de l'avenue du Bivaque, au rez-de-chaussée d'un immeuble d'habitation. Son binôme, 28 ans, grièvement blessé, a été transféré à l'hôpital d'Arlon (Belgique) ; ses jours ne sont plus en danger. Le ministre de l'Intérieur Laurent Nuñez a annoncé le décès ; les habitants ont regagné leur logement vers 7 h 30.",
+      "src": "France 3 Grand Est",
+      "url": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/en-intervention-dans-un-immeuble-en-feu-un-sapeur-pompier-decede-dans-le-violent-incendie-3474368.html"
+     },
+     {
+      "titre": "Lorraine : plus de 11 000 foyers toujours privés d'électricité",
+      "resume": "Plus de 11 000 foyers restaient sans courant samedi 2 janvier en Meurthe-et-Moselle et dans les Vosges après la tempête Éric.",
+      "details": "À 8 h, Enedis en comptait encore 12 300 en Lorraine, dont 7 900 dans les seules Vosges, où la préfecture a recensé 250 arbres tombés sur les routes dans la nuit. La liaison ferroviaire Nancy – Saint-Dié-des-Vosges est interrompue et la Région prévoit des perturbations TER tout le week-end.",
+      "src": "ICI Lorraine",
+      "url": "https://www.ici.fr/grand-est/vosges-88/tempete-eric-en-lorraine-plus-de-11-000-foyers-toujours-prives-d-electricite-en-meurthe-et-moselle-et-dans-les-vosges-1704886"
+     }
+    ],
+    "occitanie": [
+     {
+      "titre": "Tarn-et-Garonne en orange crues : Laguépie évacue ses bas quartiers",
+      "resume": "Une vingtaine de personnes ont été évacuées samedi 2 janvier à Laguépie, où l'Aveyron et le Viaur ont débordé, le Tarn-et-Garonne étant placé en vigilance orange crues.",
+      "details": "La mairie a déclenché son plan communal de sauvegarde dès 5 h ; les évacués, dont 17 vacanciers d'une base nautique, ont été accueillis à l'Ehpad du village. Le pic de crue était attendu vers 17 h, avec une cote de l'Aveyron pouvant approcher 4,98 m. Plus à l'ouest, la Lère est aussi sortie de son lit entre Monteils et Caussade.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/tarn-et-garonne/montauban/evacuations-preventives-les-crues-de-l-aveyron-touchent-le-village-de-laguepie-3474443.html"
+     },
+     {
+      "titre": "Béziers : treize habitants évacués d'un immeuble en feu",
+      "resume": "Un incendie a ravagé samedi 2 janvier vers 6 h un immeuble de trois étages du centre de Béziers, forçant l'évacuation de treize résidents.",
+      "details": "Parmi les personnes prises en charge figurent quatre enfants et une femme enceinte, hospitalisés par précaution après avoir inhalé des fumées ; une personne souffre de brûlures au second degré. Près de 50 pompiers ont maîtrisé le feu vers 8 h. Son origine reste inconnue.",
+      "src": "France 3 Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/beziers/incendie-dans-un-immeuble-une-femme-enceinte-et-quatre-enfants-hospitalises-13-residents-evacues-par-les-pompiers-3474317.html"
+     }
+    ]
+   },
+   "culture": {
+    "sujet": "La logique en 144 vers d'un Algérien de 21 ans",
+    "texte": "En 1534, un jeune homme de 21 ans né près de Biskra, dans l'actuelle Algérie, condense toute la logique d'Aristote en 144 vers. Abd al-Rahman al-Akhdari (1512-1575) intitule son poème « al-Sullam al-munawraq », « l'échelle ornée » : il y met en rimes l'Isagoge d'al-Abhari, manuel du XIIIe siècle, pour que les étudiants puissent l'apprendre par cœur. Définitions, propositions, syllogismes : chaque notion tient en un ou deux distiques. Le texte s'est imposé pendant des siècles dans les écoles du Maghreb jusqu'à al-Azhar, au Caire, suscitant des dizaines de commentaires. Al-Akhdari a aussi versifié l'arithmétique et l'astronomie. Le juriste Jean-Dominique Luciani en a publié une traduction française à Alger en 1921."
+   }
+  },
   {
    "id": "2027-01-02-12",
    "label": "Point de 12h",
@@ -1839,67 +1902,6 @@
      "src": "France 3 Occitanie",
      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/une-fuite-de-gazole-sur-les-voies-de-la-gare-de-toulouse-matabiau-les-pompiers-interviennent-3470936.html"
     }
-   }
-  },
-  {
-   "id": "2026-12-23-18",
-   "label": "Point de 18h",
-   "date": "2026-12-23",
-   "hour": 18,
-   "tz": "+1",
-   "publishedAt": "2026-12-23T17:00:00Z",
-   "sections": {
-    "france": [
-     {
-      "titre": "Présidentielle avancée d'une semaine : on votera les 11 et 25 avril",
-      "resume": "L'Élysée a annoncé mercredi 23 décembre après-midi que le premier tour aura lieu le 11 avril 2027 et le second le 25 avril.",
-      "details": "Le calendrier initial, 18 avril et 2 mai, plaçait le second tour au lendemain des manifestations du 1er-Mai et faisait craindre des troubles à l'ordre public. Raphaël Glucksmann, Bruno Retailleau, Édouard Philippe et David Lisnard réclamaient ce changement. Revers de la médaille : le 25 avril tombe pendant les vacances de deux zones scolaires, contre une seule le 2 mai. Les candidats ont aussi une semaine de moins pour réunir leurs 500 parrainages.",
-      "src": "Boursorama",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/le-premier-tour-de-la-presidentielle-avance-au-11-avril-le-second-tour-au-25-avril-annonce-l-elysee-a3f222443e48d5e1ba528f43678a772c",
-      "une": true
-     },
-     {
-      "titre": "Hôpital : le forfait journalier passerait à 26,50 euros en février",
-      "resume": "Le gouvernement prévoit de relever les forfaits hospitaliers au 1er février 2027, selon un courrier à la Cnam consulté mercredi 23 décembre par l'AFP.",
-      "details": "Le forfait journalier passerait de 23 à 26,50 euros, celui de psychiatrie de 17 à 18,50 euros et celui d'un passage aux urgences de 23 à 28,50 euros. La hausse reporterait une partie des dépenses vers les complémentaires santé, et les syndicats redoutent un effet sur les cotisations. La CGT dénonce un « passage en force ». Il ne s'agit encore que de projets d'arrêté et de décret.",
-      "src": "MoneyVox",
-      "url": "https://www.moneyvox.fr/votre-argent/actualites/111865/sante-augmentation-en-vue-pour-les-forfaits-hospitaliers-le-1er-fevrier"
-     },
-     {
-      "titre": "Budget 2027 : près de 2 milliards gelés en plus dans les ministères",
-      "resume": "Une circulaire de la direction du budget, consultée par France Inter, impose aux ministères un gel supplémentaire de près de deux milliards d'euros.",
-      "details": "La copie initiale du budget, adopté par 49.3, ne prévoyait pas un gel de cette ampleur. Après la présidentielle, ces crédits pourront être rendus aux ministères, reportés à l'année suivante ou supprimés. Le député Éric Coquerel dénonce « un coup de rabot dans le dos ».",
-      "src": "franceinfo",
-      "url": "https://www.franceinfo.fr/economie/budget/dans-son-budget-2027-le-gouvernement-impose-un-gel-de-pres-de-deux-milliards-d-euros-supplementaires-aux-ministeres_8341271.html"
-     },
-     {
-      "titre": "Auchan : la CGT appelle à la grève juste avant le réveillon",
-      "resume": "La CGT Auchan appelle à la grève ou au débrayage dans toute la France les 23 et 24 décembre.",
-      "details": "Le syndicat dénonce l'absence de prime, les salaires et un accord sur le temps de travail qui permettrait, selon un délégué, plus de 12 semaines consécutives à 42 heures. Il rappelle aussi le plan social annoncé, avec 2 389 suppressions de postes. La mobilisation restait modeste mercredi à Noyelles-Godault (Pas-de-Calais), avec une quinzaine de personnes rassemblées. Aucun bilan national n'était disponible.",
-      "src": "France 3",
-      "url": "https://france3-regions.franceinfo.fr/hauts-de-france/pas-calais/lens/au-reveillon-ce-sont-les-enfants-qui-vont-coucher-les-parents-a-la-veille-des-fetes-de-noel-une-greve-a-auchan-pour-denoncer-les-conditions-de-travail-3470666.html"
-     }
-    ],
-    "occitanie": [
-     {
-      "titre": "Toulouse : un os gravé en ibère, première découverte du genre en France",
-      "resume": "Un os de mouton d'environ 2 100 ans portant sept signes ibériques a été mis au jour à Pech David, à Toulouse, rapporte France 3 ce mercredi 23 décembre.",
-      "details": "Les objets comparables provenaient jusqu'ici d'Espagne. Le fragment, étudié par l'équipe d'archéologues d'Éveha, mesure environ 13 centimètres et est percé à chaque extrémité, ce qui évoque un pendentif ou une étiquette. Son propriétaire reste inconnu : commerçant ibère, voyageur ou habitant du lieu initié à cette écriture.",
-      "src": "France 3 Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/grave-il-y-a-2-100-ans-dans-une-langue-presque-indechiffrable-cet-os-decouvert-a-toulouse-est-une-premiere-en-france-3470426.html"
-     },
-     {
-      "titre": "Andoccat : l'Occitanie s'allie à la Catalogne et à l'Andorre",
-      "resume": "Les trois territoires pyrénéens préparent une structure commune pour capter des fonds européens, détaille France 3 ce mercredi 23 décembre.",
-      "details": "Carole Delga, Salvador Illa et Xavier Espot ont signé la déclaration d'intention le 16 décembre. Le futur groupement européen de coopération territoriale, basé à La Seu d'Urgell, travaillera sur l'économie, la mobilité, le développement durable de la montagne et la culture. Il n'a pas encore d'existence juridique.",
-      "src": "France 3 Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/occitanie-catalogne-et-andorre-preparent-andoccat-une-alliance-transfrontaliere-dans-les-pyrenees-pour-capter-des-fonds-europeens-3470567.html"
-     }
-    ]
-   },
-   "culture": {
-    "sujet": "Trois balles de cuir dans des tombes de cavaliers",
-    "texte": "Il y a environ 3 000 ans, aux portes de l'Asie centrale, on enterrait déjà des morts avec leur balle. Trois exemplaires en cuir ont été retrouvés dans le cimetière de Yanghai, près de Turfan, dans le nord-ouest de la Chine. La datation au carbone 14 les situe entre 1189 et 911 avant notre ère, ce qui en fait les plus anciennes balles de cuir connues d'Eurasie. Elles mesurent de 7,4 à 9,2 centimètres de diamètre, à peu près la taille d'une balle de baseball ou un peu plus. Deux d'entre elles accompagnaient de probables cavaliers, ce qui a fait penser à un ancêtre du polo. Mais les chercheurs restent prudents : les bâtons courbes découverts sur le site sont plus récents, et la règle du jeu demeure inconnue."
    }
   }
  ]
